@@ -1,0 +1,6 @@
+[2026-11-01 00:37:52] waiting: AES signal-probability extraction (13 files) and run_final.sh
+[2026-11-01 08:59:12] host simulations (MODE 0, with signal probability)
+[2026-11-01 09:10:17] graphs
+[2026-11-01 09:15:57] signal probability matched for 25 designs, 25 below 99%
+[2026-11-01 09:15:57] NOT deleting y/vcd: extraction incomplete
+bash failed with exit status 1.

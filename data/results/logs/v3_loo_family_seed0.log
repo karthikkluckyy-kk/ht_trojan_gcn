@@ -1,0 +1,208 @@
+/home/karthik/miniconda3/lib/python3.14/site-packages/torch/jit/_script.py:1485: FutureWarning: `torch.jit.script` is not supported in Python 3.14+ and may break. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+protocol family: held out together: AES-T100, AES-T700, AES-T800, AES-T900, AES-T1100, AES-T1200 | held out together: AES-T600, AES-T1600, AES-T1700 | held out together: AES-T500, AES-T1800, AES-T1900 | held out together: AES-T300
+/home/karthik/ht_multi_v3/scripts/train_loo.py:83: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:848.)
+  return torch.sparse_coo_tensor(torch.stack([row, col]), dis[row] * dis[col], (n, n)).coalesce().to_sparse_csr()
+/home/karthik/ht_multi_v3/scripts/train_loo.py:83: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  return torch.sparse_coo_tensor(torch.stack([row, col]), dis[row] * dis[col], (n, n)).coalesce().to_sparse_csr()
+[   515s] seed 0 | test=AES-T100  | A       | P 1.000 R 0.710 F1 0.831 PR-AUC 0.759 R@1% 0.870 | TP 49 FP 0 FN 20
+[   515s] seed 0 | test=AES-T700  | A       | P 1.000 R 0.823 F1 0.903 PR-AUC 0.970 R@1% 1.000 | TP 149 FP 0 FN 32
+[   516s] seed 0 | test=AES-T800  | A       | P 1.000 R 0.889 F1 0.941 PR-AUC 0.985 R@1% 1.000 | TP 240 FP 0 FN 30
+[   516s] seed 0 | test=AES-T900  | A       | P 1.000 R 0.977 F1 0.988 PR-AUC 1.000 R@1% 1.000 | TP 676 FP 0 FN 16
+[   516s] seed 0 | test=AES-T1100 | A       | P 1.000 R 0.716 F1 0.835 PR-AUC 0.859 R@1% 0.879 | TP 202 FP 0 FN 80
+[   516s] seed 0 | test=AES-T1200 | A       | P 1.000 R 0.986 F1 0.993 PR-AUC 0.995 R@1% 1.000 | TP 693 FP 0 FN 10
+[  1033s] seed 0 | test=AES-T100  | B       | P 1.000 R 0.609 F1 0.757 PR-AUC 0.734 R@1% 0.768 | TP 42 FP 0 FN 27
+[  1033s] seed 0 | test=AES-T700  | B       | P 1.000 R 0.890 F1 0.942 PR-AUC 1.000 R@1% 1.000 | TP 161 FP 0 FN 20
+[  1033s] seed 0 | test=AES-T800  | B       | P 1.000 R 0.926 F1 0.962 PR-AUC 1.000 R@1% 1.000 | TP 250 FP 0 FN 20
+[  1033s] seed 0 | test=AES-T900  | B       | P 1.000 R 0.981 F1 0.991 PR-AUC 1.000 R@1% 1.000 | TP 679 FP 0 FN 13
+[  1034s] seed 0 | test=AES-T1100 | B       | P 1.000 R 0.833 F1 0.909 PR-AUC 0.943 R@1% 0.961 | TP 235 FP 0 FN 47
+[  1034s] seed 0 | test=AES-T1200 | B       | P 1.000 R 0.983 F1 0.991 PR-AUC 0.994 R@1% 0.997 | TP 691 FP 0 FN 12
+[  1550s] seed 0 | test=AES-T100  | A+sym   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 69 FP 0 FN 0
+[  1550s] seed 0 | test=AES-T700  | A+sym   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 181 FP 0 FN 0
+[  1550s] seed 0 | test=AES-T800  | A+sym   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 270 FP 0 FN 0
+[  1551s] seed 0 | test=AES-T900  | A+sym   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 692 FP 0 FN 0
+[  1551s] seed 0 | test=AES-T1100 | A+sym   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 282 FP 0 FN 0
+[  1551s] seed 0 | test=AES-T1200 | A+sym   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 703 FP 0 FN 0
+[  2069s] seed 0 | test=AES-T100  | A+flow  | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 69 FP 0 FN 0
+[  2069s] seed 0 | test=AES-T700  | A+flow  | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 181 FP 0 FN 0
+[  2069s] seed 0 | test=AES-T800  | A+flow  | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 270 FP 0 FN 0
+[  2069s] seed 0 | test=AES-T900  | A+flow  | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 692 FP 0 FN 0
+[  2070s] seed 0 | test=AES-T1100 | A+flow  | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 282 FP 0 FN 0
+[  2070s] seed 0 | test=AES-T1200 | A+flow  | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 703 FP 0 FN 0
+[  2587s] seed 0 | test=AES-T100  | A+con   | P 1.000 R 0.333 F1 0.500 PR-AUC 0.612 R@1% 0.638 | TP 23 FP 0 FN 46
+[  2587s] seed 0 | test=AES-T700  | A+con   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 181 FP 0 FN 0
+[  2587s] seed 0 | test=AES-T800  | A+con   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 270 FP 0 FN 0
+[  2588s] seed 0 | test=AES-T900  | A+con   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 692 FP 0 FN 0
+[  2588s] seed 0 | test=AES-T1100 | A+con   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 282 FP 0 FN 0
+[  2588s] seed 0 | test=AES-T1200 | A+con   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 703 FP 0 FN 0
+[  3108s] seed 0 | test=AES-T100  | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 69 FP 0 FN 0
+[  3108s] seed 0 | test=AES-T700  | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 181 FP 0 FN 0
+[  3109s] seed 0 | test=AES-T800  | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 270 FP 0 FN 0
+[  3109s] seed 0 | test=AES-T900  | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 692 FP 0 FN 0
+[  3109s] seed 0 | test=AES-T1100 | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 282 FP 0 FN 0
+[  3109s] seed 0 | test=AES-T1200 | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 703 FP 0 FN 0
+[  3622s] seed 0 | test=AES-T100  | B+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 69 FP 0 FN 0
+[  3622s] seed 0 | test=AES-T700  | B+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 181 FP 0 FN 0
+[  3622s] seed 0 | test=AES-T800  | B+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 270 FP 0 FN 0
+[  3623s] seed 0 | test=AES-T900  | B+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 692 FP 0 FN 0
+[  3623s] seed 0 | test=AES-T1100 | B+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 282 FP 0 FN 0
+[  3623s] seed 0 | test=AES-T1200 | B+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 703 FP 0 FN 0
+[  4349s] seed 0 | test=AES-T600  | A       | P 0.959 R 1.000 F1 0.979 PR-AUC 1.000 R@1% 1.000 | TP 1117 FP 48 FN 0
+[  4350s] seed 0 | test=AES-T1600 | A       | P 0.929 R 0.682 F1 0.786 PR-AUC 0.773 R@1% 0.843 | TP 625 FP 48 FN 292
+[  4350s] seed 0 | test=AES-T1700 | A       | P 0.965 R 1.000 F1 0.982 PR-AUC 1.000 R@1% 1.000 | TP 1323 FP 48 FN 0
+[  5069s] seed 0 | test=AES-T600  | B       | P 0.959 R 1.000 F1 0.979 PR-AUC 1.000 R@1% 1.000 | TP 1117 FP 48 FN 0
+[  5069s] seed 0 | test=AES-T1600 | B       | P 0.931 R 0.702 F1 0.800 PR-AUC 0.850 R@1% 0.845 | TP 644 FP 48 FN 273
+[  5070s] seed 0 | test=AES-T1700 | B       | P 0.965 R 1.000 F1 0.982 PR-AUC 1.000 R@1% 1.000 | TP 1323 FP 48 FN 0
+[  5794s] seed 0 | test=AES-T600  | A+sym   | P 1.000 R 0.880 F1 0.936 PR-AUC 0.881 R@1% 0.880 | TP 983 FP 0 FN 134
+[  5794s] seed 0 | test=AES-T1600 | A+sym   | P 1.000 R 0.341 F1 0.509 PR-AUC 0.617 R@1% 0.606 | TP 313 FP 0 FN 604
+[  5795s] seed 0 | test=AES-T1700 | A+sym   | P 1.000 R 0.543 F1 0.704 PR-AUC 0.625 R@1% 0.636 | TP 719 FP 0 FN 604
+[  6515s] seed 0 | test=AES-T600  | A+flow  | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 1117 FP 0 FN 0
+[  6515s] seed 0 | test=AES-T1600 | A+flow  | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 917 FP 0 FN 0
+[  6515s] seed 0 | test=AES-T1700 | A+flow  | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 1323 FP 0 FN 0
+[  7241s] seed 0 | test=AES-T600  | A+con   | P 1.000 R 0.996 F1 0.998 PR-AUC 0.996 R@1% 0.996 | TP 1112 FP 0 FN 5
+[  7241s] seed 0 | test=AES-T1600 | A+con   | P 1.000 R 0.995 F1 0.997 PR-AUC 0.999 R@1% 1.000 | TP 912 FP 0 FN 5
+[  7241s] seed 0 | test=AES-T1700 | A+con   | P 1.000 R 0.984 F1 0.992 PR-AUC 0.986 R@1% 0.985 | TP 1302 FP 0 FN 21
+[  7960s] seed 0 | test=AES-T600  | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 1117 FP 0 FN 0
+[  7960s] seed 0 | test=AES-T1600 | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 917 FP 0 FN 0
+[  7960s] seed 0 | test=AES-T1700 | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 1323 FP 0 FN 0
+[  8690s] seed 0 | test=AES-T600  | B+all   | P 1.000 R 0.996 F1 0.998 PR-AUC 0.996 R@1% 0.996 | TP 1112 FP 0 FN 5
+[  8690s] seed 0 | test=AES-T1600 | B+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 917 FP 0 FN 0
+[  8691s] seed 0 | test=AES-T1700 | B+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 1323 FP 0 FN 0
+[  9415s] seed 0 | test=AES-T500  | A       | P 0.855 R 1.000 F1 0.922 PR-AUC 1.000 R@1% 1.000 | TP 564 FP 96 FN 0
+[  9415s] seed 0 | test=AES-T1800 | A       | P 0.828 R 1.000 F1 0.906 PR-AUC 1.000 R@1% 1.000 | TP 462 FP 96 FN 0
+[  9416s] seed 0 | test=AES-T1900 | A       | P 0.910 R 1.000 F1 0.953 PR-AUC 1.000 R@1% 1.000 | TP 976 FP 96 FN 0
+[ 10141s] seed 0 | test=AES-T500  | B       | P 0.923 R 1.000 F1 0.960 PR-AUC 1.000 R@1% 1.000 | TP 564 FP 47 FN 0
+[ 10142s] seed 0 | test=AES-T1800 | B       | P 0.908 R 1.000 F1 0.952 PR-AUC 1.000 R@1% 1.000 | TP 462 FP 47 FN 0
+[ 10142s] seed 0 | test=AES-T1900 | B       | P 0.954 R 1.000 F1 0.976 PR-AUC 1.000 R@1% 1.000 | TP 976 FP 47 FN 0
+[ 10869s] seed 0 | test=AES-T500  | A+sym   | P 1.000 R 0.309 F1 0.472 PR-AUC 0.311 R@1% 0.309 | TP 174 FP 0 FN 390
+[ 10869s] seed 0 | test=AES-T1800 | A+sym   | P 1.000 R 0.160 F1 0.276 PR-AUC 0.162 R@1% 0.160 | TP 74 FP 0 FN 388
+[ 10869s] seed 0 | test=AES-T1900 | A+sym   | P 1.000 R 0.602 F1 0.752 PR-AUC 0.605 R@1% 0.602 | TP 588 FP 0 FN 388
+[ 11599s] seed 0 | test=AES-T500  | A+flow  | P 1.000 R 0.309 F1 0.472 PR-AUC 0.311 R@1% 0.309 | TP 174 FP 0 FN 390
+[ 11600s] seed 0 | test=AES-T1800 | A+flow  | P 1.000 R 0.160 F1 0.276 PR-AUC 0.163 R@1% 0.160 | TP 74 FP 0 FN 388
+[ 11600s] seed 0 | test=AES-T1900 | A+flow  | P 1.000 R 0.602 F1 0.752 PR-AUC 0.605 R@1% 0.602 | TP 588 FP 0 FN 388
+[ 12322s] seed 0 | test=AES-T500  | A+con   | P 1.000 R 0.309 F1 0.472 PR-AUC 0.311 R@1% 0.309 | TP 174 FP 0 FN 390
+[ 12322s] seed 0 | test=AES-T1800 | A+con   | P 1.000 R 0.160 F1 0.276 PR-AUC 0.163 R@1% 0.160 | TP 74 FP 0 FN 388
+[ 12322s] seed 0 | test=AES-T1900 | A+con   | P 1.000 R 0.602 F1 0.752 PR-AUC 0.605 R@1% 0.602 | TP 588 FP 0 FN 388
+[ 13050s] seed 0 | test=AES-T500  | A+all   | P 1.000 R 0.309 F1 0.472 PR-AUC 0.311 R@1% 0.309 | TP 174 FP 0 FN 390
+[ 13050s] seed 0 | test=AES-T1800 | A+all   | P 1.000 R 0.160 F1 0.276 PR-AUC 0.163 R@1% 0.160 | TP 74 FP 0 FN 388
+[ 13051s] seed 0 | test=AES-T1900 | A+all   | P 1.000 R 0.602 F1 0.752 PR-AUC 0.605 R@1% 0.602 | TP 588 FP 0 FN 388
+[ 13779s] seed 0 | test=AES-T500  | B+all   | P 1.000 R 0.309 F1 0.472 PR-AUC 0.311 R@1% 0.309 | TP 174 FP 0 FN 390
+[ 13779s] seed 0 | test=AES-T1800 | B+all   | P 1.000 R 0.160 F1 0.276 PR-AUC 0.163 R@1% 0.160 | TP 74 FP 0 FN 388
+[ 13779s] seed 0 | test=AES-T1900 | B+all   | P 1.000 R 0.602 F1 0.752 PR-AUC 0.605 R@1% 0.602 | TP 588 FP 0 FN 388
+[ 14641s] seed 0 | test=AES-T300  | A       | P 0.801 R 0.819 F1 0.810 PR-AUC 0.954 R@1% 1.000 | TP 289 FP 72 FN 64
+[ 15511s] seed 0 | test=AES-T300  | B       | P 0.984 R 0.340 F1 0.505 PR-AUC 0.763 R@1% 0.952 | TP 120 FP 2 FN 233
+[ 16380s] seed 0 | test=AES-T300  | A+sym   | P 1.000 R 0.819 F1 0.900 PR-AUC 1.000 R@1% 1.000 | TP 289 FP 0 FN 64
+[ 17249s] seed 0 | test=AES-T300  | A+flow  | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 353 FP 0 FN 0
+[ 18119s] seed 0 | test=AES-T300  | A+con   | P 1.000 R 0.156 F1 0.270 PR-AUC 0.828 R@1% 0.997 | TP 55 FP 0 FN 298
+[ 18990s] seed 0 | test=AES-T300  | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 353 FP 0 FN 0
+[ 19864s] seed 0 | test=AES-T300  | B+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 353 FP 0 FN 0
+
+=== per held-out design (mean / std over seeds) ===
+                        P          R         F1     PR_AUC     R_at_budget     F1_best    
+                     mean std   mean std   mean std   mean std        mean std    mean std
+features held_out                                                                         
+A        AES-T100   1.000 NaN  0.710 NaN  0.831 NaN  0.759 NaN       0.870 NaN   0.840 NaN
+         AES-T700   1.000 NaN  0.823 NaN  0.903 NaN  0.970 NaN       1.000 NaN   0.966 NaN
+         AES-T800   1.000 NaN  0.889 NaN  0.941 NaN  0.985 NaN       1.000 NaN   0.977 NaN
+         AES-T900   1.000 NaN  0.977 NaN  0.988 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1100  1.000 NaN  0.716 NaN  0.835 NaN  0.859 NaN       0.879 NaN   0.892 NaN
+         AES-T1200  1.000 NaN  0.986 NaN  0.993 NaN  0.995 NaN       1.000 NaN   0.994 NaN
+B        AES-T100   1.000 NaN  0.609 NaN  0.757 NaN  0.734 NaN       0.768 NaN   0.833 NaN
+         AES-T700   1.000 NaN  0.890 NaN  0.942 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T800   1.000 NaN  0.926 NaN  0.962 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T900   1.000 NaN  0.981 NaN  0.991 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1100  1.000 NaN  0.833 NaN  0.909 NaN  0.943 NaN       0.961 NaN   0.954 NaN
+         AES-T1200  1.000 NaN  0.983 NaN  0.991 NaN  0.994 NaN       0.997 NaN   0.994 NaN
+A+sym    AES-T100   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T700   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T800   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T900   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1100  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1200  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A+flow   AES-T100   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T700   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T800   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T900   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1100  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1200  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A+con    AES-T100   1.000 NaN  0.333 NaN  0.500 NaN  0.612 NaN       0.638 NaN   0.750 NaN
+         AES-T700   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T800   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T900   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1100  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1200  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A+all    AES-T100   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T700   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T800   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T900   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1100  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1200  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+B+all    AES-T100   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T700   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T800   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T900   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1100  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1200  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A        AES-T600   0.959 NaN  1.000 NaN  0.979 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1600  0.929 NaN  0.682 NaN  0.786 NaN  0.773 NaN       0.843 NaN   0.793 NaN
+         AES-T1700  0.965 NaN  1.000 NaN  0.982 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+B        AES-T600   0.959 NaN  1.000 NaN  0.979 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1600  0.931 NaN  0.702 NaN  0.800 NaN  0.850 NaN       0.845 NaN   0.844 NaN
+         AES-T1700  0.965 NaN  1.000 NaN  0.982 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A+sym    AES-T600   1.000 NaN  0.880 NaN  0.936 NaN  0.881 NaN       0.880 NaN   0.936 NaN
+         AES-T1600  1.000 NaN  0.341 NaN  0.509 NaN  0.617 NaN       0.606 NaN   0.648 NaN
+         AES-T1700  1.000 NaN  0.543 NaN  0.704 NaN  0.625 NaN       0.636 NaN   0.705 NaN
+A+flow   AES-T600   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1600  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1700  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A+con    AES-T600   1.000 NaN  0.996 NaN  0.998 NaN  0.996 NaN       0.996 NaN   0.998 NaN
+         AES-T1600  1.000 NaN  0.995 NaN  0.997 NaN  0.999 NaN       1.000 NaN   0.997 NaN
+         AES-T1700  1.000 NaN  0.984 NaN  0.992 NaN  0.986 NaN       0.985 NaN   0.992 NaN
+A+all    AES-T600   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1600  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1700  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+B+all    AES-T600   1.000 NaN  0.996 NaN  0.998 NaN  0.996 NaN       0.996 NaN   0.998 NaN
+         AES-T1600  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1700  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A        AES-T500   0.855 NaN  1.000 NaN  0.922 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1800  0.828 NaN  1.000 NaN  0.906 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1900  0.910 NaN  1.000 NaN  0.953 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+B        AES-T500   0.923 NaN  1.000 NaN  0.960 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1800  0.908 NaN  1.000 NaN  0.952 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1900  0.954 NaN  1.000 NaN  0.976 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A+sym    AES-T500   1.000 NaN  0.309 NaN  0.472 NaN  0.311 NaN       0.309 NaN   0.472 NaN
+         AES-T1800  1.000 NaN  0.160 NaN  0.276 NaN  0.162 NaN       0.160 NaN   0.276 NaN
+         AES-T1900  1.000 NaN  0.602 NaN  0.752 NaN  0.605 NaN       0.602 NaN   0.752 NaN
+A+flow   AES-T500   1.000 NaN  0.309 NaN  0.472 NaN  0.311 NaN       0.309 NaN   0.472 NaN
+         AES-T1800  1.000 NaN  0.160 NaN  0.276 NaN  0.163 NaN       0.160 NaN   0.276 NaN
+         AES-T1900  1.000 NaN  0.602 NaN  0.752 NaN  0.605 NaN       0.602 NaN   0.752 NaN
+A+con    AES-T500   1.000 NaN  0.309 NaN  0.472 NaN  0.311 NaN       0.309 NaN   0.472 NaN
+         AES-T1800  1.000 NaN  0.160 NaN  0.276 NaN  0.163 NaN       0.160 NaN   0.276 NaN
+         AES-T1900  1.000 NaN  0.602 NaN  0.752 NaN  0.605 NaN       0.602 NaN   0.752 NaN
+A+all    AES-T500   1.000 NaN  0.309 NaN  0.472 NaN  0.311 NaN       0.309 NaN   0.472 NaN
+         AES-T1800  1.000 NaN  0.160 NaN  0.276 NaN  0.163 NaN       0.160 NaN   0.276 NaN
+         AES-T1900  1.000 NaN  0.602 NaN  0.752 NaN  0.605 NaN       0.602 NaN   0.752 NaN
+B+all    AES-T500   1.000 NaN  0.309 NaN  0.472 NaN  0.311 NaN       0.309 NaN   0.472 NaN
+         AES-T1800  1.000 NaN  0.160 NaN  0.276 NaN  0.163 NaN       0.160 NaN   0.276 NaN
+         AES-T1900  1.000 NaN  0.602 NaN  0.752 NaN  0.605 NaN       0.602 NaN   0.752 NaN
+A        AES-T300   0.801 NaN  0.819 NaN  0.810 NaN  0.954 NaN       1.000 NaN   0.880 NaN
+B        AES-T300   0.984 NaN  0.340 NaN  0.505 NaN  0.763 NaN       0.952 NaN   0.718 NaN
+A+sym    AES-T300   1.000 NaN  0.819 NaN  0.900 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A+flow   AES-T300   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A+con    AES-T300   1.000 NaN  0.156 NaN  0.270 NaN  0.828 NaN       0.997 NaN   0.718 NaN
+A+all    AES-T300   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+B+all    AES-T300   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+
+=== leave-one-out average over held-out designs (mean = headline, std = spread across designs) ===
+              P             R            F1        PR_AUC        R_at_budget        F1_best       
+           mean    std   mean    std   mean    std   mean    std        mean    std    mean    std
+features                                                                                          
+A         0.942  0.072  0.892  0.127  0.910  0.073  0.946  0.089       0.969  0.060   0.949  0.072
+B         0.971  0.034  0.866  0.202  0.900  0.139  0.945  0.097       0.963  0.073   0.949  0.092
+A+sym     1.000  0.000  0.743  0.312  0.811  0.249  0.785  0.293       0.784  0.294   0.830  0.242
+A+flow    1.000  0.000  0.852  0.297  0.885  0.240  0.852  0.295       0.852  0.297   0.885  0.240
+A+con     1.000  0.000  0.733  0.362  0.789  0.299  0.808  0.293       0.822  0.297   0.843  0.239
+A+all     1.000  0.000  0.852  0.297  0.885  0.240  0.852  0.295       0.852  0.297   0.885  0.240
+B+all     1.000  0.000  0.851  0.296  0.884  0.240  0.852  0.295       0.851  0.296   0.884  0.240
+
+saved /home/karthik/ht_multi_v3/y/results/v3_loo_family_seed0.csv, /home/karthik/ht_multi_v3/y/results/v3_loo_family_seed0_per_design.csv, /home/karthik/ht_multi_v3/y/results/v3_loo_family_seed0_average.csv

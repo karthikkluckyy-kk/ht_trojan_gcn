@@ -1,0 +1,12 @@
+[2026-11-01 12:13:17] deleted y/vcd (AES simulation dumps of the Trojan designs, 8.7 GB): features extracted
+[2026-11-01 12:13:17] features (priors) for the graphs built at 09:15
+[2026-11-01 12:15:47] in parallel: clean AES chips (key-only / plaintext-only sims + signal probability) AND UART + RSA training
+[2026-11-01 14:17:40] UART done
+[2026-11-01 14:31:52] RSA done
+[2026-11-01 14:35:32] clean AES chips: 39 of 39 feature files
+[2026-11-01 14:35:32] deleted y/vcd_free (clean AES dumps, 2.3 GB): features extracted
+[2026-11-01 14:35:33] graphs + features with the clean chips
+[2026-11-01 14:39:38] AES families (+ clean chips)
+[2026-11-01 15:05:18] AES done
+[2026-11-01 15:05:18] organising results
+[2026-11-01 15:05:19] ALL DONE -- y/results/3_cross_circuit/SUMMARY_CROSS_CIRCUIT.md, y/results/4_design_level/SUMMARY_DESIGN_LEVEL.md

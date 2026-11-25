@@ -1,0 +1,1975 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Running command `read_verilog -DTROJAN_XMIT -I/home/karthik/ht_multi_v3/hosts/rtl/RS232-common /home/karthik/ht_multi_v3/hosts/rtl/RS232-T500/Trojan.v /home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v /home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v /home/karthik/ht_multi_v3/hosts/rtl/RS232-common/uart.v ; hierarchy -check -top uart; synth -top uart; dfflibmap -liberty /home/karthik/ht_multi_v3/y/lib/NangateOpenCellLibrary_typical.lib; abc -liberty /home/karthik/ht_multi_v3/y/lib/NangateOpenCellLibrary_typical.lib; opt_clean -purge; write_verilog -noattr -noexpr /home/karthik/ht_multi_v3/y/netlists_hosts/RS232-T500.v; stat -liberty /home/karthik/ht_multi_v3/y/lib/NangateOpenCellLibrary_typical.lib' --
+
+1. Executing Verilog-2005 frontend: /home/karthik/ht_multi_v3/hosts/rtl/RS232-T500/Trojan.v
+Parsing Verilog input from `/home/karthik/ht_multi_v3/hosts/rtl/RS232-T500/Trojan.v' to AST representation.
+Generating RTLIL representation for module `\Trojan'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: /home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v
+Parsing Verilog input from `/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v' to AST representation.
+Generating RTLIL representation for module `\u_rec'.
+Note: Assuming pure combinatorial block at /home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:75.1-128.4 in
+compliance with IEC 62142(E):2005 / IEEE Std. 1364.1(E):2002. Recommending
+use of @* instead of @(...) for better match of synthesis and simulation.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v
+Parsing Verilog input from `/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v' to AST representation.
+Generating RTLIL representation for module `\u_xmit'.
+Note: Assuming pure combinatorial block at /home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:55.1-61.10 in
+compliance with IEC 62142(E):2005 / IEEE Std. 1364.1(E):2002. Recommending
+use of @* instead of @(...) for better match of synthesis and simulation.
+Note: Assuming pure combinatorial block at /home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:85.1-144.4 in
+compliance with IEC 62142(E):2005 / IEEE Std. 1364.1(E):2002. Recommending
+use of @* instead of @(...) for better match of synthesis and simulation.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: /home/karthik/ht_multi_v3/hosts/rtl/RS232-common/uart.v
+Parsing Verilog input from `/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/uart.v' to AST representation.
+Generating RTLIL representation for module `\uart'.
+Successfully finished Verilog frontend.
+
+5. Executing HIERARCHY pass (managing design hierarchy).
+
+5.1. Analyzing design hierarchy..
+Top module:  \uart
+Used module:     \u_rec
+Used module:     \u_xmit
+Used module:         \Trojan
+
+5.2. Analyzing design hierarchy..
+Top module:  \uart
+Used module:     \u_rec
+Used module:     \u_xmit
+Used module:         \Trojan
+Removed 0 unused modules.
+
+6. Executing SYNTH pass.
+
+6.1. Executing HIERARCHY pass (managing design hierarchy).
+
+6.1.1. Analyzing design hierarchy..
+Top module:  \uart
+Used module:     \u_rec
+Used module:     \u_xmit
+Used module:         \Trojan
+
+6.1.2. Analyzing design hierarchy..
+Top module:  \uart
+Used module:     \u_rec
+Used module:     \u_xmit
+Used module:         \Trojan
+Removed 0 unused modules.
+
+6.2. Executing PROC pass (convert processes to netlists).
+
+6.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+6.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/uart.v:42$49 in module uart.
+Marked 1 switch rules as full_case in process $proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/uart.v:38$47 in module uart.
+Marked 1 switch rules as full_case in process $proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:146$45 in module u_xmit.
+Marked 6 switch rules as full_case in process $proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:85$40 in module u_xmit.
+Marked 1 switch rules as full_case in process $proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:81$38 in module u_xmit.
+Marked 2 switch rules as full_case in process $proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:76$35 in module u_xmit.
+Marked 3 switch rules as full_case in process $proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:68$33 in module u_xmit.
+Marked 2 switch rules as full_case in process $proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:63$30 in module u_xmit.
+Marked 1 switch rules as full_case in process $proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:55$29 in module u_xmit.
+Marked 1 switch rules as full_case in process $proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:130$27 in module u_rec.
+Marked 6 switch rules as full_case in process $proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:75$21 in module u_rec.
+Marked 1 switch rules as full_case in process $proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:71$19 in module u_rec.
+Marked 2 switch rules as full_case in process $proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:66$16 in module u_rec.
+Marked 1 switch rules as full_case in process $proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:59$14 in module u_rec.
+Marked 2 switch rules as full_case in process $proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:54$11 in module u_rec.
+Marked 1 switch rules as full_case in process $proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:45$9 in module u_rec.
+Marked 2 switch rules as full_case in process $proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-T500/Trojan.v:11$1 in module Trojan.
+Removed a total of 0 dead cases.
+
+6.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 11 redundant assignments.
+Promoted 15 assignments to connections.
+
+6.2.4. Executing PROC_INIT pass (extract init attributes).
+
+6.2.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \sys_rst_l in `\uart.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/uart.v:42$49'.
+Found async reset \sys_rst_l in `\uart.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/uart.v:38$47'.
+Found async reset \sys_rst_l in `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:146$45'.
+Found async reset \sys_rst_l in `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:81$38'.
+Found async reset \sys_rst_l in `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:76$35'.
+Found async reset \sys_rst_l in `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:68$33'.
+Found async reset \sys_rst_l in `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:63$30'.
+Found async reset \sys_rst_l in `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:130$27'.
+Found async reset \sys_rst_l in `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:71$19'.
+Found async reset \sys_rst_l in `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:66$16'.
+Found async reset \sys_rst_l in `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:59$14'.
+Found async reset \sys_rst_l in `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:54$11'.
+Found async reset \sys_rst_l in `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:45$9'.
+Found async reset \sys_rst_l in `\Trojan.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-T500/Trojan.v:11$1'.
+
+6.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~23 debug messages>
+
+6.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\uart.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/uart.v:42$49'.
+     1/1: $0\rec_dataH_temp[7:0]
+Creating decoders for process `\uart.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/uart.v:38$47'.
+     1/1: $0\rec_dataH[7:0]
+Creating decoders for process `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:146$45'.
+     1/1: $0\xmit_doneH[0:0]
+Creating decoders for process `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:85$40'.
+     1/22: $3\xmit_doneInH[0:0]
+     2/22: $6\next_state_h[2:0]
+     3/22: $4\countEnaH_h[0:0]
+     4/22: $5\next_state_h[2:0]
+     5/22: $3\ena_bitCountH[0:0]
+     6/22: $2\ena_bitCountH[0:0]
+     7/22: $4\next_state_h[2:0]
+     8/22: $3\countEnaH_h[0:0]
+     9/22: $3\next_state_h[2:0]
+    10/22: $2\countEnaH_h[0:0]
+    11/22: $2\load_shiftRegH[0:0]
+    12/22: $2\next_state_h[2:0]
+    13/22: $2\rst_bitCountH[0:0]
+    14/22: $2\xmit_doneInH[0:0]
+    15/22: $1\rst_bitCountH[0:0]
+    16/22: $1\load_shiftRegH[0:0]
+    17/22: $1\next_state_h[2:0]
+    18/22: $1\xmit_doneInH[0:0]
+    19/22: $1\xmitDataSelH_h[1:0]
+    20/22: $1\ena_bitCountH[0:0]
+    21/22: $1\countEnaH_h[0:0]
+    22/22: $1\shiftEnaH[0:0]
+Creating decoders for process `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:81$38'.
+     1/1: $0\state[2:0]
+Creating decoders for process `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:76$35'.
+     1/1: $0\bitCountH[3:0]
+Creating decoders for process `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:68$33'.
+     1/2: $0\xmit_ShiftRegH[7:0] [7]
+     2/2: $0\xmit_ShiftRegH[7:0] [6:0]
+Creating decoders for process `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:63$30'.
+     1/1: $0\bitCell_cntrH[3:0]
+Creating decoders for process `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:55$29'.
+     1/1: $1\uart_xmitH_h[0:0]
+Creating decoders for process `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:130$27'.
+     1/1: $0\rec_readyH_q[0:0]
+Creating decoders for process `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:75$21'.
+     1/15: $6\next_state[2:0]
+     2/15: $5\next_state[2:0]
+     3/15: $3\cntr_resetH[0:0]
+     4/15: $4\next_state[2:0]
+     5/15: $3\next_state[2:0]
+     6/15: $2\cntr_resetH[0:0]
+     7/15: $2\next_state[2:0]
+     8/15: $2\rec_readyInH[0:0]
+     9/15: $2\rstCountH[0:0]
+    10/15: $1\rec_readyInH[0:0]
+    11/15: $1\rstCountH[0:0]
+    12/15: $1\next_state[2:0]
+    13/15: $1\countH[0:0]
+    14/15: $1\shiftH[0:0]
+    15/15: $1\cntr_resetH[0:0]
+Creating decoders for process `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:71$19'.
+     1/1: $0\state[2:0]
+Creating decoders for process `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:66$16'.
+     1/1: $0\recd_bitCntrH[3:0]
+Creating decoders for process `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:59$14'.
+     1/2: $0\par_dataH[7:0] [7]
+     2/2: $0\par_dataH[7:0] [6:0]
+Creating decoders for process `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:54$11'.
+     1/1: $0\bitCell_cntrH[3:0]
+Creating decoders for process `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:45$9'.
+     1/2: $0\rec_datH[0:0]
+     2/2: $0\rec_datSyncH[0:0]
+Creating decoders for process `\Trojan.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-T500/Trojan.v:11$1'.
+     1/2: $0\count_in[31:0]
+     2/2: $0\DataSend_ena[0:0]
+
+6.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\u_xmit.\xmit_doneInH' from process `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:85$40'.
+No latch inferred for signal `\u_xmit.\next_state_h' from process `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:85$40'.
+No latch inferred for signal `\u_xmit.\load_shiftRegH' from process `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:85$40'.
+No latch inferred for signal `\u_xmit.\shiftEnaH' from process `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:85$40'.
+No latch inferred for signal `\u_xmit.\countEnaH_h' from process `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:85$40'.
+No latch inferred for signal `\u_xmit.\rst_bitCountH' from process `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:85$40'.
+No latch inferred for signal `\u_xmit.\ena_bitCountH' from process `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:85$40'.
+No latch inferred for signal `\u_xmit.\xmitDataSelH_h' from process `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:85$40'.
+No latch inferred for signal `\u_xmit.\uart_xmitH_h' from process `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:55$29'.
+No latch inferred for signal `\u_rec.\next_state' from process `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:75$21'.
+No latch inferred for signal `\u_rec.\cntr_resetH' from process `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:75$21'.
+No latch inferred for signal `\u_rec.\shiftH' from process `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:75$21'.
+No latch inferred for signal `\u_rec.\countH' from process `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:75$21'.
+No latch inferred for signal `\u_rec.\rstCountH' from process `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:75$21'.
+No latch inferred for signal `\u_rec.\rec_readyInH' from process `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:75$21'.
+
+6.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\uart.\rec_dataH_temp' using process `\uart.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/uart.v:42$49'.
+  created $adff cell `$procdff$394' with positive edge clock and positive level reset.
+Creating register for signal `\uart.\rec_dataH' using process `\uart.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/uart.v:38$47'.
+  created $adff cell `$procdff$399' with positive edge clock and positive level reset.
+Creating register for signal `\u_xmit.\xmit_doneH' using process `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:146$45'.
+  created $adff cell `$procdff$404' with positive edge clock and positive level reset.
+Creating register for signal `\u_xmit.\state' using process `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:81$38'.
+  created $adff cell `$procdff$409' with positive edge clock and positive level reset.
+Creating register for signal `\u_xmit.\bitCountH' using process `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:76$35'.
+  created $adff cell `$procdff$414' with positive edge clock and positive level reset.
+Creating register for signal `\u_xmit.\xmit_ShiftRegH' using process `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:68$33'.
+  created $adff cell `$procdff$419' with positive edge clock and positive level reset.
+Creating register for signal `\u_xmit.\bitCell_cntrH' using process `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:63$30'.
+  created $adff cell `$procdff$424' with positive edge clock and positive level reset.
+Creating register for signal `\u_rec.\rec_readyH_q' using process `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:130$27'.
+  created $adff cell `$procdff$429' with positive edge clock and positive level reset.
+Creating register for signal `\u_rec.\state' using process `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:71$19'.
+  created $adff cell `$procdff$434' with positive edge clock and positive level reset.
+Creating register for signal `\u_rec.\recd_bitCntrH' using process `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:66$16'.
+  created $adff cell `$procdff$439' with positive edge clock and positive level reset.
+Creating register for signal `\u_rec.\par_dataH' using process `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:59$14'.
+  created $adff cell `$procdff$444' with positive edge clock and positive level reset.
+Creating register for signal `\u_rec.\bitCell_cntrH' using process `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:54$11'.
+  created $adff cell `$procdff$449' with positive edge clock and positive level reset.
+Creating register for signal `\u_rec.\rec_datH' using process `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:45$9'.
+  created $adff cell `$procdff$454' with positive edge clock and positive level reset.
+Creating register for signal `\u_rec.\rec_datSyncH' using process `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:45$9'.
+  created $adff cell `$procdff$459' with positive edge clock and positive level reset.
+Creating register for signal `\Trojan.\DataSend_ena' using process `\Trojan.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-T500/Trojan.v:11$1'.
+  created $adff cell `$procdff$464' with positive edge clock and positive level reset.
+Creating register for signal `\Trojan.\count_in' using process `\Trojan.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-T500/Trojan.v:11$1'.
+  created $adff cell `$procdff$469' with positive edge clock and positive level reset.
+
+6.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+6.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `uart.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/uart.v:42$49'.
+Removing empty process `uart.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/uart.v:38$47'.
+Removing empty process `u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:146$45'.
+Found and cleaned up 6 empty switches in `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:85$40'.
+Removing empty process `u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:85$40'.
+Removing empty process `u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:81$38'.
+Found and cleaned up 2 empty switches in `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:76$35'.
+Removing empty process `u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:76$35'.
+Found and cleaned up 2 empty switches in `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:68$33'.
+Removing empty process `u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:68$33'.
+Found and cleaned up 1 empty switch in `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:63$30'.
+Removing empty process `u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:63$30'.
+Found and cleaned up 1 empty switch in `\u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:55$29'.
+Removing empty process `u_xmit.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:55$29'.
+Removing empty process `u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:130$27'.
+Found and cleaned up 6 empty switches in `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:75$21'.
+Removing empty process `u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:75$21'.
+Removing empty process `u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:71$19'.
+Found and cleaned up 2 empty switches in `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:66$16'.
+Removing empty process `u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:66$16'.
+Found and cleaned up 1 empty switch in `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:59$14'.
+Removing empty process `u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:59$14'.
+Found and cleaned up 1 empty switch in `\u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:54$11'.
+Removing empty process `u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:54$11'.
+Removing empty process `u_rec.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:45$9'.
+Found and cleaned up 1 empty switch in `\Trojan.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-T500/Trojan.v:11$1'.
+Removing empty process `Trojan.$proc$/home/karthik/ht_multi_v3/hosts/rtl/RS232-T500/Trojan.v:11$1'.
+Cleaned up 23 empty switches.
+
+6.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart.
+<suppressed ~4 debug messages>
+Optimizing module u_xmit.
+<suppressed ~19 debug messages>
+Optimizing module u_rec.
+<suppressed ~18 debug messages>
+Optimizing module Trojan.
+<suppressed ~4 debug messages>
+
+6.3. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart.
+Optimizing module u_xmit.
+Optimizing module u_rec.
+Optimizing module Trojan.
+
+6.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart..
+Finding unused cells or wires in module \u_xmit..
+Finding unused cells or wires in module \u_rec..
+Finding unused cells or wires in module \Trojan..
+Removed 32 unused cells and 178 unused wires.
+<suppressed ~36 debug messages>
+
+6.5. Executing CHECK pass (checking for obvious problems).
+Checking module Trojan...
+Checking module u_rec...
+Checking module u_xmit...
+Checking module uart...
+Found and reported 0 problems.
+
+6.6. Executing OPT pass (performing simple optimizations).
+
+6.6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Trojan.
+Optimizing module u_rec.
+Optimizing module u_xmit.
+Optimizing module uart.
+
+6.6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Trojan'.
+Finding identical cells in module `\u_rec'.
+<suppressed ~102 debug messages>
+Finding identical cells in module `\u_xmit'.
+<suppressed ~81 debug messages>
+Finding identical cells in module `\uart'.
+Removed a total of 61 cells.
+
+6.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Trojan..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \u_rec..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$318.
+    dead port 2/2 on $mux $procmux$328.
+    dead port 2/2 on $mux $procmux$250.
+    dead port 2/2 on $mux $procmux$252.
+    dead port 2/2 on $mux $procmux$260.
+    dead port 2/2 on $mux $procmux$268.
+    dead port 2/2 on $mux $procmux$278.
+    dead port 2/2 on $mux $procmux$280.
+    dead port 2/2 on $mux $procmux$289.
+    dead port 2/2 on $mux $procmux$298.
+    dead port 2/2 on $mux $procmux$308.
+Running muxtree optimizer on module \u_xmit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$151.
+    dead port 2/2 on $mux $procmux$161.
+    dead port 2/2 on $mux $procmux$171.
+    dead port 2/2 on $mux $procmux$105.
+    dead port 2/2 on $mux $procmux$113.
+    dead port 2/2 on $mux $procmux$122.
+    dead port 2/2 on $mux $procmux$55.
+    dead port 2/2 on $mux $procmux$131.
+    dead port 2/2 on $mux $procmux$61.
+    dead port 2/2 on $mux $procmux$67.
+    dead port 2/2 on $mux $procmux$76.
+    dead port 2/2 on $mux $procmux$78.
+    dead port 2/2 on $mux $procmux$141.
+    dead port 2/2 on $mux $procmux$87.
+    dead port 2/2 on $mux $procmux$89.
+    dead port 2/2 on $mux $procmux$97.
+Running muxtree optimizer on module \uart..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 27 multiplexer ports.
+<suppressed ~28 debug messages>
+
+6.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Trojan.
+  Optimizing cells in module \u_rec.
+    New ctrl vector for $pmux cell $procmux$338: { $procmux$309_CMP $auto$opt_reduce.cc:137:opt_pmux$471 }
+    New ctrl vector for $pmux cell $procmux$352: { $procmux$333_CMP $auto$opt_reduce.cc:137:opt_pmux$473 }
+    New ctrl vector for $pmux cell $procmux$359: { $procmux$333_CMP $auto$opt_reduce.cc:137:opt_pmux$475 }
+    New ctrl vector for $pmux cell $procmux$331: { $procmux$309_CMP $auto$opt_reduce.cc:137:opt_pmux$477 $procmux$332_CMP }
+    New ctrl vector for $pmux cell $procmux$366: { $procmux$281_CMP $procmux$253_CMP $auto$opt_reduce.cc:137:opt_pmux$479 }
+  Optimizing cells in module \u_rec.
+  Optimizing cells in module \u_xmit.
+    New ctrl vector for $pmux cell $procmux$200: { $procmux$123_CMP $auto$opt_reduce.cc:137:opt_pmux$481 }
+  Optimizing cells in module \u_xmit.
+  Optimizing cells in module \uart.
+Performed a total of 6 changes.
+
+6.6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Trojan'.
+Finding identical cells in module `\u_rec'.
+<suppressed ~9 debug messages>
+Finding identical cells in module `\u_xmit'.
+<suppressed ~6 debug messages>
+Finding identical cells in module `\uart'.
+Removed a total of 5 cells.
+
+6.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Trojan..
+Finding unused cells or wires in module \u_rec..
+Finding unused cells or wires in module \u_xmit..
+Finding unused cells or wires in module \uart..
+Removed 0 unused cells and 92 unused wires.
+<suppressed ~2 debug messages>
+
+6.6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Trojan.
+Optimizing module u_rec.
+Optimizing module u_xmit.
+Optimizing module uart.
+
+6.6.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.6.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Trojan..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \u_rec..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \u_xmit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \uart..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~29 debug messages>
+
+6.6.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Trojan.
+  Optimizing cells in module \u_rec.
+  Optimizing cells in module \u_xmit.
+    New ctrl vector for $pmux cell $procmux$210: { $procmux$106_CMP $auto$opt_reduce.cc:137:opt_pmux$483 }
+  Optimizing cells in module \u_xmit.
+  Optimizing cells in module \uart.
+Performed a total of 1 changes.
+
+6.6.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Trojan'.
+Finding identical cells in module `\u_rec'.
+Finding identical cells in module `\u_xmit'.
+Finding identical cells in module `\uart'.
+Removed a total of 0 cells.
+
+6.6.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.6.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Trojan..
+Finding unused cells or wires in module \u_rec..
+Finding unused cells or wires in module \u_xmit..
+Finding unused cells or wires in module \uart..
+
+6.6.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Trojan.
+Optimizing module u_rec.
+Optimizing module u_xmit.
+Optimizing module uart.
+
+6.6.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.6.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Trojan..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \u_rec..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \u_xmit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \uart..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~29 debug messages>
+
+6.6.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Trojan.
+  Optimizing cells in module \u_rec.
+  Optimizing cells in module \u_xmit.
+  Optimizing cells in module \uart.
+Performed a total of 0 changes.
+
+6.6.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Trojan'.
+Finding identical cells in module `\u_rec'.
+Finding identical cells in module `\u_xmit'.
+Finding identical cells in module `\uart'.
+Removed a total of 0 cells.
+
+6.6.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.6.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Trojan..
+Finding unused cells or wires in module \u_rec..
+Finding unused cells or wires in module \u_xmit..
+Finding unused cells or wires in module \uart..
+
+6.6.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Trojan.
+Optimizing module u_rec.
+Optimizing module u_xmit.
+Optimizing module uart.
+
+6.6.23. Finished OPT passes. (There is nothing left to do.)
+
+6.7. Executing FSM pass (extract and optimize FSM).
+
+6.7.1. Executing FSM_DETECT pass (finding FSMs in design).
+Not marking u_rec.state as FSM state register:
+    Circuit seems to be self-resetting.
+
+6.7.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+6.7.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+6.7.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Trojan..
+Finding unused cells or wires in module \u_rec..
+Finding unused cells or wires in module \u_xmit..
+Finding unused cells or wires in module \uart..
+
+6.7.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+6.7.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+6.7.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+6.7.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+6.8. Executing OPT pass (performing simple optimizations).
+
+6.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Trojan.
+Optimizing module u_rec.
+Optimizing module u_xmit.
+Optimizing module uart.
+
+6.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Trojan'.
+Finding identical cells in module `\u_rec'.
+Finding identical cells in module `\u_xmit'.
+Finding identical cells in module `\uart'.
+Removed a total of 0 cells.
+
+6.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Trojan..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \u_rec..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \u_xmit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \uart..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~29 debug messages>
+
+6.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Trojan.
+  Optimizing cells in module \u_rec.
+  Optimizing cells in module \u_xmit.
+  Optimizing cells in module \uart.
+Performed a total of 0 changes.
+
+6.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Trojan'.
+Finding identical cells in module `\u_rec'.
+Finding identical cells in module `\u_xmit'.
+Finding identical cells in module `\uart'.
+Removed a total of 0 cells.
+
+6.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$469 ($adff) from module Trojan (D = $add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-T500/Trojan.v:14$4_Y, Q = \count_in).
+Adding EN signal on $procdff$464 ($adff) from module Trojan (D = 1'1, Q = \DataSend_ena).
+Adding EN signal on $procdff$444 ($adff) from module u_rec (D = { \rec_datH \par_dataH [7:1] }, Q = \par_dataH).
+Adding EN signal on $procdff$439 ($adff) from module u_rec (D = $0\recd_bitCntrH[3:0], Q = \recd_bitCntrH).
+Adding EN signal on $procdff$419 ($adff) from module u_xmit (D = $0\xmit_ShiftRegH[7:0], Q = \xmit_ShiftRegH).
+Adding EN signal on $procdff$414 ($adff) from module u_xmit (D = $0\bitCountH[3:0], Q = \bitCountH).
+
+6.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Trojan..
+Finding unused cells or wires in module \u_rec..
+Finding unused cells or wires in module \u_xmit..
+Finding unused cells or wires in module \uart..
+Removed 4 unused cells and 3 unused wires.
+<suppressed ~6 debug messages>
+
+6.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Trojan.
+Optimizing module u_rec.
+<suppressed ~1 debug messages>
+Optimizing module u_xmit.
+<suppressed ~2 debug messages>
+Optimizing module uart.
+
+6.8.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.8.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Trojan..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \u_rec..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \u_xmit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \uart..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~25 debug messages>
+
+6.8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Trojan.
+  Optimizing cells in module \u_rec.
+  Optimizing cells in module \u_xmit.
+  Optimizing cells in module \uart.
+Performed a total of 0 changes.
+
+6.8.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Trojan'.
+Finding identical cells in module `\u_rec'.
+Finding identical cells in module `\u_xmit'.
+Finding identical cells in module `\uart'.
+Removed a total of 0 cells.
+
+6.8.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Trojan..
+Finding unused cells or wires in module \u_rec..
+Finding unused cells or wires in module \u_xmit..
+Finding unused cells or wires in module \uart..
+
+6.8.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Trojan.
+Optimizing module u_rec.
+Optimizing module u_xmit.
+Optimizing module uart.
+
+6.8.16. Finished OPT passes. (There is nothing left to do.)
+
+6.9. Executing WREDUCE pass (reducing word size of cells).
+Removed top 31 bits (of 32) from port B of cell u_rec.$add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:57$13 ($add).
+Removed top 28 bits (of 32) from port Y of cell u_rec.$add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:57$13 ($add).
+Removed top 31 bits (of 32) from port B of cell u_rec.$add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:68$18 ($add).
+Removed top 28 bits (of 32) from port Y of cell u_rec.$add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:68$18 ($add).
+Removed top 1 bits (of 4) from port B of cell u_rec.$eq$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:93$23 ($eq).
+Removed top 2 bits (of 3) from mux cell u_rec.$procmux$248 ($mux).
+Removed top 1 bits (of 3) from port B of cell u_rec.$procmux$253_CMP0 ($eq).
+Removed top 1 bits (of 3) from mux cell u_rec.$procmux$276 ($mux).
+Removed top 1 bits (of 3) from port B of cell u_rec.$procmux$281_CMP0 ($eq).
+Removed top 1 bits (of 3) from mux cell u_rec.$procmux$287 ($mux).
+Removed top 1 bits (of 3) from mux cell u_rec.$procmux$306 ($mux).
+Removed top 2 bits (of 3) from port B of cell u_rec.$procmux$309_CMP0 ($eq).
+Removed top 1 bits (of 3) from wire u_rec.$2\next_state[2:0].
+Removed top 1 bits (of 3) from wire u_rec.$3\next_state[2:0].
+Removed top 1 bits (of 3) from wire u_rec.$4\next_state[2:0].
+Removed top 2 bits (of 3) from wire u_rec.$6\next_state[2:0].
+Removed top 28 bits (of 32) from wire u_rec.$add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:57$13_Y.
+Removed top 28 bits (of 32) from wire u_rec.$add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:68$18_Y.
+Removed top 31 bits (of 32) from port B of cell u_xmit.$add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:65$32 ($add).
+Removed top 28 bits (of 32) from port Y of cell u_xmit.$add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:65$32 ($add).
+Removed top 31 bits (of 32) from port B of cell u_xmit.$add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:79$37 ($add).
+Removed top 28 bits (of 32) from port Y of cell u_xmit.$add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:79$37 ($add).
+Removed top 2 bits (of 3) from mux cell u_xmit.$procmux$74 ($mux).
+Removed top 1 bits (of 3) from port B of cell u_xmit.$procmux$106_CMP0 ($eq).
+Removed top 2 bits (of 3) from mux cell u_xmit.$procmux$120 ($mux).
+Removed top 1 bits (of 3) from port B of cell u_xmit.$procmux$123_CMP0 ($eq).
+Removed top 1 bits (of 3) from mux cell u_xmit.$procmux$149 ($mux).
+Removed top 1 bits (of 2) from port B of cell u_xmit.$procmux$241_CMP0 ($eq).
+Removed top 1 bits (of 3) from wire u_xmit.$2\next_state_h[2:0].
+Removed top 2 bits (of 3) from wire u_xmit.$3\next_state_h[2:0].
+Removed top 2 bits (of 3) from wire u_xmit.$5\next_state_h[2:0].
+Removed top 28 bits (of 32) from wire u_xmit.$add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:65$32_Y.
+
+6.10. Executing PEEPOPT pass (run peephole optimizers).
+
+6.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Trojan..
+Finding unused cells or wires in module \u_rec..
+Finding unused cells or wires in module \u_xmit..
+Finding unused cells or wires in module \uart..
+Removed 0 unused cells and 10 unused wires.
+<suppressed ~2 debug messages>
+
+6.12. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module Trojan:
+  creating $macc model for $add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-T500/Trojan.v:14$4 ($add).
+  creating $alu model for $macc $add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-T500/Trojan.v:14$4.
+  creating $alu cell for $add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-T500/Trojan.v:14$4: $auto$alumacc.cc:495:replace_alu$506
+  created 1 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module u_rec:
+  creating $macc model for $add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:57$13 ($add).
+  creating $macc model for $add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:68$18 ($add).
+  creating $alu model for $macc $add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:68$18.
+  creating $alu model for $macc $add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:57$13.
+  creating $alu cell for $add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:57$13: $auto$alumacc.cc:495:replace_alu$509
+  creating $alu cell for $add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_rec.v:68$18: $auto$alumacc.cc:495:replace_alu$512
+  created 2 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module u_xmit:
+  creating $macc model for $add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:65$32 ($add).
+  creating $macc model for $add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:79$37 ($add).
+  creating $alu model for $macc $add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:79$37.
+  creating $alu model for $macc $add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:65$32.
+  creating $alu cell for $add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:65$32: $auto$alumacc.cc:495:replace_alu$515
+  creating $alu cell for $add$/home/karthik/ht_multi_v3/hosts/rtl/RS232-common/u_xmit.v:79$37: $auto$alumacc.cc:495:replace_alu$518
+  created 2 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module uart:
+  created 0 $alu and 0 $macc cells.
+
+6.13. Executing SHARE pass (SAT-based resource sharing).
+
+6.14. Executing OPT pass (performing simple optimizations).
+
+6.14.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Trojan.
+Optimizing module u_rec.
+Optimizing module u_xmit.
+Optimizing module uart.
+
+6.14.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Trojan'.
+Finding identical cells in module `\u_rec'.
+Finding identical cells in module `\u_xmit'.
+Finding identical cells in module `\uart'.
+Removed a total of 0 cells.
+
+6.14.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Trojan..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \u_rec..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \u_xmit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \uart..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~25 debug messages>
+
+6.14.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Trojan.
+  Optimizing cells in module \u_rec.
+  Optimizing cells in module \u_xmit.
+  Optimizing cells in module \uart.
+Performed a total of 0 changes.
+
+6.14.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Trojan'.
+Finding identical cells in module `\u_rec'.
+Finding identical cells in module `\u_xmit'.
+<suppressed ~3 debug messages>
+Finding identical cells in module `\uart'.
+Removed a total of 1 cells.
+
+6.14.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.14.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Trojan..
+Finding unused cells or wires in module \u_rec..
+Finding unused cells or wires in module \u_xmit..
+Finding unused cells or wires in module \uart..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+6.14.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Trojan.
+Optimizing module u_rec.
+Optimizing module u_xmit.
+Optimizing module uart.
+
+6.14.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.14.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Trojan..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \u_rec..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \u_xmit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \uart..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~26 debug messages>
+
+6.14.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Trojan.
+  Optimizing cells in module \u_rec.
+  Optimizing cells in module \u_xmit.
+  Optimizing cells in module \uart.
+Performed a total of 0 changes.
+
+6.14.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Trojan'.
+Finding identical cells in module `\u_rec'.
+Finding identical cells in module `\u_xmit'.
+Finding identical cells in module `\uart'.
+Removed a total of 0 cells.
+
+6.14.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.14.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Trojan..
+Finding unused cells or wires in module \u_rec..
+Finding unused cells or wires in module \u_xmit..
+Finding unused cells or wires in module \uart..
+
+6.14.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Trojan.
+Optimizing module u_rec.
+Optimizing module u_xmit.
+Optimizing module uart.
+
+6.14.16. Finished OPT passes. (There is nothing left to do.)
+
+6.15. Executing MEMORY pass.
+
+6.15.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+6.15.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+6.15.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+6.15.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+6.15.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+6.15.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Trojan..
+Finding unused cells or wires in module \u_rec..
+Finding unused cells or wires in module \u_xmit..
+Finding unused cells or wires in module \uart..
+
+6.15.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+6.15.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+6.15.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Trojan..
+Finding unused cells or wires in module \u_rec..
+Finding unused cells or wires in module \u_xmit..
+Finding unused cells or wires in module \uart..
+
+6.15.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+6.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Trojan..
+Finding unused cells or wires in module \u_rec..
+Finding unused cells or wires in module \u_xmit..
+Finding unused cells or wires in module \uart..
+
+6.17. Executing OPT pass (performing simple optimizations).
+
+6.17.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Trojan.
+Optimizing module u_rec.
+<suppressed ~13 debug messages>
+Optimizing module u_xmit.
+<suppressed ~16 debug messages>
+Optimizing module uart.
+
+6.17.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Trojan'.
+Finding identical cells in module `\u_rec'.
+Finding identical cells in module `\u_xmit'.
+Finding identical cells in module `\uart'.
+Removed a total of 0 cells.
+
+6.17.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.17.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Trojan..
+Finding unused cells or wires in module \u_rec..
+Finding unused cells or wires in module \u_xmit..
+Finding unused cells or wires in module \uart..
+Removed 1 unused cells and 13 unused wires.
+<suppressed ~3 debug messages>
+
+6.17.5. Finished fast OPT passes.
+
+6.18. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+6.19. Executing OPT pass (performing simple optimizations).
+
+6.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Trojan.
+Optimizing module u_rec.
+Optimizing module u_xmit.
+Optimizing module uart.
+
+6.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Trojan'.
+Finding identical cells in module `\u_rec'.
+Finding identical cells in module `\u_xmit'.
+Finding identical cells in module `\uart'.
+Removed a total of 0 cells.
+
+6.19.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Trojan..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \u_rec..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \u_xmit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \uart..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~18 debug messages>
+
+6.19.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Trojan.
+  Optimizing cells in module \u_rec.
+    Consolidated identical input bits for $mux cell $procmux$276:
+      Old ports: A=2'11, B=2'01, Y=$4\next_state[2:0]
+      New ports: A=1'1, B=1'0, Y=$4\next_state[2:0] [1]
+      New connections: $4\next_state[2:0] [0] = 1'1
+  Optimizing cells in module \u_rec.
+  Optimizing cells in module \u_xmit.
+    Consolidated identical input bits for $mux cell $procmux$149:
+      Old ports: A=2'00, B=2'10, Y=$2\next_state_h[2:0]
+      New ports: A=1'0, B=1'1, Y=$2\next_state_h[2:0] [1]
+      New connections: $2\next_state_h[2:0] [0] = 1'0
+    Consolidated identical input bits for $mux cell $procmux$59:
+      Old ports: A=3'101, B=3'000, Y=$6\next_state_h[2:0]
+      New ports: A=1'1, B=1'0, Y=$6\next_state_h[2:0] [0]
+      New connections: $6\next_state_h[2:0] [2:1] = { $6\next_state_h[2:0] [0] 1'0 }
+  Optimizing cells in module \u_xmit.
+  Optimizing cells in module \uart.
+Performed a total of 3 changes.
+
+6.19.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Trojan'.
+Finding identical cells in module `\u_rec'.
+Finding identical cells in module `\u_xmit'.
+Finding identical cells in module `\uart'.
+Removed a total of 0 cells.
+
+6.19.6. Executing OPT_SHARE pass.
+
+6.19.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.19.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Trojan..
+Finding unused cells or wires in module \u_rec..
+Finding unused cells or wires in module \u_xmit..
+Finding unused cells or wires in module \uart..
+
+6.19.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Trojan.
+Optimizing module u_rec.
+<suppressed ~1 debug messages>
+Optimizing module u_xmit.
+<suppressed ~2 debug messages>
+Optimizing module uart.
+
+6.19.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.19.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Trojan..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \u_rec..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \u_xmit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \uart..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~18 debug messages>
+
+6.19.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Trojan.
+  Optimizing cells in module \u_rec.
+  Optimizing cells in module \u_xmit.
+  Optimizing cells in module \uart.
+Performed a total of 0 changes.
+
+6.19.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Trojan'.
+Finding identical cells in module `\u_rec'.
+Finding identical cells in module `\u_xmit'.
+<suppressed ~3 debug messages>
+Finding identical cells in module `\uart'.
+Removed a total of 1 cells.
+
+6.19.14. Executing OPT_SHARE pass.
+
+6.19.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.19.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Trojan..
+Finding unused cells or wires in module \u_rec..
+Finding unused cells or wires in module \u_xmit..
+Finding unused cells or wires in module \uart..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+6.19.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Trojan.
+Optimizing module u_rec.
+Optimizing module u_xmit.
+Optimizing module uart.
+
+6.19.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.19.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Trojan..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \u_rec..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \u_xmit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \uart..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~18 debug messages>
+
+6.19.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Trojan.
+  Optimizing cells in module \u_rec.
+  Optimizing cells in module \u_xmit.
+  Optimizing cells in module \uart.
+Performed a total of 0 changes.
+
+6.19.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Trojan'.
+Finding identical cells in module `\u_rec'.
+Finding identical cells in module `\u_xmit'.
+Finding identical cells in module `\uart'.
+Removed a total of 0 cells.
+
+6.19.22. Executing OPT_SHARE pass.
+
+6.19.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.19.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Trojan..
+Finding unused cells or wires in module \u_rec..
+Finding unused cells or wires in module \u_xmit..
+Finding unused cells or wires in module \uart..
+
+6.19.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Trojan.
+Optimizing module u_rec.
+Optimizing module u_xmit.
+Optimizing module uart.
+
+6.19.26. Finished OPT passes. (There is nothing left to do.)
+
+6.20. Executing TECHMAP pass (map to technology primitives).
+
+6.20.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+6.20.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $adff.
+Using template $paramod$32a7b7b86c07519b7537abc18e96f0331f97914d\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $logic_not.
+Using template $paramod$56f7ce6d87f8add68ca646dc02d7695a3189f8e5\_90_pmux for cells of type $pmux.
+Using template $paramod$c5c783b17ab1d780abfad8cfe6563a0a7b47a3b0\_90_pmux for cells of type $pmux.
+Using template $paramod$521ce43182eecb9f60c72393a788160d2c356bf5\_90_pmux for cells of type $pmux.
+Using extmapper simplemap for cells of type $adffe.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000100 for cells of type $lcu.
+Using extmapper simplemap for cells of type $or.
+Using template $paramod$d31bf4d7d72e59528d18fbd4f322e9d608532043\_90_pmux for cells of type $pmux.
+Using template $paramod$6a42b6fefed750f8a1c58eab59479d960557103c\_90_alu for cells of type $alu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100000 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~769 debug messages>
+
+6.21. Executing OPT pass (performing simple optimizations).
+
+6.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Trojan.
+<suppressed ~251 debug messages>
+Optimizing module u_rec.
+<suppressed ~91 debug messages>
+Optimizing module u_xmit.
+<suppressed ~97 debug messages>
+Optimizing module uart.
+
+6.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Trojan'.
+<suppressed ~99 debug messages>
+Finding identical cells in module `\u_rec'.
+<suppressed ~69 debug messages>
+Finding identical cells in module `\u_xmit'.
+<suppressed ~60 debug messages>
+Finding identical cells in module `\uart'.
+Removed a total of 76 cells.
+
+6.21.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.21.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Trojan..
+Finding unused cells or wires in module \u_rec..
+Finding unused cells or wires in module \u_xmit..
+Finding unused cells or wires in module \uart..
+Removed 19 unused cells and 448 unused wires.
+<suppressed ~22 debug messages>
+
+6.21.5. Finished fast OPT passes.
+
+6.22. Executing ABC pass (technology mapping using ABC).
+
+6.22.1. Extracting gate netlist of module `\Trojan' to `<abc-temp-dir>/input.blif'..
+Extracted 159 gates and 205 wires to a netlist network with 45 inputs and 43 outputs.
+
+6.22.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+6.22.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        1
+ABC RESULTS:            ANDNOT cells:       25
+ABC RESULTS:              NAND cells:       16
+ABC RESULTS:               NOT cells:        1
+ABC RESULTS:                OR cells:       26
+ABC RESULTS:              XNOR cells:       15
+ABC RESULTS:               XOR cells:       16
+ABC RESULTS:        internal signals:      117
+ABC RESULTS:           input signals:       45
+ABC RESULTS:          output signals:       43
+Removing temp directory.
+
+6.22.2. Extracting gate netlist of module `\u_rec' to `<abc-temp-dir>/input.blif'..
+Extracted 83 gates and 97 wires to a netlist network with 12 inputs and 14 outputs.
+
+6.22.2.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+6.22.2.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        1
+ABC RESULTS:            ANDNOT cells:       26
+ABC RESULTS:               MUX cells:        6
+ABC RESULTS:              NAND cells:        5
+ABC RESULTS:               NOR cells:        2
+ABC RESULTS:               NOT cells:        5
+ABC RESULTS:                OR cells:        7
+ABC RESULTS:             ORNOT cells:        7
+ABC RESULTS:              XNOR cells:        3
+ABC RESULTS:               XOR cells:        5
+ABC RESULTS:        internal signals:       71
+ABC RESULTS:           input signals:       12
+ABC RESULTS:          output signals:       14
+Removing temp directory.
+
+6.22.3. Extracting gate netlist of module `\u_xmit' to `<abc-temp-dir>/input.blif'..
+Extracted 110 gates and 143 wires to a netlist network with 31 inputs and 26 outputs.
+
+6.22.3.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+6.22.3.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:            ANDNOT cells:       31
+ABC RESULTS:               MUX cells:       13
+ABC RESULTS:              NAND cells:        4
+ABC RESULTS:               NOR cells:        2
+ABC RESULTS:               NOT cells:        2
+ABC RESULTS:                OR cells:       19
+ABC RESULTS:             ORNOT cells:        9
+ABC RESULTS:              XNOR cells:        3
+ABC RESULTS:               XOR cells:        3
+ABC RESULTS:        internal signals:       86
+ABC RESULTS:           input signals:       31
+ABC RESULTS:          output signals:       26
+Removing temp directory.
+
+6.22.4. Extracting gate netlist of module `\uart' to `<abc-temp-dir>/input.blif'..
+Extracted 0 gates and 0 wires to a netlist network with 0 inputs and 0 outputs.
+Don't call ABC as there is nothing to map.
+Removing temp directory.
+
+6.23. Executing OPT pass (performing simple optimizations).
+
+6.23.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Trojan.
+Optimizing module u_rec.
+<suppressed ~10 debug messages>
+Optimizing module u_xmit.
+<suppressed ~1 debug messages>
+Optimizing module uart.
+
+6.23.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Trojan'.
+Finding identical cells in module `\u_rec'.
+Finding identical cells in module `\u_xmit'.
+Finding identical cells in module `\uart'.
+Removed a total of 0 cells.
+
+6.23.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.23.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Trojan..
+Finding unused cells or wires in module \u_rec..
+Finding unused cells or wires in module \u_xmit..
+Finding unused cells or wires in module \uart..
+Removed 2 unused cells and 344 unused wires.
+<suppressed ~13 debug messages>
+
+6.23.5. Finished fast OPT passes.
+
+6.24. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `uart'. Setting top module to uart.
+
+6.24.1. Analyzing design hierarchy..
+Top module:  \uart
+Used module:     \u_rec
+Used module:     \u_xmit
+Used module:         \Trojan
+
+6.24.2. Analyzing design hierarchy..
+Top module:  \uart
+Used module:     \u_rec
+Used module:     \u_xmit
+Used module:         \Trojan
+Removed 0 unused modules.
+
+6.25. Printing statistics.
+
+=== Trojan ===
+
+   Number of wires:                 78
+   Number of wire bits:            193
+   Number of public wires:          18
+   Number of public wire bits:      71
+   Number of ports:                 16
+   Number of port bits:             38
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                133
+     $_ANDNOT_                      25
+     $_AND_                          1
+     $_DFFE_PN0N_                    1
+     $_DFFE_PN0P_                   32
+     $_NAND_                        16
+     $_NOT_                          1
+     $_OR_                          26
+     $_XNOR_                        15
+     $_XOR_                         16
+
+=== u_rec ===
+
+   Number of wires:                 69
+   Number of wire bits:             99
+   Number of public wires:          14
+   Number of public wire bits:      38
+   Number of ports:                  5
+   Number of port bits:             12
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 87
+     $_ANDNOT_                      26
+     $_AND_                          1
+     $_DFFE_PN0P_                   12
+     $_DFF_PN0_                      7
+     $_DFF_PN1_                      3
+     $_MUX_                          6
+     $_NAND_                         5
+     $_NOR_                          2
+     $_NOT_                          3
+     $_ORNOT_                        7
+     $_OR_                           7
+     $_XNOR_                         3
+     $_XOR_                          5
+
+=== u_xmit ===
+
+   Number of wires:                 87
+   Number of wire bits:            135
+   Number of public wires:          20
+   Number of public wire bits:      55
+   Number of ports:                  6
+   Number of port bits:             13
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                109
+     $_ANDNOT_                      31
+     $_AND_                          2
+     $_DFFE_PN0P_                   12
+     $_DFF_PN0_                      8
+     $_MUX_                         13
+     $_NAND_                         4
+     $_NOR_                          2
+     $_NOT_                          2
+     $_ORNOT_                        9
+     $_OR_                          19
+     $_XNOR_                         3
+     $_XOR_                          3
+     Trojan                          1
+
+=== uart ===
+
+   Number of wires:                 11
+   Number of wire bits:             39
+   Number of public wires:          11
+   Number of public wire bits:      39
+   Number of ports:                  9
+   Number of port bits:             23
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 18
+     $_DFF_PN0_                     16
+     u_rec                           1
+     u_xmit                          1
+
+=== design hierarchy ===
+
+   uart                              1
+     u_rec                           1
+     u_xmit                          1
+       Trojan                        1
+
+   Number of wires:                245
+   Number of wire bits:            466
+   Number of public wires:          63
+   Number of public wire bits:     203
+   Number of ports:                 36
+   Number of port bits:             86
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                344
+     $_ANDNOT_                      82
+     $_AND_                          4
+     $_DFFE_PN0N_                    1
+     $_DFFE_PN0P_                   56
+     $_DFF_PN0_                     31
+     $_DFF_PN1_                      3
+     $_MUX_                         19
+     $_NAND_                        25
+     $_NOR_                          4
+     $_NOT_                          6
+     $_ORNOT_                       16
+     $_OR_                          52
+     $_XNOR_                        21
+     $_XOR_                         24
+
+6.26. Executing CHECK pass (checking for obvious problems).
+Checking module Trojan...
+Checking module u_rec...
+Checking module u_xmit...
+Checking module uart...
+Found and reported 0 problems.
+
+7. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+7.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\Trojan':
+  mapped 33 $_DFF_PN0_ cells to \DFFR_X1 cells.
+Mapping DFF cells in module `\u_rec':
+  mapped 19 $_DFF_PN0_ cells to \DFFR_X1 cells.
+  mapped 3 $_DFF_PN1_ cells to \DFFS_X1 cells.
+Mapping DFF cells in module `\u_xmit':
+  mapped 20 $_DFF_PN0_ cells to \DFFR_X1 cells.
+Mapping DFF cells in module `\uart':
+  mapped 16 $_DFF_PN0_ cells to \DFFR_X1 cells.
+
+8. Executing ABC pass (technology mapping using ABC).
+
+8.1. Extracting gate netlist of module `\Trojan' to `<abc-temp-dir>/input.blif'..
+Extracted 133 gates and 180 wires to a netlist network with 46 inputs and 43 outputs.
+
+8.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /home/karthik/ht_multi_v3/y/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.08 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/home/karthik/ht_multi_v3/y/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use).  Time =     0.14 sec
+ABC: Memory =   11.38 MB. Time =     0.14 sec
+ABC: Warning: Detected 2 multi-output gates (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+8.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:       22
+ABC RESULTS:           AND4_X1 cells:        8
+ABC RESULTS:          AOI21_X1 cells:        8
+ABC RESULTS:            INV_X1 cells:        6
+ABC RESULTS:          NAND2_X1 cells:       12
+ABC RESULTS:          NAND3_X1 cells:        1
+ABC RESULTS:          NAND4_X1 cells:        1
+ABC RESULTS:           NOR2_X1 cells:       17
+ABC RESULTS:           NOR3_X1 cells:        1
+ABC RESULTS:          OAI21_X1 cells:       21
+ABC RESULTS:          XNOR2_X1 cells:        7
+ABC RESULTS:           XOR2_X1 cells:        1
+ABC RESULTS:        internal signals:       91
+ABC RESULTS:           input signals:       46
+ABC RESULTS:          output signals:       43
+Removing temp directory.
+
+8.2. Extracting gate netlist of module `\u_rec' to `<abc-temp-dir>/input.blif'..
+Extracted 77 gates and 100 wires to a netlist network with 23 inputs and 20 outputs.
+
+8.2.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /home/karthik/ht_multi_v3/y/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.08 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/home/karthik/ht_multi_v3/y/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use).  Time =     0.12 sec
+ABC: Memory =   11.38 MB. Time =     0.12 sec
+ABC: Warning: Detected 2 multi-output gates (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+8.2.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:        2
+ABC RESULTS:         AOI211_X1 cells:        1
+ABC RESULTS:          AOI21_X1 cells:        5
+ABC RESULTS:          AOI22_X1 cells:        2
+ABC RESULTS:            INV_X1 cells:        7
+ABC RESULTS:           MUX2_X1 cells:       10
+ABC RESULTS:          NAND2_X1 cells:       11
+ABC RESULTS:          NAND3_X1 cells:        2
+ABC RESULTS:          NAND4_X1 cells:        1
+ABC RESULTS:           NOR2_X1 cells:        9
+ABC RESULTS:           NOR3_X1 cells:        3
+ABC RESULTS:           NOR4_X1 cells:        2
+ABC RESULTS:          OAI21_X1 cells:        3
+ABC RESULTS:          OAI22_X1 cells:        1
+ABC RESULTS:            OR2_X1 cells:        1
+ABC RESULTS:          XNOR2_X1 cells:        3
+ABC RESULTS:        internal signals:       57
+ABC RESULTS:           input signals:       23
+ABC RESULTS:          output signals:       20
+Removing temp directory.
+
+8.3. Extracting gate netlist of module `\u_xmit' to `<abc-temp-dir>/input.blif'..
+Extracted 100 gates and 132 wires to a netlist network with 32 inputs and 24 outputs.
+
+8.3.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /home/karthik/ht_multi_v3/y/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.09 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/home/karthik/ht_multi_v3/y/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use).  Time =     0.13 sec
+ABC: Memory =   11.38 MB. Time =     0.13 sec
+ABC: Warning: Detected 2 multi-output gates (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+8.3.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:        2
+ABC RESULTS:           AND3_X1 cells:        3
+ABC RESULTS:         AOI211_X1 cells:        1
+ABC RESULTS:          AOI21_X1 cells:        6
+ABC RESULTS:          AOI22_X1 cells:        8
+ABC RESULTS:            INV_X1 cells:       18
+ABC RESULTS:          NAND2_X1 cells:       13
+ABC RESULTS:          NAND3_X1 cells:        7
+ABC RESULTS:          NAND4_X1 cells:        1
+ABC RESULTS:           NOR2_X1 cells:        8
+ABC RESULTS:           NOR3_X1 cells:        5
+ABC RESULTS:           NOR4_X1 cells:        2
+ABC RESULTS:         OAI211_X1 cells:        3
+ABC RESULTS:          OAI21_X1 cells:       10
+ABC RESULTS:            OR4_X1 cells:        1
+ABC RESULTS:        internal signals:       76
+ABC RESULTS:           input signals:       32
+ABC RESULTS:          output signals:       24
+Removing temp directory.
+
+8.4. Extracting gate netlist of module `\uart' to `<abc-temp-dir>/input.blif'..
+Extracted 0 gates and 0 wires to a netlist network with 0 inputs and 0 outputs.
+Don't call ABC as there is nothing to map.
+Removing temp directory.
+
+9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Trojan..
+Finding unused cells or wires in module \u_rec..
+Finding unused cells or wires in module \u_xmit..
+Finding unused cells or wires in module \uart..
+Removed 0 unused cells and 375 unused wires.
+<suppressed ~5 debug messages>
+
+10. Executing Verilog backend.
+Dumping module `\Trojan'.
+Dumping module `\u_rec'.
+Dumping module `\u_xmit'.
+Dumping module `\uart'.
+
+11. Printing statistics.
+
+=== Trojan ===
+
+   Number of wires:                146
+   Number of wire bits:            230
+   Number of public wires:          18
+   Number of public wire bits:      71
+   Number of ports:                 16
+   Number of port bits:             38
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                138
+     AND2_X1                        22
+     AND4_X1                         8
+     AOI21_X1                        8
+     DFFR_X1                        33
+     INV_X1                          6
+     NAND2_X1                       12
+     NAND3_X1                        1
+     NAND4_X1                        1
+     NOR2_X1                        17
+     NOR3_X1                         1
+     OAI21_X1                       21
+     XNOR2_X1                        7
+     XOR2_X1                         1
+
+   Chip area for module '\Trojan': 285.152000
+     of which used for sequential elements: 175.560000 (61.57%)
+
+=== u_rec ===
+
+   Number of wires:                 90
+   Number of wire bits:            110
+   Number of public wires:          12
+   Number of public wire bits:      29
+   Number of ports:                  5
+   Number of port bits:             12
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 85
+     AND2_X1                         2
+     AOI211_X1                       1
+     AOI21_X1                        5
+     AOI22_X1                        2
+     DFFR_X1                        19
+     DFFS_X1                         3
+     INV_X1                          7
+     MUX2_X1                        10
+     NAND2_X1                       11
+     NAND3_X1                        2
+     NAND4_X1                        1
+     NOR2_X1                         9
+     NOR3_X1                         3
+     NOR4_X1                         2
+     OAI21_X1                        3
+     OAI22_X1                        1
+     OR2_X1                          1
+     XNOR2_X1                        3
+
+   Chip area for module '\u_rec': 186.466000
+     of which used for sequential elements: 117.040000 (62.77%)
+
+=== u_xmit ===
+
+   Number of wires:                117
+   Number of wire bits:            155
+   Number of public wires:          20
+   Number of public wire bits:      55
+   Number of ports:                  6
+   Number of port bits:             13
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                109
+     AND2_X1                         2
+     AND3_X1                         3
+     AOI211_X1                       1
+     AOI21_X1                        6
+     AOI22_X1                        8
+     DFFR_X1                        20
+     INV_X1                         18
+     NAND2_X1                       13
+     NAND3_X1                        7
+     NAND4_X1                        1
+     NOR2_X1                         8
+     NOR3_X1                         5
+     NOR4_X1                         2
+     OAI211_X1                       3
+     OAI21_X1                       10
+     OR4_X1                          1
+     Trojan                          1
+
+   Area for cell type \Trojan is unknown!
+
+   Chip area for module '\u_xmit': 190.190000
+     of which used for sequential elements: 106.400000 (55.94%)
+
+=== uart ===
+
+   Number of wires:                 27
+   Number of wire bits:             55
+   Number of public wires:          11
+   Number of public wire bits:      39
+   Number of ports:                  9
+   Number of port bits:             23
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 18
+     DFFR_X1                        16
+     u_rec                           1
+     u_xmit                          1
+
+   Area for cell type \u_rec is unknown!
+   Area for cell type \u_xmit is unknown!
+
+   Chip area for module '\uart': 85.120000
+     of which used for sequential elements: 85.120000 (100.00%)
+
+=== design hierarchy ===
+
+   uart                              1
+     u_rec                           1
+     u_xmit                          1
+       Trojan                        1
+
+   Number of wires:                380
+   Number of wire bits:            550
+   Number of public wires:          61
+   Number of public wire bits:     194
+   Number of ports:                 36
+   Number of port bits:             86
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                347
+     AND2_X1                        26
+     AND3_X1                         3
+     AND4_X1                         8
+     AOI211_X1                       2
+     AOI21_X1                       19
+     AOI22_X1                       10
+     DFFR_X1                        88
+     DFFS_X1                         3
+     INV_X1                         31
+     MUX2_X1                        10
+     NAND2_X1                       36
+     NAND3_X1                       10
+     NAND4_X1                        3
+     NOR2_X1                        34
+     NOR3_X1                         9
+     NOR4_X1                         4
+     OAI211_X1                       3
+     OAI21_X1                       34
+     OAI22_X1                        1
+     OR2_X1                          1
+     OR4_X1                          1
+     XNOR2_X1                       10
+     XOR2_X1                         1
+
+   Chip area for top module '\uart': 746.928000
+     of which used for sequential elements: 175.560000 (23.50%)
+
+End of script. Logfile hash: d1bd370f32, CPU: user 0.50s system 0.04s, MEM: 32.70 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 69% 2x abc (1 sec), 6% 23x opt_expr (0 sec), ...

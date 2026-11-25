@@ -1,0 +1,1382 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Running command `read_verilog  -I/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common /home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v /home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v ; hierarchy -check -top RSACypher; synth -top RSACypher; dfflibmap -liberty /home/karthik/ht_multi_v3/y/lib/NangateOpenCellLibrary_typical.lib; abc -liberty /home/karthik/ht_multi_v3/y/lib/NangateOpenCellLibrary_typical.lib; opt_clean -purge; write_verilog -noattr -noexpr /home/karthik/ht_multi_v3/y/netlists_hosts/BasicRSA-free.v; stat -liberty /home/karthik/ht_multi_v3/y/lib/NangateOpenCellLibrary_typical.lib' --
+
+1. Executing Verilog-2005 frontend: /home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v
+Parsing Verilog input from `/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v' to AST representation.
+Generating RTLIL representation for module `\RSACypher'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: /home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v
+Parsing Verilog input from `/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v' to AST representation.
+Generating RTLIL representation for module `\modmult'.
+Successfully finished Verilog frontend.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1. Analyzing design hierarchy..
+Top module:  \RSACypher
+Used module:     \modmult
+
+3.2. Analyzing design hierarchy..
+Top module:  \RSACypher
+Used module:     \modmult
+Removed 0 unused modules.
+
+4. Executing SYNTH pass.
+
+4.1. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1.1. Analyzing design hierarchy..
+Top module:  \RSACypher
+Used module:     \modmult
+
+4.1.2. Analyzing design hierarchy..
+Top module:  \RSACypher
+Used module:     \modmult
+Removed 0 unused modules.
+
+4.2. Executing PROC pass (convert processes to netlists).
+
+4.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:27$34 in module modmult.
+Marked 2 switch rules as full_case in process $proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:22$32 in module modmult.
+Marked 2 switch rules as full_case in process $proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:71$20 in module RSACypher.
+Marked 2 switch rules as full_case in process $proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:58$17 in module RSACypher.
+Marked 2 switch rules as full_case in process $proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:51$16 in module RSACypher.
+Marked 3 switch rules as full_case in process $proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:38$2 in module RSACypher.
+Removed a total of 0 dead cases.
+
+4.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+4.2.4. Executing PROC_INIT pass (extract init attributes).
+
+4.2.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \reset in `\modmult.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:22$32'.
+Found async reset \reset in `\RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:71$20'.
+Found async reset \reset in `\RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:58$17'.
+Found async reset \reset in `\RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:51$16'.
+Found async reset \reset in `\RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:38$2'.
+
+4.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~23 debug messages>
+
+4.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\modmult.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:27$34'.
+     1/5: $0\prodreg[33:0]
+     2/5: $0\modreg2[33:0]
+     3/5: $0\modreg1[33:0]
+     4/5: $0\mcreg[33:0]
+     5/5: $0\mpreg[31:0]
+Creating decoders for process `\modmult.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:22$32'.
+     1/1: $0\first[0:0]
+Creating decoders for process `\RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:71$20'.
+     1/1: $0\multgo[0:0]
+Creating decoders for process `\RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:58$17'.
+     1/2: $0\tempin[31:0]
+     2/2: $0\sqrin[31:0]
+Creating decoders for process `\RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:51$16'.
+     1/2: $0\root[31:0]
+     2/2: $0\modreg[31:0]
+Creating decoders for process `\RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:47$7'.
+     1/1: $0\cypher[31:0]
+Creating decoders for process `\RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:38$2'.
+     1/2: $0\done[0:0]
+     2/2: $0\count[31:0]
+
+4.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+4.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\modmult.\mpreg' using process `\modmult.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:27$34'.
+  created $dff cell `$procdff$140' with positive edge clock.
+Creating register for signal `\modmult.\mcreg' using process `\modmult.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:27$34'.
+  created $dff cell `$procdff$141' with positive edge clock.
+Creating register for signal `\modmult.\modreg1' using process `\modmult.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:27$34'.
+  created $dff cell `$procdff$142' with positive edge clock.
+Creating register for signal `\modmult.\modreg2' using process `\modmult.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:27$34'.
+  created $dff cell `$procdff$143' with positive edge clock.
+Creating register for signal `\modmult.\prodreg' using process `\modmult.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:27$34'.
+  created $dff cell `$procdff$144' with positive edge clock.
+Creating register for signal `\modmult.\first' using process `\modmult.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:22$32'.
+  created $adff cell `$procdff$147' with positive edge clock and positive level reset.
+Creating register for signal `\RSACypher.\multgo' using process `\RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:71$20'.
+  created $adff cell `$procdff$150' with positive edge clock and positive level reset.
+Creating register for signal `\RSACypher.\sqrin' using process `\RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:58$17'.
+  created $adff cell `$procdff$153' with positive edge clock and positive level reset.
+Creating register for signal `\RSACypher.\tempin' using process `\RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:58$17'.
+  created $adff cell `$procdff$156' with positive edge clock and positive level reset.
+Creating register for signal `\RSACypher.\modreg' using process `\RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:51$16'.
+  created $adff cell `$procdff$159' with positive edge clock and positive level reset.
+Creating register for signal `\RSACypher.\root' using process `\RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:51$16'.
+  created $adff cell `$procdff$162' with positive edge clock and positive level reset.
+Creating register for signal `\RSACypher.\cypher' using process `\RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:47$7'.
+  created $dff cell `$procdff$163' with positive edge clock.
+Creating register for signal `\RSACypher.\count' using process `\RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:38$2'.
+  created $adff cell `$procdff$166' with positive edge clock and positive level reset.
+Creating register for signal `\RSACypher.\done' using process `\RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:38$2'.
+  created $adff cell `$procdff$169' with positive edge clock and positive level reset.
+
+4.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 4 empty switches in `\modmult.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:27$34'.
+Removing empty process `modmult.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:27$34'.
+Found and cleaned up 3 empty switches in `\modmult.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:22$32'.
+Removing empty process `modmult.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:22$32'.
+Found and cleaned up 5 empty switches in `\RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:71$20'.
+Removing empty process `RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:71$20'.
+Found and cleaned up 2 empty switches in `\RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:58$17'.
+Removing empty process `RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:58$17'.
+Found and cleaned up 2 empty switches in `\RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:51$16'.
+Removing empty process `RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:51$16'.
+Found and cleaned up 1 empty switch in `\RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:47$7'.
+Removing empty process `RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:47$7'.
+Found and cleaned up 6 empty switches in `\RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:38$2'.
+Removing empty process `RSACypher.$proc$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/RSACypher.v:38$2'.
+Cleaned up 23 empty switches.
+
+4.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module modmult.
+<suppressed ~8 debug messages>
+Optimizing module RSACypher.
+<suppressed ~11 debug messages>
+
+4.3. Executing OPT_EXPR pass (perform const folding).
+Optimizing module modmult.
+Optimizing module RSACypher.
+
+4.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \modmult..
+Finding unused cells or wires in module \RSACypher..
+Removed 2 unused cells and 75 unused wires.
+<suppressed ~4 debug messages>
+
+4.5. Executing CHECK pass (checking for obvious problems).
+Checking module RSACypher...
+Checking module modmult...
+Found and reported 0 problems.
+
+4.6. Executing OPT pass (performing simple optimizations).
+
+4.6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RSACypher.
+Optimizing module modmult.
+
+4.6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RSACypher'.
+<suppressed ~6 debug messages>
+Finding identical cells in module `\modmult'.
+Removed a total of 2 cells.
+
+4.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \RSACypher..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port A of cell $procmux$124: \done -> 1'1
+      Replacing known input bits on port A of cell $procmux$121: \done -> 1'0
+      Replacing known input bits on port A of cell $procmux$119: \done -> 1'0
+      Replacing known input bits on port A of cell $procmux$90: \multgo -> 1'0
+      Replacing known input bits on port A of cell $procmux$87: \multgo -> 1'0
+      Replacing known input bits on port A of cell $procmux$85: \multgo -> 1'0
+  Analyzing evaluation results.
+Running muxtree optimizer on module \modmult..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port A of cell $ternary$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:18$31: \mcreg1 -> { \mcreg1 [33] 1'0 \mcreg1 [31:0] }
+      Replacing known input bits on port A of cell $procmux$81: \first -> 1'1
+      Replacing known input bits on port A of cell $procmux$78: \first -> 1'0
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~16 debug messages>
+
+4.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \RSACypher.
+  Optimizing cells in module \modmult.
+Performed a total of 0 changes.
+
+4.6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RSACypher'.
+Finding identical cells in module `\modmult'.
+Removed a total of 0 cells.
+
+4.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RSACypher..
+Finding unused cells or wires in module \modmult..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+4.6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RSACypher.
+Optimizing module modmult.
+
+4.6.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.6.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \RSACypher..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \modmult..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~16 debug messages>
+
+4.6.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \RSACypher.
+  Optimizing cells in module \modmult.
+Performed a total of 0 changes.
+
+4.6.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RSACypher'.
+Finding identical cells in module `\modmult'.
+Removed a total of 0 cells.
+
+4.6.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.6.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RSACypher..
+Finding unused cells or wires in module \modmult..
+
+4.6.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RSACypher.
+Optimizing module modmult.
+
+4.6.16. Finished OPT passes. (There is nothing left to do.)
+
+4.7. Executing FSM pass (extract and optimize FSM).
+
+4.7.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+4.7.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+4.7.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+4.7.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RSACypher..
+Finding unused cells or wires in module \modmult..
+
+4.7.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+4.7.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+4.7.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+4.7.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+4.8. Executing OPT pass (performing simple optimizations).
+
+4.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RSACypher.
+Optimizing module modmult.
+
+4.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RSACypher'.
+Finding identical cells in module `\modmult'.
+Removed a total of 0 cells.
+
+4.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \RSACypher..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \modmult..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~16 debug messages>
+
+4.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \RSACypher.
+  Optimizing cells in module \modmult.
+Performed a total of 0 changes.
+
+4.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RSACypher'.
+Finding identical cells in module `\modmult'.
+Removed a total of 0 cells.
+
+4.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$166 ($adff) from module RSACypher (D = $0\count[31:0], Q = \count).
+Adding EN signal on $procdff$163 ($dff) from module RSACypher (D = \tempout, Q = \cypher).
+Adding EN signal on $procdff$162 ($adff) from module RSACypher (D = $0\root[31:0], Q = \root).
+Adding EN signal on $procdff$159 ($adff) from module RSACypher (D = \inMod, Q = \modreg).
+Adding EN signal on $procdff$156 ($adff) from module RSACypher (D = $0\tempin[31:0], Q = \tempin).
+Adding EN signal on $procdff$153 ($adff) from module RSACypher (D = $0\sqrin[31:0], Q = \sqrin).
+Adding EN signal on $procdff$144 ($dff) from module modmult (D = $procmux$42_Y, Q = \prodreg).
+Adding EN signal on $procdff$143 ($dff) from module modmult (D = { 1'0 \modulus 1'0 }, Q = \modreg2).
+Adding EN signal on $procdff$142 ($dff) from module modmult (D = { 2'00 \modulus }, Q = \modreg1).
+Adding EN signal on $procdff$141 ($dff) from module modmult (D = $procmux$65_Y, Q = \mcreg).
+Adding EN signal on $procdff$140 ($dff) from module modmult (D = $procmux$74_Y, Q = \mpreg).
+Setting constant 0-bit at position 32 on $auto$ff.cc:266:slice$208 ($dffe) from module modmult.
+Setting constant 0-bit at position 33 on $auto$ff.cc:266:slice$208 ($dffe) from module modmult.
+Setting constant 0-bit at position 0 on $auto$ff.cc:266:slice$203 ($dffe) from module modmult.
+Setting constant 0-bit at position 33 on $auto$ff.cc:266:slice$203 ($dffe) from module modmult.
+
+4.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RSACypher..
+Finding unused cells or wires in module \modmult..
+Removed 12 unused cells and 12 unused wires.
+<suppressed ~14 debug messages>
+
+4.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RSACypher.
+<suppressed ~1 debug messages>
+Optimizing module modmult.
+<suppressed ~3 debug messages>
+
+4.8.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.8.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \RSACypher..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \modmult..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~12 debug messages>
+
+4.8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \RSACypher.
+  Optimizing cells in module \modmult.
+Performed a total of 0 changes.
+
+4.8.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RSACypher'.
+<suppressed ~9 debug messages>
+Finding identical cells in module `\modmult'.
+<suppressed ~36 debug messages>
+Removed a total of 15 cells.
+
+4.8.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RSACypher..
+Finding unused cells or wires in module \modmult..
+Removed 0 unused cells and 14 unused wires.
+<suppressed ~2 debug messages>
+
+4.8.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RSACypher.
+Optimizing module modmult.
+
+4.8.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.8.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \RSACypher..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \modmult..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~12 debug messages>
+
+4.8.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \RSACypher.
+  Optimizing cells in module \modmult.
+Performed a total of 0 changes.
+
+4.8.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RSACypher'.
+Finding identical cells in module `\modmult'.
+Removed a total of 0 cells.
+
+4.8.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.8.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RSACypher..
+Finding unused cells or wires in module \modmult..
+
+4.8.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RSACypher.
+Optimizing module modmult.
+
+4.8.23. Finished OPT passes. (There is nothing left to do.)
+
+4.9. Executing WREDUCE pass (reducing word size of cells).
+Removed top 2 bits (of 4) from port B of cell RSACypher.$auto$opt_dff.cc:195:make_patterns_logic$176 ($ne).
+Removed top 2 bits (of 34) from port B of cell modmult.$sub$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:13$24 ($sub).
+Removed top 1 bits (of 34) from port B of cell modmult.$sub$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:14$25 ($sub).
+Removed top 2 bits (of 34) from port B of cell modmult.$sub$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:17$30 ($sub).
+Removed top 1 bits (of 34) from mux cell modmult.$ternary$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:18$31 ($mux).
+Removed top 1 bits (of 34) from port Y of cell modmult.$sub$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:17$30 ($sub).
+Removed top 1 bits (of 34) from port A of cell modmult.$sub$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:17$30 ($sub).
+Removed top 1 bits (of 34) from wire modmult.mcreg1.
+Removed top 1 bits (of 34) from wire modmult.mcreg2.
+Removed top 2 bits (of 34) from wire modmult.modreg1.
+
+4.10. Executing PEEPOPT pass (run peephole optimizers).
+
+4.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RSACypher..
+Finding unused cells or wires in module \modmult..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+4.12. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module RSACypher:
+  created 0 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module modmult:
+  creating $macc model for $add$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:12$22 ($add).
+  creating $macc model for $sub$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:13$24 ($sub).
+  creating $macc model for $sub$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:14$25 ($sub).
+  creating $macc model for $sub$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:17$30 ($sub).
+  creating $alu model for $macc $sub$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:17$30.
+  creating $alu model for $macc $sub$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:14$25.
+  creating $alu model for $macc $sub$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:13$24.
+  creating $alu model for $macc $add$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:12$22.
+  creating $alu cell for $add$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:12$22: $auto$alumacc.cc:495:replace_alu$236
+  creating $alu cell for $sub$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:13$24: $auto$alumacc.cc:495:replace_alu$239
+  creating $alu cell for $sub$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:14$25: $auto$alumacc.cc:495:replace_alu$242
+  creating $alu cell for $sub$/home/karthik/ht_multi_v3/hosts/rtl/BasicRSA-common/modmult.v:17$30: $auto$alumacc.cc:495:replace_alu$245
+  created 4 $alu and 0 $macc cells.
+
+4.13. Executing SHARE pass (SAT-based resource sharing).
+
+4.14. Executing OPT pass (performing simple optimizations).
+
+4.14.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RSACypher.
+Optimizing module modmult.
+
+4.14.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RSACypher'.
+Finding identical cells in module `\modmult'.
+Removed a total of 0 cells.
+
+4.14.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \RSACypher..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \modmult..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~12 debug messages>
+
+4.14.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \RSACypher.
+  Optimizing cells in module \modmult.
+Performed a total of 0 changes.
+
+4.14.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RSACypher'.
+Finding identical cells in module `\modmult'.
+Removed a total of 0 cells.
+
+4.14.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.14.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RSACypher..
+Finding unused cells or wires in module \modmult..
+
+4.14.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RSACypher.
+Optimizing module modmult.
+
+4.14.9. Finished OPT passes. (There is nothing left to do.)
+
+4.15. Executing MEMORY pass.
+
+4.15.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+4.15.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+4.15.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+4.15.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+4.15.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+4.15.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RSACypher..
+Finding unused cells or wires in module \modmult..
+
+4.15.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+4.15.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+4.15.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RSACypher..
+Finding unused cells or wires in module \modmult..
+
+4.15.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+4.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RSACypher..
+Finding unused cells or wires in module \modmult..
+
+4.17. Executing OPT pass (performing simple optimizations).
+
+4.17.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RSACypher.
+<suppressed ~13 debug messages>
+Optimizing module modmult.
+<suppressed ~9 debug messages>
+
+4.17.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RSACypher'.
+Finding identical cells in module `\modmult'.
+Removed a total of 0 cells.
+
+4.17.3. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $auto$ff.cc:266:slice$194 ($dffe) from module modmult (D = $procmux$37_Y, Q = \prodreg, rval = 34'0000000000000000000000000000000000).
+
+4.17.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RSACypher..
+Finding unused cells or wires in module \modmult..
+Removed 2 unused cells and 19 unused wires.
+<suppressed ~4 debug messages>
+
+4.17.5. Rerunning OPT passes. (Removed registers in this run.)
+
+4.17.6. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RSACypher.
+Optimizing module modmult.
+
+4.17.7. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RSACypher'.
+Finding identical cells in module `\modmult'.
+Removed a total of 0 cells.
+
+4.17.8. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $auto$ff.cc:266:slice$222 ($dffe) from module modmult (D = \mplier [31], Q = \mpreg [31], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:266:slice$213 ($dffe) from module modmult (D = \mpand [0], Q = \mcreg [0], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:266:slice$213 ($dffe) from module modmult (D = \mcreg2 [31], Q = \mcreg [32], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:266:slice$213 ($dffe) from module modmult (D = \mcreg [32], Q = \mcreg [33], rval = 1'0).
+
+4.17.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RSACypher..
+Finding unused cells or wires in module \modmult..
+
+4.17.10. Rerunning OPT passes. (Removed registers in this run.)
+
+4.17.11. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RSACypher.
+Optimizing module modmult.
+
+4.17.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RSACypher'.
+Finding identical cells in module `\modmult'.
+Removed a total of 0 cells.
+
+4.17.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.17.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RSACypher..
+Finding unused cells or wires in module \modmult..
+
+4.17.15. Finished fast OPT passes.
+
+4.18. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+4.19. Executing OPT pass (performing simple optimizations).
+
+4.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RSACypher.
+Optimizing module modmult.
+
+4.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RSACypher'.
+Finding identical cells in module `\modmult'.
+Removed a total of 0 cells.
+
+4.19.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \RSACypher..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \modmult..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~12 debug messages>
+
+4.19.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \RSACypher.
+    Consolidated identical input bits for $mux cell $procmux$138:
+      Old ports: A={ 1'0 \count [31:1] }, B={ 1'0 \inExp [31:1] }, Y=$0\count[31:0]
+      New ports: A=\count [31:1], B=\inExp [31:1], Y=$0\count[31:0] [30:0]
+      New connections: $0\count[31:0] [31] = 1'0
+  Optimizing cells in module \RSACypher.
+  Optimizing cells in module \modmult.
+Performed a total of 1 changes.
+
+4.19.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RSACypher'.
+Finding identical cells in module `\modmult'.
+Removed a total of 0 cells.
+
+4.19.6. Executing OPT_SHARE pass.
+
+4.19.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.19.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RSACypher..
+Finding unused cells or wires in module \modmult..
+
+4.19.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RSACypher.
+Optimizing module modmult.
+
+4.19.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.19.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \RSACypher..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \modmult..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~12 debug messages>
+
+4.19.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \RSACypher.
+  Optimizing cells in module \modmult.
+Performed a total of 0 changes.
+
+4.19.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RSACypher'.
+Finding identical cells in module `\modmult'.
+Removed a total of 0 cells.
+
+4.19.14. Executing OPT_SHARE pass.
+
+4.19.15. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 0-bit at position 31 on $auto$ff.cc:266:slice$170 ($adffe) from module RSACypher.
+
+4.19.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RSACypher..
+Finding unused cells or wires in module \modmult..
+
+4.19.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RSACypher.
+<suppressed ~2 debug messages>
+Optimizing module modmult.
+
+4.19.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.19.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \RSACypher..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \modmult..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~12 debug messages>
+
+4.19.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \RSACypher.
+  Optimizing cells in module \modmult.
+Performed a total of 0 changes.
+
+4.19.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RSACypher'.
+Finding identical cells in module `\modmult'.
+Removed a total of 0 cells.
+
+4.19.22. Executing OPT_SHARE pass.
+
+4.19.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.19.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RSACypher..
+Finding unused cells or wires in module \modmult..
+
+4.19.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RSACypher.
+Optimizing module modmult.
+
+4.19.26. Finished OPT passes. (There is nothing left to do.)
+
+4.20. Executing TECHMAP pass (map to technology primitives).
+
+4.20.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+4.20.2. Continuing TECHMAP pass.
+Using template $paramod$dbef6e48cd28208af1b77a9bd7dfc80580f16131\_90_alu for cells of type $alu.
+Using template $paramod$b1cf2ba56411a264b9836fc0b59f54587037d0a3\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $mux.
+Using template $paramod$ba2b8c117ce4915aa78c6334bae512cf5c3ff68e\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $sdffce.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $adff.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $and.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100010 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100001 for cells of type $lcu.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $adffe.
+No more expansions possible.
+<suppressed ~1096 debug messages>
+
+4.21. Executing OPT pass (performing simple optimizations).
+
+4.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RSACypher.
+<suppressed ~9 debug messages>
+Optimizing module modmult.
+<suppressed ~233 debug messages>
+
+4.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RSACypher'.
+<suppressed ~96 debug messages>
+Finding identical cells in module `\modmult'.
+<suppressed ~291 debug messages>
+Removed a total of 129 cells.
+
+4.21.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.21.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RSACypher..
+Finding unused cells or wires in module \modmult..
+Removed 56 unused cells and 153 unused wires.
+<suppressed ~58 debug messages>
+
+4.21.5. Finished fast OPT passes.
+
+4.22. Executing ABC pass (technology mapping using ABC).
+
+4.22.1. Extracting gate netlist of module `\RSACypher' to `<abc-temp-dir>/input.blif'..
+Extracted 249 gates and 416 wires to a netlist network with 165 inputs and 133 outputs.
+
+4.22.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       33
+ABC RESULTS:            ANDNOT cells:       45
+ABC RESULTS:               MUX cells:       96
+ABC RESULTS:              NAND cells:       32
+ABC RESULTS:               NOR cells:        1
+ABC RESULTS:               NOT cells:        3
+ABC RESULTS:                OR cells:       32
+ABC RESULTS:             ORNOT cells:        4
+ABC RESULTS:        internal signals:      118
+ABC RESULTS:           input signals:      165
+ABC RESULTS:          output signals:      133
+Removing temp directory.
+
+4.22.2. Extracting gate netlist of module `\modmult' to `<abc-temp-dir>/input.blif'..
+Extracted 1238 gates and 1435 wires to a netlist network with 197 inputs and 101 outputs.
+
+4.22.2.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.2.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       27
+ABC RESULTS:            ANDNOT cells:      393
+ABC RESULTS:               MUX cells:      195
+ABC RESULTS:              NAND cells:       38
+ABC RESULTS:               NOR cells:      118
+ABC RESULTS:               NOT cells:      116
+ABC RESULTS:                OR cells:      102
+ABC RESULTS:             ORNOT cells:       57
+ABC RESULTS:              XNOR cells:       37
+ABC RESULTS:               XOR cells:      223
+ABC RESULTS:        internal signals:     1137
+ABC RESULTS:           input signals:      197
+ABC RESULTS:          output signals:      101
+Removing temp directory.
+
+4.23. Executing OPT pass (performing simple optimizations).
+
+4.23.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RSACypher.
+<suppressed ~32 debug messages>
+Optimizing module modmult.
+<suppressed ~46 debug messages>
+
+4.23.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RSACypher'.
+Finding identical cells in module `\modmult'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+4.23.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.23.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RSACypher..
+Finding unused cells or wires in module \modmult..
+Removed 2 unused cells and 1042 unused wires.
+<suppressed ~10 debug messages>
+
+4.23.5. Finished fast OPT passes.
+
+4.24. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `RSACypher'. Setting top module to RSACypher.
+
+4.24.1. Analyzing design hierarchy..
+Top module:  \RSACypher
+Used module:     \modmult
+
+4.24.2. Analyzing design hierarchy..
+Top module:  \RSACypher
+Used module:     \modmult
+Removed 0 unused modules.
+
+4.25. Printing statistics.
+
+=== RSACypher ===
+
+   Number of wires:                144
+   Number of wire bits:            671
+   Number of public wires:          21
+   Number of public wire bits:     424
+   Number of ports:                  8
+   Number of port bits:            132
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                441
+     $_ANDNOT_                      45
+     $_AND_                         33
+     $_DFFE_PP0P_                  159
+     $_DFFE_PP_                     32
+     $_DFF_PP0_                      1
+     $_DFF_PP1_                      1
+     $_MUX_                         96
+     $_NAND_                        32
+     $_NOR_                          1
+     $_NOT_                          3
+     $_ORNOT_                        4
+     $_OR_                          32
+     modmult                         2
+
+=== modmult ===
+
+   Number of wires:               1284
+   Number of wire bits:           1634
+   Number of public wires:          16
+   Number of public wire bits:     366
+   Number of ports:                  8
+   Number of port bits:            132
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1436
+     $_ANDNOT_                     392
+     $_AND_                         27
+     $_DFFE_PP_                     94
+     $_DFF_PP1_                      1
+     $_MUX_                        195
+     $_NAND_                        38
+     $_NOR_                        118
+     $_NOT_                        114
+     $_ORNOT_                       57
+     $_OR_                         102
+     $_SDFFCE_PN0P_                  2
+     $_SDFFCE_PP0P_                 36
+     $_XNOR_                        37
+     $_XOR_                        223
+
+=== design hierarchy ===
+
+   RSACypher                         1
+     modmult                         2
+
+   Number of wires:               2712
+   Number of wire bits:           3939
+   Number of public wires:          53
+   Number of public wire bits:    1156
+   Number of ports:                 24
+   Number of port bits:            396
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               3311
+     $_ANDNOT_                     829
+     $_AND_                         87
+     $_DFFE_PP0P_                  159
+     $_DFFE_PP_                    220
+     $_DFF_PP0_                      1
+     $_DFF_PP1_                      3
+     $_MUX_                        486
+     $_NAND_                       108
+     $_NOR_                        237
+     $_NOT_                        231
+     $_ORNOT_                      118
+     $_OR_                         236
+     $_SDFFCE_PN0P_                  4
+     $_SDFFCE_PP0P_                 72
+     $_XNOR_                        74
+     $_XOR_                        446
+
+4.26. Executing CHECK pass (checking for obvious problems).
+Checking module RSACypher...
+Checking module modmult...
+Found and reported 0 problems.
+
+5. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+5.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\RSACypher':
+  mapped 160 $_DFF_PN0_ cells to \DFFR_X1 cells.
+  mapped 1 $_DFF_PN1_ cells to \DFFS_X1 cells.
+  mapped 32 $_DFF_P_ cells to \DFF_X1 cells.
+Mapping DFF cells in module `\modmult':
+  mapped 1 $_DFF_PN1_ cells to \DFFS_X1 cells.
+  mapped 132 $_DFF_P_ cells to \DFF_X1 cells.
+
+6. Executing ABC pass (technology mapping using ABC).
+
+6.1. Extracting gate netlist of module `\RSACypher' to `<abc-temp-dir>/input.blif'..
+Extracted 598 gates and 957 wires to a netlist network with 359 inputs and 354 outputs.
+
+6.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /home/karthik/ht_multi_v3/y/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.09 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/home/karthik/ht_multi_v3/y/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use).  Time =     0.14 sec
+ABC: Memory =   11.38 MB. Time =     0.14 sec
+ABC: Warning: Detected 2 multi-output gates (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+6.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:        3
+ABC RESULTS:           AND3_X1 cells:        1
+ABC RESULTS:           AND4_X1 cells:        2
+ABC RESULTS:         AOI211_X1 cells:        2
+ABC RESULTS:          AOI21_X1 cells:        1
+ABC RESULTS:          AOI22_X1 cells:       95
+ABC RESULTS:            INV_X1 cells:      228
+ABC RESULTS:           MUX2_X1 cells:      125
+ABC RESULTS:          NAND2_X1 cells:       34
+ABC RESULTS:          NAND3_X1 cells:       33
+ABC RESULTS:          NAND4_X1 cells:        2
+ABC RESULTS:           NOR2_X1 cells:        2
+ABC RESULTS:           NOR3_X1 cells:        2
+ABC RESULTS:           NOR4_X1 cells:        8
+ABC RESULTS:         OAI211_X1 cells:        1
+ABC RESULTS:          OAI21_X1 cells:       35
+ABC RESULTS:            OR2_X1 cells:        1
+ABC RESULTS:        internal signals:      244
+ABC RESULTS:           input signals:      359
+ABC RESULTS:          output signals:      354
+Removing temp directory.
+
+6.2. Extracting gate netlist of module `\modmult' to `<abc-temp-dir>/input.blif'..
+Extracted 1474 gates and 1762 wires to a netlist network with 287 inputs and 166 outputs.
+
+6.2.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /home/karthik/ht_multi_v3/y/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.10 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/home/karthik/ht_multi_v3/y/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use).  Time =     0.14 sec
+ABC: Memory =   11.38 MB. Time =     0.14 sec
+ABC: Warning: Detected 2 multi-output gates (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+6.2.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:       43
+ABC RESULTS:           AND3_X1 cells:       28
+ABC RESULTS:           AND4_X1 cells:        4
+ABC RESULTS:         AOI211_X1 cells:       40
+ABC RESULTS:          AOI21_X1 cells:      109
+ABC RESULTS:         AOI221_X1 cells:       15
+ABC RESULTS:         AOI222_X1 cells:        1
+ABC RESULTS:          AOI22_X1 cells:       13
+ABC RESULTS:            INV_X1 cells:      183
+ABC RESULTS:           MUX2_X1 cells:      112
+ABC RESULTS:          NAND2_X1 cells:       77
+ABC RESULTS:          NAND3_X1 cells:       51
+ABC RESULTS:          NAND4_X1 cells:        3
+ABC RESULTS:           NOR2_X1 cells:      188
+ABC RESULTS:           NOR3_X1 cells:       50
+ABC RESULTS:           NOR4_X1 cells:       11
+ABC RESULTS:         OAI211_X1 cells:       17
+ABC RESULTS:          OAI21_X1 cells:      122
+ABC RESULTS:         OAI221_X1 cells:       15
+ABC RESULTS:          OAI22_X1 cells:       64
+ABC RESULTS:          OAI33_X1 cells:       16
+ABC RESULTS:            OR2_X1 cells:       51
+ABC RESULTS:            OR3_X1 cells:       32
+ABC RESULTS:            OR4_X1 cells:        2
+ABC RESULTS:          XNOR2_X1 cells:       99
+ABC RESULTS:           XOR2_X1 cells:       60
+ABC RESULTS:        internal signals:     1309
+ABC RESULTS:           input signals:      287
+ABC RESULTS:          output signals:      166
+Removing temp directory.
+
+7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RSACypher..
+Finding unused cells or wires in module \modmult..
+Removed 0 unused cells and 2657 unused wires.
+<suppressed ~9 debug messages>
+
+8. Executing Verilog backend.
+Dumping module `\RSACypher'.
+Dumping module `\modmult'.
+
+9. Printing statistics.
+
+=== RSACypher ===
+
+   Number of wires:                786
+   Number of wire bits:           1127
+   Number of public wires:          18
+   Number of public wire bits:     359
+   Number of ports:                  8
+   Number of port bits:            132
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                770
+     AND2_X1                         3
+     AND3_X1                         1
+     AND4_X1                         2
+     AOI211_X1                       2
+     AOI21_X1                        1
+     AOI22_X1                       95
+     DFFR_X1                       160
+     DFFS_X1                         1
+     DFF_X1                         32
+     INV_X1                        228
+     MUX2_X1                       125
+     NAND2_X1                       34
+     NAND3_X1                       33
+     NAND4_X1                        2
+     NOR2_X1                         2
+     NOR3_X1                         2
+     NOR4_X1                         8
+     OAI211_X1                       1
+     OAI21_X1                       35
+     OR2_X1                          1
+     modmult                         2
+
+   Area for cell type \modmult is unknown!
+
+   Chip area for module '\RSACypher': 1611.960000
+     of which used for sequential elements: 1001.224000 (62.11%)
+
+=== modmult ===
+
+   Number of wires:               1519
+   Number of wire bits:           1771
+   Number of public wires:          12
+   Number of public wire bits:     264
+   Number of ports:                  8
+   Number of port bits:            132
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1539
+     AND2_X1                        43
+     AND3_X1                        28
+     AND4_X1                         4
+     AOI211_X1                      40
+     AOI21_X1                      109
+     AOI221_X1                      15
+     AOI222_X1                       1
+     AOI22_X1                       13
+     DFFS_X1                         1
+     DFF_X1                        132
+     INV_X1                        183
+     MUX2_X1                       112
+     NAND2_X1                       77
+     NAND3_X1                       51
+     NAND4_X1                        3
+     NOR2_X1                       188
+     NOR3_X1                        50
+     NOR4_X1                        11
+     OAI211_X1                      17
+     OAI21_X1                      122
+     OAI221_X1                      15
+     OAI22_X1                       64
+     OAI33_X1                       16
+     OR2_X1                         51
+     OR3_X1                         32
+     OR4_X1                          2
+     XNOR2_X1                       99
+     XOR2_X1                        60
+
+   Chip area for module '\modmult': 2192.638000
+     of which used for sequential elements: 602.224000 (27.47%)
+
+=== design hierarchy ===
+
+   RSACypher                         1
+     modmult                         2
+
+   Number of wires:               3824
+   Number of wire bits:           4669
+   Number of public wires:          42
+   Number of public wire bits:     887
+   Number of ports:                 24
+   Number of port bits:            396
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               3846
+     AND2_X1                        89
+     AND3_X1                        57
+     AND4_X1                        10
+     AOI211_X1                      82
+     AOI21_X1                      219
+     AOI221_X1                      30
+     AOI222_X1                       2
+     AOI22_X1                      121
+     DFFR_X1                       160
+     DFFS_X1                         3
+     DFF_X1                        296
+     INV_X1                        594
+     MUX2_X1                       349
+     NAND2_X1                      188
+     NAND3_X1                      135
+     NAND4_X1                        8
+     NOR2_X1                       378
+     NOR3_X1                       102
+     NOR4_X1                        30
+     OAI211_X1                      35
+     OAI21_X1                      279
+     OAI221_X1                      30
+     OAI22_X1                      128
+     OAI33_X1                       32
+     OR2_X1                        103
+     OR3_X1                         64
+     OR4_X1                          4
+     XNOR2_X1                      198
+     XOR2_X1                       120
+
+   Chip area for top module '\RSACypher': 5997.236000
+     of which used for sequential elements: 602.224000 (10.04%)
+
+End of script. Logfile hash: 5c01e0540f, CPU: user 0.81s system 0.04s, MEM: 36.31 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 66% 2x abc (1 sec), 8% 23x opt_clean (0 sec), ...

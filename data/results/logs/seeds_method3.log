@@ -1,0 +1,7 @@
+[2026-11-01 19:02:34] seeds 1-2: UART, RSA, AES in parallel
+[2026-11-01 19:30:06] UART done
+[2026-11-01 19:30:06] RSA done
+[2026-11-01 20:06:50] AES done
+wrote y/results/4_design_level/SUMMARY_DESIGN_LEVEL.md
+wrote y/results/3_cross_circuit/SUMMARY_3_SEEDS.md
+[2026-11-01 20:06:50] ALL DONE -- y/results/4_design_level/SUMMARY_DESIGN_LEVEL.md, y/results/3_cross_circuit/SUMMARY_3_SEEDS.md

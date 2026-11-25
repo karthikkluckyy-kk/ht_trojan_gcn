@@ -1,0 +1,24 @@
+ONLY: running for AES-T1700
+---- Icarus: AES-T1700 ----
+tb/tb_t300.v:23: warning: Port 6 (trojan_obs) of top expects 1 bits, got 64.
+tb/tb_t300.v:23:        : Padding 63 high bits of the expression.
+KAT PASS
+SIM DONE cycles=200 mode=0
+ok:   AES-T1700: KAT PASS, VCD 178M
+---- Icarus: AES-T1700-free ----
+KAT PASS
+SIM DONE cycles=200 mode=0
+ok:   AES-T1700-free: KAT PASS, VCD 177M
+ONLY: running for AES-T1700
+/home/karthik/ht_multi_v3/y/vcd/AES-T1700.vcd: 31866243 lines, 27354658 value changes in scope 'tb_t300.dut.'
+811795 nets/bits written to /home/karthik/ht_multi_v3/y/power_toggle/AES-T1700.csv, 805814 toggled at least once
+/home/karthik/ht_multi_v3/y/vcd/AES-T1700-free.vcd: 31826662 lines, 27329290 value changes in scope 'tb_t300.dut.'
+804095 nets/bits written to /home/karthik/ht_multi_v3/y/power_toggle/AES-T1700-free.csv, 803935 toggled at least once
+ONLY: running for AES-T1700
+tb/tb_t300.v:23: warning: Port 6 (trojan_obs) of top expects 1 bits, got 64.
+tb/tb_t300.v:23:        : Padding 63 high bits of the expression.
+811795 nets/bits written to /home/karthik/ht_multi_v3/y/power_keyvar/AES-T1700.csv, 805592 toggled at least once
+ok:   AES-T1700 keyvar
+811795 nets/bits written to /home/karthik/ht_multi_v3/y/power_ptvar/AES-T1700.csv, 737163 toggled at least once
+ok:   AES-T1700 ptvar
+ok:   contrast simulations done

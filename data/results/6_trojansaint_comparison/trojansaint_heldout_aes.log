@@ -1,0 +1,61 @@
+/home/karthik/miniconda3/lib/python3.14/site-packages/torch/jit/_script.py:1485: FutureWarning: `torch.jit.script` is not supported in Python 3.14+ and may break. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/home/karthik/ht_multi_v3/scripts/trojansaint_baseline.py:108: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:848.)
+  return torch.sparse_coo_tensor(torch.tensor(np.stack([rows, cols])), torch.tensor(val), (n, n)).coalesce()
+features: 14 gate types + 6 = 20
+[  1084s] seed 0 test AES-T100       val 1.000/1.000 th 0.0755 | PR-AUC 0.995 TPR 0.986 TNR 1.000 P 1.000 flagged 68
+[  1086s] seed 0 test AES-T700       val 1.000/1.000 th 0.0755 | PR-AUC 0.980 TPR 0.967 TNR 1.000 P 1.000 flagged 175
+[  1087s] seed 0 test AES-T800       val 1.000/1.000 th 0.0755 | PR-AUC 0.984 TPR 0.963 TNR 1.000 P 1.000 flagged 260
+[  1089s] seed 0 test AES-T900       val 1.000/1.000 th 0.0755 | PR-AUC 0.995 TPR 0.988 TNR 1.000 P 1.000 flagged 684
+[  1090s] seed 0 test AES-T1100      val 1.000/1.000 th 0.0755 | PR-AUC 0.996 TPR 0.986 TNR 1.000 P 1.000 flagged 278
+[  1092s] seed 0 test AES-T1200      val 1.000/1.000 th 0.0755 | PR-AUC 0.999 TPR 0.994 TNR 1.000 P 1.000 flagged 699
+[  1935s] seed 1 test AES-T100       val 0.953/0.923 th 0.0005 | PR-AUC 1.000 TPR 1.000 TNR 0.999 P 0.291 flagged 237
+[  1937s] seed 1 test AES-T700       val 0.953/0.923 th 0.0005 | PR-AUC 0.987 TPR 0.989 TNR 0.999 P 0.516 flagged 347
+[  1938s] seed 1 test AES-T800       val 0.953/0.923 th 0.0005 | PR-AUC 0.986 TPR 0.985 TNR 0.999 P 0.613 flagged 434
+[  1940s] seed 1 test AES-T900       val 0.953/0.923 th 0.0005 | PR-AUC 0.793 TPR 0.767 TNR 0.999 P 0.760 flagged 699
+[  1941s] seed 1 test AES-T1100      val 0.953/0.923 th 0.0005 | PR-AUC 0.997 TPR 0.996 TNR 0.999 P 0.626 flagged 449
+[  1943s] seed 1 test AES-T1200      val 0.953/0.923 th 0.0005 | PR-AUC 0.799 TPR 0.772 TNR 0.999 P 0.764 flagged 711
+[  2781s] seed 2 test AES-T100       val 1.000/1.000 th 0.1480 | PR-AUC 1.000 TPR 1.000 TNR 1.000 P 1.000 flagged 69
+[  2783s] seed 2 test AES-T700       val 1.000/1.000 th 0.1480 | PR-AUC 0.970 TPR 0.961 TNR 1.000 P 1.000 flagged 174
+[  2784s] seed 2 test AES-T800       val 1.000/1.000 th 0.1480 | PR-AUC 0.925 TPR 0.863 TNR 1.000 P 1.000 flagged 233
+[  2786s] seed 2 test AES-T900       val 1.000/1.000 th 0.1480 | PR-AUC 0.989 TPR 0.970 TNR 1.000 P 1.000 flagged 671
+[  2787s] seed 2 test AES-T1100      val 1.000/1.000 th 0.1480 | PR-AUC 0.993 TPR 0.961 TNR 1.000 P 1.000 flagged 271
+[  2789s] seed 2 test AES-T1200      val 1.000/1.000 th 0.1480 | PR-AUC 0.998 TPR 0.984 TNR 1.000 P 1.000 flagged 692
+[  3613s] seed 0 test AES-T600       val 1.000/1.000 th 0.0025 | PR-AUC 1.000 TPR 1.000 TNR 1.000 P 0.986 flagged 1133
+[  3615s] seed 0 test AES-T1600      val 1.000/1.000 th 0.0025 | PR-AUC 0.999 TPR 0.993 TNR 1.000 P 0.983 flagged 927
+[  3616s] seed 0 test AES-T1700      val 1.000/1.000 th 0.0025 | PR-AUC 1.000 TPR 0.996 TNR 1.000 P 0.988 flagged 1334
+[  4457s] seed 1 test AES-T600       val 1.000/1.000 th 0.0005 | PR-AUC 1.000 TPR 1.000 TNR 1.000 P 0.969 flagged 1153
+[  4459s] seed 1 test AES-T1600      val 1.000/1.000 th 0.0005 | PR-AUC 0.891 TPR 0.852 TNR 1.000 P 0.956 flagged 817
+[  4460s] seed 1 test AES-T1700      val 1.000/1.000 th 0.0005 | PR-AUC 0.915 TPR 0.897 TNR 1.000 P 0.971 flagged 1223
+[  5299s] seed 2 test AES-T600       val 0.999/0.997 th 0.0070 | PR-AUC 1.000 TPR 1.000 TNR 0.999 P 0.906 flagged 1233
+[  5300s] seed 2 test AES-T1600      val 0.999/0.997 th 0.0070 | PR-AUC 0.996 TPR 0.992 TNR 0.999 P 0.887 flagged 1026
+[  5302s] seed 2 test AES-T1700      val 0.999/0.997 th 0.0070 | PR-AUC 0.998 TPR 0.995 TNR 0.999 P 0.919 flagged 1432
+[  6139s] seed 0 test AES-T500       val 1.000/1.000 th 0.0685 | PR-AUC 1.000 TPR 1.000 TNR 1.000 P 1.000 flagged 564
+[  6140s] seed 0 test AES-T1800      val 1.000/1.000 th 0.0685 | PR-AUC 1.000 TPR 1.000 TNR 1.000 P 1.000 flagged 462
+[  6142s] seed 0 test AES-T1900      val 1.000/1.000 th 0.0685 | PR-AUC 1.000 TPR 1.000 TNR 1.000 P 1.000 flagged 976
+[  6996s] seed 1 test AES-T500       val 1.000/1.000 th 0.0125 | PR-AUC 1.000 TPR 1.000 TNR 1.000 P 0.922 flagged 612
+[  6998s] seed 1 test AES-T1800      val 1.000/1.000 th 0.0125 | PR-AUC 1.000 TPR 1.000 TNR 1.000 P 0.906 flagged 510
+[  6999s] seed 1 test AES-T1900      val 1.000/1.000 th 0.0125 | PR-AUC 1.000 TPR 1.000 TNR 1.000 P 0.953 flagged 1024
+[  7841s] seed 2 test AES-T500       val 0.998/0.998 th 0.0040 | PR-AUC 1.000 TPR 1.000 TNR 1.000 P 0.922 flagged 612
+[  7842s] seed 2 test AES-T1800      val 0.998/0.998 th 0.0040 | PR-AUC 1.000 TPR 1.000 TNR 1.000 P 0.906 flagged 510
+[  7844s] seed 2 test AES-T1900      val 0.998/0.998 th 0.0040 | PR-AUC 1.000 TPR 1.000 TNR 1.000 P 0.953 flagged 1024
+[  8690s] seed 0 test AES-T300       val 1.000/1.000 th 0.0015 | PR-AUC 0.996 TPR 1.000 TNR 1.000 P 0.872 flagged 405
+[  9550s] seed 1 test AES-T300       val 1.000/1.000 th 0.0375 | PR-AUC 1.000 TPR 1.000 TNR 1.000 P 1.000 flagged 353
+[ 10407s] seed 2 test AES-T300       val 1.000/1.000 th 0.0070 | PR-AUC 1.000 TPR 1.000 TNR 1.000 P 0.880 flagged 401
+
+selected run (best validation score) per held-out group:
+ held_out  seed  PR_AUC   TPR  TNR     P
+ AES-T100     2   1.000 1.000  1.0 1.000
+ AES-T700     2   0.970 0.961  1.0 1.000
+ AES-T800     2   0.925 0.863  1.0 1.000
+ AES-T900     2   0.989 0.970  1.0 1.000
+AES-T1100     2   0.993 0.961  1.0 1.000
+AES-T1200     2   0.998 0.984  1.0 1.000
+ AES-T600     0   1.000 1.000  1.0 0.986
+AES-T1600     0   0.999 0.993  1.0 0.983
+AES-T1700     0   1.000 0.996  1.0 0.988
+ AES-T500     0   1.000 1.000  1.0 1.000
+AES-T1800     0   1.000 1.000  1.0 1.000
+AES-T1900     0   1.000 1.000  1.0 1.000
+ AES-T300     1   1.000 1.000  1.0 1.000
+mean: PR-AUC 0.990 TPR 0.979 TNR 1.000 P 0.997

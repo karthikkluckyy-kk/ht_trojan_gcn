@@ -1,0 +1,61 @@
+/home/karthik/miniconda3/lib/python3.14/site-packages/torch/jit/_script.py:1485: FutureWarning: `torch.jit.script` is not supported in Python 3.14+ and may break. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+protocol design: held out together: AES-T900 | held out together: AES-T1100 | held out together: AES-T1200 | held out together: AES-T600 | held out together: AES-T1600 | held out together: AES-T1700 | held out together: AES-T500 | held out together: AES-T1800 | held out together: AES-T1900 | held out together: AES-T300
+/home/karthik/ht_multi_v3/scripts/train_loo.py:85: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:848.)
+  return torch.sparse_coo_tensor(torch.stack([row, col]), dis[row] * dis[col], (n, n)).coalesce().to_sparse_csr()
+/home/karthik/ht_multi_v3/scripts/train_loo.py:85: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  return torch.sparse_coo_tensor(torch.stack([row, col]), dis[row] * dis[col], (n, n)).coalesce().to_sparse_csr()
+[   880s] seed 0 | test=AES-T900  | A       | P 0.906 R 1.000 F1 0.951 PR-AUC 1.000 R@1% 1.000 | TP 692 FP 72 FN 0
+[  1761s] seed 0 | test=AES-T900  | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 692 FP 0 FN 0
+[  2643s] seed 0 | test=AES-T1100 | A       | P 0.909 R 0.887 F1 0.898 PR-AUC 0.966 R@1% 1.000 | TP 250 FP 25 FN 32
+[  3547s] seed 0 | test=AES-T1100 | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 282 FP 0 FN 0
+[  4440s] seed 0 | test=AES-T1200 | A       | P 0.936 R 1.000 F1 0.967 PR-AUC 1.000 R@1% 1.000 | TP 703 FP 48 FN 0
+[  5322s] seed 0 | test=AES-T1200 | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 703 FP 0 FN 0
+[  6205s] seed 0 | test=AES-T600  | A       | P 0.939 R 1.000 F1 0.969 PR-AUC 1.000 R@1% 1.000 | TP 1117 FP 72 FN 0
+[  7094s] seed 0 | test=AES-T600  | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 1117 FP 0 FN 0
+[  7977s] seed 0 | test=AES-T1600 | A       | P 0.929 R 0.684 F1 0.788 PR-AUC 0.835 R@1% 0.847 | TP 627 FP 48 FN 290
+[  8863s] seed 0 | test=AES-T1600 | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 917 FP 0 FN 0
+[  9754s] seed 0 | test=AES-T1700 | A       | P 0.965 R 1.000 F1 0.982 PR-AUC 1.000 R@1% 1.000 | TP 1323 FP 48 FN 0
+[ 10644s] seed 0 | test=AES-T1700 | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 1323 FP 0 FN 0
+[ 11536s] seed 0 | test=AES-T500  | A       | P 0.887 R 1.000 F1 0.940 PR-AUC 1.000 R@1% 1.000 | TP 564 FP 72 FN 0
+[ 12432s] seed 0 | test=AES-T500  | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 564 FP 0 FN 0
+[ 13321s] seed 0 | test=AES-T1800 | A       | P 0.906 R 1.000 F1 0.951 PR-AUC 1.000 R@1% 1.000 | TP 462 FP 48 FN 0
+[ 14203s] seed 0 | test=AES-T1800 | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 462 FP 0 FN 0
+[ 15092s] seed 0 | test=AES-T1900 | A       | P 0.931 R 1.000 F1 0.964 PR-AUC 1.000 R@1% 1.000 | TP 976 FP 72 FN 0
+[ 15969s] seed 0 | test=AES-T1900 | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 976 FP 0 FN 0
+[ 16857s] seed 0 | test=AES-T300  | A       | P 0.801 R 0.819 F1 0.810 PR-AUC 0.954 R@1% 1.000 | TP 289 FP 72 FN 64
+[ 17743s] seed 0 | test=AES-T300  | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 353 FP 0 FN 0
+
+=== per held-out design (mean / std over seeds) ===
+                        P          R         F1     PR_AUC     R_at_budget     F1_best    
+                     mean std   mean std   mean std   mean std        mean std    mean std
+features held_out                                                                         
+A        AES-T900   0.906 NaN  1.000 NaN  0.951 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A+all    AES-T900   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A        AES-T1100  0.909 NaN  0.887 NaN  0.898 NaN  0.966 NaN       1.000 NaN   0.907 NaN
+A+all    AES-T1100  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A        AES-T1200  0.936 NaN  1.000 NaN  0.967 NaN  1.000 NaN       1.000 NaN   0.994 NaN
+A+all    AES-T1200  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A        AES-T600   0.939 NaN  1.000 NaN  0.969 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A+all    AES-T600   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A        AES-T1600  0.929 NaN  0.684 NaN  0.788 NaN  0.835 NaN       0.847 NaN   0.835 NaN
+A+all    AES-T1600  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A        AES-T1700  0.965 NaN  1.000 NaN  0.982 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A+all    AES-T1700  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A        AES-T500   0.887 NaN  1.000 NaN  0.940 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A+all    AES-T500   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A        AES-T1800  0.906 NaN  1.000 NaN  0.951 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A+all    AES-T1800  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A        AES-T1900  0.931 NaN  1.000 NaN  0.964 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A+all    AES-T1900  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A        AES-T300   0.801 NaN  0.819 NaN  0.810 NaN  0.954 NaN       1.000 NaN   0.880 NaN
+A+all    AES-T300   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+
+=== leave-one-out average over held-out designs (mean = headline, std = spread across designs) ===
+              P             R           F1        PR_AUC        R_at_budget        F1_best       
+           mean    std   mean   std   mean    std   mean    std        mean    std    mean    std
+features                                                                                         
+A         0.911  0.045  0.939  0.11  0.922  0.069  0.975  0.052       0.985  0.048   0.962  0.063
+A+all     1.000  0.000  1.000  0.00  1.000  0.000  1.000  0.000       1.000  0.000   1.000  0.000
+
+saved /home/karthik/ht_multi_v3/y/results/fix/design_rest.csv, /home/karthik/ht_multi_v3/y/results/fix/design_rest_per_design.csv, /home/karthik/ht_multi_v3/y/results/fix/design_rest_average.csv

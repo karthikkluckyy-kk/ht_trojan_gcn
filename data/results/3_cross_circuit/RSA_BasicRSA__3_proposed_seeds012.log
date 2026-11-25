@@ -1,0 +1,36 @@
+/home/karthik/miniconda3/lib/python3.14/site-packages/torch/jit/_script.py:1485: FutureWarning: `torch.jit.script` is not supported in Python 3.14+ and may break. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+protocol family: held out together: BasicRSA-T100, BasicRSA-T200, BasicRSA-T300, BasicRSA-T400
+/home/karthik/ht_multi_v3/scripts/train_loo.py:140: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:848.)
+  return torch.sparse_coo_tensor(torch.stack([row, col]), dis[row] * dis[col], (n, n)).coalesce().to_sparse_csr()
+/home/karthik/ht_multi_v3/scripts/train_loo.py:140: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  return torch.sparse_coo_tensor(torch.stack([row, col]), dis[row] * dis[col], (n, n)).coalesce().to_sparse_csr()
+[   841s] seed 0 | test=BasicRSA-T100 | A+all+rare | P 0.217 R 0.353 F1 0.269 PR-AUC 0.362 R@1% 0.353 | TP 18 FP 65 FN 33
+[   841s] seed 0 | test=BasicRSA-T200 | A+all+rare | P 0.241 R 0.235 F1 0.238 PR-AUC 0.259 R@1% 0.212 | TP 20 FP 63 FN 65
+[   841s] seed 0 | test=BasicRSA-T300 | A+all+rare | P 0.817 R 0.794 F1 0.806 PR-AUC 0.834 R@1% 0.222 | TP 143 FP 32 FN 37
+[   841s] seed 0 | test=BasicRSA-T400 | A+all+rare | P 0.775 R 0.842 F1 0.807 PR-AUC 0.926 R@1% 0.217 | TP 155 FP 45 FN 29
+[  2004s] seed 1 | test=BasicRSA-T100 | A+all+rare | P 0.205 R 0.353 F1 0.259 PR-AUC 0.305 R@1% 0.353 | TP 18 FP 70 FN 33
+[  2004s] seed 1 | test=BasicRSA-T200 | A+all+rare | P 0.226 R 0.224 F1 0.225 PR-AUC 0.214 R@1% 0.224 | TP 19 FP 65 FN 66
+[  2005s] seed 1 | test=BasicRSA-T300 | A+all+rare | P 0.835 R 0.817 F1 0.826 PR-AUC 0.831 R@1% 0.222 | TP 147 FP 29 FN 33
+[  2005s] seed 1 | test=BasicRSA-T400 | A+all+rare | P 0.817 R 0.826 F1 0.822 PR-AUC 0.904 R@1% 0.217 | TP 152 FP 34 FN 32
+[  3163s] seed 2 | test=BasicRSA-T100 | A+all+rare | P 0.198 R 0.353 F1 0.254 PR-AUC 0.364 R@1% 0.353 | TP 18 FP 73 FN 33
+[  3164s] seed 2 | test=BasicRSA-T200 | A+all+rare | P 0.218 R 0.224 F1 0.221 PR-AUC 0.261 R@1% 0.224 | TP 19 FP 68 FN 66
+[  3164s] seed 2 | test=BasicRSA-T300 | A+all+rare | P 0.812 R 0.817 F1 0.814 PR-AUC 0.822 R@1% 0.222 | TP 147 FP 34 FN 33
+[  3164s] seed 2 | test=BasicRSA-T400 | A+all+rare | P 0.754 R 0.832 F1 0.791 PR-AUC 0.898 R@1% 0.217 | TP 153 FP 50 FN 31
+
+=== per held-out design (mean / std over seeds) ===
+                              P             R            F1        PR_AUC        R_at_budget        F1_best       
+                           mean    std   mean    std   mean    std   mean    std        mean    std    mean    std
+features   held_out                                                                                               
+A+all+rare BasicRSA-T100  0.206  0.010  0.353  0.000  0.260  0.008  0.344  0.033       0.353  0.000   0.448  0.025
+           BasicRSA-T200  0.229  0.011  0.227  0.007  0.228  0.009  0.245  0.026       0.220  0.007   0.317  0.008
+           BasicRSA-T300  0.822  0.012  0.809  0.013  0.815  0.010  0.829  0.006       0.222  0.000   0.850  0.009
+           BasicRSA-T400  0.782  0.032  0.833  0.008  0.807  0.015  0.909  0.015       0.217  0.000   0.857  0.011
+
+=== leave-one-out average over held-out designs (mean = headline, std = spread across designs) ===
+               P             R            F1        PR_AUC        R_at_budget        F1_best       
+            mean    std   mean    std   mean    std   mean    std        mean    std    mean    std
+features                                                                                           
+A+all+rare  0.51  0.338  0.556  0.311  0.528  0.327  0.582  0.336       0.253  0.067   0.618  0.277
+
+saved data/results/3_cross_circuit/RSA_BasicRSA__3_proposed_seeds012.csv, data/results/3_cross_circuit/RSA_BasicRSA__3_proposed_seeds012_per_design.csv, data/results/3_cross_circuit/RSA_BasicRSA__3_proposed_seeds012_average.csv

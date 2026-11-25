@@ -1,0 +1,97 @@
+/home/karthik/miniconda3/lib/python3.14/site-packages/torch/jit/_script.py:1485: FutureWarning: `torch.jit.script` is not supported in Python 3.14+ and may break. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+protocol family: held out together: AES-T600, AES-T1600, AES-T1700 | held out together: AES-T500, AES-T1800, AES-T1900
+/home/karthik/ht_multi_v3/scripts/train_loo.py:85: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:848.)
+  return torch.sparse_coo_tensor(torch.stack([row, col]), dis[row] * dis[col], (n, n)).coalesce().to_sparse_csr()
+/home/karthik/ht_multi_v3/scripts/train_loo.py:85: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  return torch.sparse_coo_tensor(torch.stack([row, col]), dis[row] * dis[col], (n, n)).coalesce().to_sparse_csr()
+[   744s] seed 0 | test=AES-T600  | A       | P 0.959 R 1.000 F1 0.979 PR-AUC 1.000 R@1% 1.000 | TP 1117 FP 48 FN 0
+[   744s] seed 0 | test=AES-T1600 | A       | P 0.929 R 0.682 F1 0.786 PR-AUC 0.773 R@1% 0.843 | TP 625 FP 48 FN 292
+[   744s] seed 0 | test=AES-T1700 | A       | P 0.965 R 1.000 F1 0.982 PR-AUC 1.000 R@1% 1.000 | TP 1323 FP 48 FN 0
+[  1479s] seed 0 | test=AES-T600  | B       | P 0.959 R 1.000 F1 0.979 PR-AUC 1.000 R@1% 1.000 | TP 1117 FP 48 FN 0
+[  1479s] seed 0 | test=AES-T1600 | B       | P 0.931 R 0.702 F1 0.800 PR-AUC 0.850 R@1% 0.845 | TP 644 FP 48 FN 273
+[  1479s] seed 0 | test=AES-T1700 | B       | P 0.965 R 1.000 F1 0.982 PR-AUC 1.000 R@1% 1.000 | TP 1323 FP 48 FN 0
+[  2216s] seed 0 | test=AES-T600  | A+sym   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 1117 FP 0 FN 0
+[  2216s] seed 0 | test=AES-T1600 | A+sym   | P 1.000 R 0.341 F1 0.509 PR-AUC 0.617 R@1% 0.606 | TP 313 FP 0 FN 604
+[  2216s] seed 0 | test=AES-T1700 | A+sym   | P 1.000 R 0.543 F1 0.704 PR-AUC 0.625 R@1% 0.636 | TP 719 FP 0 FN 604
+[  2958s] seed 0 | test=AES-T600  | A+flow  | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 1117 FP 0 FN 0
+[  2959s] seed 0 | test=AES-T1600 | A+flow  | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 917 FP 0 FN 0
+[  2959s] seed 0 | test=AES-T1700 | A+flow  | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 1323 FP 0 FN 0
+[  3698s] seed 0 | test=AES-T600  | A+con   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 1117 FP 0 FN 0
+[  3698s] seed 0 | test=AES-T1600 | A+con   | P 1.000 R 0.995 F1 0.997 PR-AUC 0.999 R@1% 1.000 | TP 912 FP 0 FN 5
+[  3699s] seed 0 | test=AES-T1700 | A+con   | P 1.000 R 0.984 F1 0.992 PR-AUC 0.986 R@1% 0.985 | TP 1302 FP 0 FN 21
+[  4436s] seed 0 | test=AES-T600  | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 1117 FP 0 FN 0
+[  4437s] seed 0 | test=AES-T1600 | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 917 FP 0 FN 0
+[  4437s] seed 0 | test=AES-T1700 | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 1323 FP 0 FN 0
+[  5177s] seed 0 | test=AES-T500  | A       | P 0.855 R 1.000 F1 0.922 PR-AUC 1.000 R@1% 1.000 | TP 564 FP 96 FN 0
+[  5177s] seed 0 | test=AES-T1800 | A       | P 0.828 R 1.000 F1 0.906 PR-AUC 1.000 R@1% 1.000 | TP 462 FP 96 FN 0
+[  5177s] seed 0 | test=AES-T1900 | A       | P 0.910 R 1.000 F1 0.953 PR-AUC 1.000 R@1% 1.000 | TP 976 FP 96 FN 0
+[  5918s] seed 0 | test=AES-T500  | B       | P 0.923 R 1.000 F1 0.960 PR-AUC 1.000 R@1% 1.000 | TP 564 FP 47 FN 0
+[  5918s] seed 0 | test=AES-T1800 | B       | P 0.908 R 1.000 F1 0.952 PR-AUC 1.000 R@1% 1.000 | TP 462 FP 47 FN 0
+[  5918s] seed 0 | test=AES-T1900 | B       | P 0.954 R 1.000 F1 0.976 PR-AUC 1.000 R@1% 1.000 | TP 976 FP 47 FN 0
+[  6660s] seed 0 | test=AES-T500  | A+sym   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 564 FP 0 FN 0
+[  6660s] seed 0 | test=AES-T1800 | A+sym   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 462 FP 0 FN 0
+[  6660s] seed 0 | test=AES-T1900 | A+sym   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 976 FP 0 FN 0
+[  7401s] seed 0 | test=AES-T500  | A+flow  | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 564 FP 0 FN 0
+[  7401s] seed 0 | test=AES-T1800 | A+flow  | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 462 FP 0 FN 0
+[  7401s] seed 0 | test=AES-T1900 | A+flow  | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 976 FP 0 FN 0
+[  8148s] seed 0 | test=AES-T500  | A+con   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 564 FP 0 FN 0
+[  8149s] seed 0 | test=AES-T1800 | A+con   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 462 FP 0 FN 0
+[  8149s] seed 0 | test=AES-T1900 | A+con   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 976 FP 0 FN 0
+[  8889s] seed 0 | test=AES-T500  | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 564 FP 0 FN 0
+[  8889s] seed 0 | test=AES-T1800 | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 462 FP 0 FN 0
+[  8889s] seed 0 | test=AES-T1900 | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 976 FP 0 FN 0
+
+=== per held-out design (mean / std over seeds) ===
+                        P          R         F1     PR_AUC     R_at_budget     F1_best    
+                     mean std   mean std   mean std   mean std        mean std    mean std
+features held_out                                                                         
+A        AES-T600   0.959 NaN  1.000 NaN  0.979 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1600  0.929 NaN  0.682 NaN  0.786 NaN  0.773 NaN       0.843 NaN   0.793 NaN
+         AES-T1700  0.965 NaN  1.000 NaN  0.982 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+B        AES-T600   0.959 NaN  1.000 NaN  0.979 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1600  0.931 NaN  0.702 NaN  0.800 NaN  0.850 NaN       0.845 NaN   0.844 NaN
+         AES-T1700  0.965 NaN  1.000 NaN  0.982 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A+sym    AES-T600   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1600  1.000 NaN  0.341 NaN  0.509 NaN  0.617 NaN       0.606 NaN   0.648 NaN
+         AES-T1700  1.000 NaN  0.543 NaN  0.704 NaN  0.625 NaN       0.636 NaN   0.705 NaN
+A+flow   AES-T600   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1600  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1700  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A+con    AES-T600   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1600  1.000 NaN  0.995 NaN  0.997 NaN  0.999 NaN       1.000 NaN   0.997 NaN
+         AES-T1700  1.000 NaN  0.984 NaN  0.992 NaN  0.986 NaN       0.985 NaN   0.992 NaN
+A+all    AES-T600   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1600  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1700  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A        AES-T500   0.855 NaN  1.000 NaN  0.922 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1800  0.828 NaN  1.000 NaN  0.906 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1900  0.910 NaN  1.000 NaN  0.953 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+B        AES-T500   0.923 NaN  1.000 NaN  0.960 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1800  0.908 NaN  1.000 NaN  0.952 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1900  0.954 NaN  1.000 NaN  0.976 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A+sym    AES-T500   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1800  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1900  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A+flow   AES-T500   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1800  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1900  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A+con    AES-T500   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1800  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1900  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+A+all    AES-T500   1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1800  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+         AES-T1900  1.000 NaN  1.000 NaN  1.000 NaN  1.000 NaN       1.000 NaN   1.000 NaN
+
+=== leave-one-out average over held-out designs (mean = headline, std = spread across designs) ===
+              P             R            F1        PR_AUC        R_at_budget        F1_best       
+           mean    std   mean    std   mean    std   mean    std        mean    std    mean    std
+features                                                                                          
+A         0.908  0.056  0.947  0.130  0.921  0.073  0.962  0.093       0.974  0.064   0.966  0.084
+B         0.940  0.023  0.950  0.122  0.942  0.070  0.975  0.061       0.974  0.063   0.974  0.064
+A+sym     1.000  0.000  0.814  0.295  0.869  0.212  0.874  0.196       0.874  0.196   0.892  0.168
+A+flow    1.000  0.000  1.000  0.000  1.000  0.000  1.000  0.000       1.000  0.000   1.000  0.000
+A+con     1.000  0.000  0.996  0.006  0.998  0.003  0.998  0.006       0.997  0.006   0.998  0.003
+A+all     1.000  0.000  1.000  0.000  1.000  0.000  1.000  0.000       1.000  0.000   1.000  0.000
+
+saved /home/karthik/ht_multi_v3/y/results/fix/family_seed0.csv, /home/karthik/ht_multi_v3/y/results/fix/family_seed0_per_design.csv, /home/karthik/ht_multi_v3/y/results/fix/family_seed0_average.csv

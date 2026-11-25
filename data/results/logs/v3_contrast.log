@@ -1,0 +1,21 @@
+tb/tb_t300.v:23: warning: Port 6 (trojan_obs) of top expects 268 bits, got 64.
+tb/tb_t300.v:23:        : Padding 204 high bits of the port.
+tb/tb_t300.v:23: warning: Port 6 (trojan_obs) of top expects 133 bits, got 64.
+tb/tb_t300.v:23:        : Padding 69 high bits of the port.
+805805 nets/bits written to /home/karthik/ht_multi_v3/y/power_keyvar/AES-T700.csv, 804657 toggled at least once
+ok:   AES-T700 keyvar
+811331 nets/bits written to /home/karthik/ht_multi_v3/y/power_keyvar/AES-T600.csv, 806159 toggled at least once
+ok:   AES-T600 keyvar
+807939 nets/bits written to /home/karthik/ht_multi_v3/y/power_keyvar/AES-T500.csv, 805248 toggled at least once
+ok:   AES-T500 keyvar
+808774 nets/bits written to /home/karthik/ht_multi_v3/y/power_keyvar/AES-T300.csv, 808019 toggled at least once
+ok:   AES-T300 keyvar
+805805 nets/bits written to /home/karthik/ht_multi_v3/y/power_ptvar/AES-T700.csv, 736519 toggled at least once
+ok:   AES-T700 ptvar
+807939 nets/bits written to /home/karthik/ht_multi_v3/y/power_ptvar/AES-T500.csv, 737306 toggled at least once
+ok:   AES-T500 ptvar
+808774 nets/bits written to /home/karthik/ht_multi_v3/y/power_ptvar/AES-T300.csv, 738845 toggled at least once
+ok:   AES-T300 ptvar
+811331 nets/bits written to /home/karthik/ht_multi_v3/y/power_ptvar/AES-T600.csv, 737971 toggled at least once
+ok:   AES-T600 ptvar
+ok:   contrast simulations done

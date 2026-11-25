@@ -1,0 +1,95 @@
+135 cells (29 sequential) written to /home/karthik/ht_multi_v3/y/lib/libinfo.json
+/home/karthik/miniconda3/lib/python3.14/site-packages/torch/jit/_script.py:1485: FutureWarning: `torch.jit.script` is not supported in Python 3.14+ and may break. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+AES-T100-free: top=aes_128, 151256 gates, 439120 wires, 0 Trojan gates (0.00%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 6848 / driven by 0 gates, key(input) read by 256 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, state(input) read by 128 / driven by 0 gates
+  extra toggles 'keyvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_keyvar/AES-T100.csv)
+  extra toggles 'ptvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_ptvar/AES-T100.csv)
+AES-T100: top=top, 151325 gates, 439194 wires, 69 Trojan gates (0.05%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 6876 / driven by 0 gates, key(input) read by 264 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, rst(input) read by 20 / driven by 0 gates, state(input) read by 128 / driven by 0 gates, trojan_obs(output) read by 0 / driven by 8 gates
+   Trojan gate types: {'DFF': 28, 'INV': 10, 'NOR2': 10, 'XOR2': 9, 'OR2': 9, 'XNOR2': 1, 'AOI21': 1, 'OAI21': 1}
+AES-T1100-free: top=aes_128, 151256 gates, 439120 wires, 0 Trojan gates (0.00%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 6848 / driven by 0 gates, key(input) read by 256 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, state(input) read by 128 / driven by 0 gates
+  extra toggles 'keyvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_keyvar/AES-T1100.csv)
+  extra toggles 'ptvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_ptvar/AES-T1100.csv)
+AES-T1100: top=top, 151538 gates, 439498 wires, 282 Trojan gates (0.19%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 6880 / driven by 0 gates, key(input) read by 264 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, rst(input) read by 26 / driven by 0 gates, state(input) read by 261 / driven by 0 gates, trojan_obs(output) read by 0 / driven by 8 gates
+   Trojan gate types: {'INV': 55, 'NOR4': 40, 'NAND4': 38, 'NAND2': 36, 'DFF': 28, 'NOR2': 17, 'OAI211': 13, 'OAI21': 11}
+AES-T1200-free: top=aes_128, 151256 gates, 439120 wires, 0 Trojan gates (0.00%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 6848 / driven by 0 gates, key(input) read by 256 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, state(input) read by 128 / driven by 0 gates
+  extra toggles 'keyvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_keyvar/AES-T1200.csv)
+  extra toggles 'ptvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_ptvar/AES-T1200.csv)
+AES-T1200: top=top, 153975 gates, 445430 wires, 703 Trojan gates (0.46%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 7004 / driven by 0 gates, key(input) read by 264 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, rst(input) read by 151 / driven by 0 gates, state(input) read by 148 / driven by 0 gates, trojan_obs(output) read by 0 / driven by 8 gates
+   Trojan gate types: {'INV': 227, 'DFFR': 128, 'XNOR2': 85, 'NAND2': 53, 'NOR2': 43, 'XOR2': 37, 'DFF': 28, 'AOI21': 16}
+AES-T1600-free: top=aes_128, 151256 gates, 439120 wires, 0 Trojan gates (0.00%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 6848 / driven by 0 gates, key(input) read by 256 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, state(input) read by 128 / driven by 0 gates
+  extra toggles 'keyvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_keyvar/AES-T1600.csv)
+  extra toggles 'ptvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_ptvar/AES-T1600.csv)
+AES-T1600: top=top, 152173 gates, 440843 wires, 917 Trojan gates (0.60%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 7009 / driven by 0 gates, key(input) read by 384 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, rst(input) read by 8 / driven by 0 gates, state(input) read by 247 / driven by 0 gates, trojan_obs(output) read by 0 / driven by 1 gates
+   Trojan gate types: {'INV': 288, 'DFF': 157, 'NOR3': 136, 'AOI221': 122, 'NOR4': 40, 'NAND4': 36, 'NOR2': 25, 'OAI21': 24}
+AES-T1700-free: top=aes_128, 151256 gates, 439120 wires, 0 Trojan gates (0.00%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 6848 / driven by 0 gates, key(input) read by 256 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, state(input) read by 128 / driven by 0 gates
+  extra toggles 'keyvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_keyvar/AES-T1700.csv)
+  extra toggles 'ptvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_ptvar/AES-T1700.csv)
+AES-T1700: top=top, 152579 gates, 441569 wires, 1323 Trojan gates (0.87%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 7131 / driven by 0 gates, key(input) read by 384 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, rst(input) read by 132 / driven by 0 gates, state(input) read by 128 / driven by 0 gates, trojan_obs(output) read by 0 / driven by 1 gates
+   Trojan gate types: {'INV': 454, 'DFF': 155, 'NOR3': 130, 'DFFR': 128, 'AOI221': 122, 'XNOR2': 82, 'NOR2': 55, 'AOI21': 30}
+AES-T1800-free: top=aes_128, 151256 gates, 439120 wires, 0 Trojan gates (0.00%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 6848 / driven by 0 gates, key(input) read by 256 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, state(input) read by 128 / driven by 0 gates
+  extra toggles 'keyvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_keyvar/AES-T1800.csv)
+  extra toggles 'ptvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_ptvar/AES-T1800.csv)
+AES-T1800: top=top, 151718 gates, 439838 wires, 462 Trojan gates (0.30%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 6977 / driven by 0 gates, key(input) read by 256 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, rst(input) read by 129 / driven by 0 gates, state(input) read by 192 / driven by 0 gates, trojan_obs(output) read by 129 / driven by 129 gates
+   Trojan gate types: {'INV': 154, 'MUX2': 128, 'DFFR': 65, 'DFFS': 64, 'NAND4': 14, 'NOR4': 14, 'NOR2': 8, 'NAND3': 8}
+AES-T1900-free: top=aes_128, 151256 gates, 439120 wires, 0 Trojan gates (0.00%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 6848 / driven by 0 gates, key(input) read by 256 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, state(input) read by 128 / driven by 0 gates
+  extra toggles 'keyvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_keyvar/AES-T1900.csv)
+  extra toggles 'ptvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_ptvar/AES-T1900.csv)
+AES-T1900: top=top, 152376 gates, 440713 wires, 976 Trojan gates (0.64%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 7105 / driven by 0 gates, key(input) read by 256 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, rst(input) read by 257 / driven by 0 gates, state(input) read by 128 / driven by 0 gates, trojan_obs(output) read by 129 / driven by 129 gates
+   Trojan gate types: {'INV': 337, 'DFFR': 193, 'MUX2': 128, 'XNOR2': 82, 'DFFS': 64, 'NOR2': 42, 'XOR2': 29, 'NAND2': 26}
+AES-T300-free: top=aes_128, 151256 gates, 439120 wires, 0 Trojan gates (0.00%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 6848 / driven by 0 gates, key(input) read by 256 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, state(input) read by 128 / driven by 0 gates
+  extra toggles 'keyvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_keyvar/AES-T300.csv)
+  extra toggles 'ptvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_ptvar/AES-T300.csv)
+AES-T300: top=top, 151609 gates, 439984 wires, 353 Trojan gates (0.23%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 6912 / driven by 0 gates, key(input) read by 256 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, rst(input) read by 33 / driven by 0 gates, state(input) read by 192 / driven by 0 gates, trojan_obs(output) read by 96 / driven by 64 gates
+   Trojan gate types: {'DFF': 64, 'AOI22': 40, 'AND4': 40, 'INV': 33, 'NOR3': 32, 'AOI211': 32, 'OAI21': 32, 'OAI211': 24}
+AES-T500-free: top=aes_128, 151256 gates, 439120 wires, 0 Trojan gates (0.00%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 6848 / driven by 0 gates, key(input) read by 256 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, state(input) read by 128 / driven by 0 gates
+  extra toggles 'keyvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_keyvar/AES-T500.csv)
+  extra toggles 'ptvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_ptvar/AES-T500.csv)
+AES-T500: top=top, 151820 gates, 439978 wires, 564 Trojan gates (0.37%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 6980 / driven by 0 gates, key(input) read by 256 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, rst(input) read by 132 / driven by 0 gates, state(input) read by 245 / driven by 0 gates, trojan_obs(output) read by 134 / driven by 133 gates
+   Trojan gate types: {'INV': 156, 'MUX2': 128, 'DFFR': 68, 'DFFS': 64, 'NAND4': 34, 'NOR4': 33, 'NOR2': 30, 'NAND3': 16}
+AES-T600-free: top=aes_128, 151256 gates, 439120 wires, 0 Trojan gates (0.00%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 6848 / driven by 0 gates, key(input) read by 256 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, state(input) read by 128 / driven by 0 gates
+  extra toggles 'keyvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_keyvar/AES-T600.csv)
+  extra toggles 'ptvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_ptvar/AES-T600.csv)
+AES-T600: top=top, 152373 gates, 441007 wires, 1117 Trojan gates (0.73%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 7106 / driven by 0 gates, key(input) read by 384 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, rst(input) read by 258 / driven by 0 gates, state(input) read by 161 / driven by 0 gates, trojan_obs(output) read by 473 / driven by 256 gates
+   Trojan gate types: {'INV': 295, 'DFFR': 256, 'MUX2': 254, 'XOR2': 55, 'NAND4': 46, 'NOR2': 46, 'XNOR2': 40, 'AOI21': 33}
+AES-T700-free: top=aes_128, 151256 gates, 439120 wires, 0 Trojan gates (0.00%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 6848 / driven by 0 gates, key(input) read by 256 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, state(input) read by 128 / driven by 0 gates
+  extra toggles 'keyvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_keyvar/AES-T700.csv)
+  extra toggles 'ptvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_ptvar/AES-T700.csv)
+AES-T700: top=top, 151437 gates, 439375 wires, 181 Trojan gates (0.12%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 6877 / driven by 0 gates, key(input) read by 264 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, rst(input) read by 20 / driven by 0 gates, state(input) read by 192 / driven by 0 gates, trojan_obs(output) read by 0 / driven by 8 gates
+   Trojan gate types: {'INV': 42, 'DFF': 28, 'NOR2': 26, 'NAND4': 14, 'NOR4': 14, 'AOI211': 10, 'NAND2': 9, 'OAI211': 9}
+AES-T800-free: top=aes_128, 151256 gates, 439120 wires, 0 Trojan gates (0.00%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 6848 / driven by 0 gates, key(input) read by 256 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, state(input) read by 128 / driven by 0 gates
+  extra toggles 'keyvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_keyvar/AES-T800.csv)
+  extra toggles 'ptvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_ptvar/AES-T800.csv)
+AES-T800: top=top, 151526 gates, 439495 wires, 270 Trojan gates (0.18%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 6880 / driven by 0 gates, key(input) read by 264 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, rst(input) read by 23 / driven by 0 gates, state(input) read by 244 / driven by 0 gates, trojan_obs(output) read by 0 / driven by 8 gates
+   Trojan gate types: {'INV': 45, 'NOR4': 43, 'NOR2': 34, 'NAND4': 34, 'DFF': 28, 'NAND2': 19, 'NAND3': 11, 'AOI211': 10}
+AES-T900-free: top=aes_128, 151256 gates, 439120 wires, 0 Trojan gates (0.00%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 6848 / driven by 0 gates, key(input) read by 256 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, state(input) read by 128 / driven by 0 gates
+  extra toggles 'keyvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_keyvar/AES-T900.csv)
+  extra toggles 'ptvar': matched 100.0% of gates (/home/karthik/ht_multi_v3/y/power_ptvar/AES-T900.csv)
+AES-T900: top=top, 151948 gates, 440246 wires, 692 Trojan gates (0.46%), power=toggles (matched 100.0% of gates)
+   ports: clk(input) read by 7004 / driven by 0 gates, key(input) read by 264 / driven by 0 gates, out(output) read by 0 / driven by 128 gates, rst(input) read by 148 / driven by 0 gates, state(input) read by 128 / driven by 0 gates, trojan_obs(output) read by 0 / driven by 8 gates
+   Trojan gate types: {'INV': 223, 'DFFR': 128, 'XNOR2': 90, 'NOR2': 60, 'NAND2': 35, 'XOR2': 31, 'DFF': 28, 'AOI21': 16}
+saved /home/karthik/ht_multi_v3/y/graphs/graphs.pt

@@ -1,0 +1,13 @@
+merged /home/karthik/ht_multi_v3/y/results/v3_loo_family_seed0.csv: 42 kept rows + 0 re-run rows
+merged /home/karthik/ht_multi_v3/y/results/v3_loo_family_seed12.csv: 28 kept rows + 0 re-run rows
+[2026-10-31 12:26:28] summary updated: y/results/v3_SUMMARY.md
+[2026-10-31 12:26:28] fix 1: family protocol, keyshift + battery folds, A B A+sym A+flow A+con A+all, seed 0
+merged /home/karthik/ht_multi_v3/y/results/v3_loo_family_seed0.csv: 42 kept rows + 36 re-run rows
+[2026-10-31 14:54:50] summary updated: y/results/v3_SUMMARY.md
+[2026-10-31 14:54:50] fix 2: family protocol, keyshift + battery folds, A and A+all, seeds 1-2
+merged /home/karthik/ht_multi_v3/y/results/v3_loo_family_seed12.csv: 28 kept rows + 24 re-run rows
+[2026-10-31 16:33:35] summary updated: y/results/v3_SUMMARY.md
+[2026-10-31 16:33:35] fix 3: design protocol (paper), A and A+all, seed 0, skipping the 5 models already done
+merged /home/karthik/ht_multi_v3/y/results/v3_loo_design.csv: 5 kept rows + 21 re-run rows
+[2026-10-31 21:44:11] summary updated: y/results/v3_SUMMARY.md
+[2026-10-31 21:44:11] ALL DONE -- read y/results/v3_SUMMARY.md

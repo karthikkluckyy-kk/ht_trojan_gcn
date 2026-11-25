@@ -1,0 +1,33 @@
+/home/karthik/miniconda3/lib/python3.14/site-packages/torch/jit/_script.py:1485: FutureWarning: `torch.jit.script` is not supported in Python 3.14+ and may break. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/home/karthik/ht_multi_v3/scripts/trojansaint_baseline.py:108: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:848.)
+  return torch.sparse_coo_tensor(torch.tensor(np.stack([rows, cols])), torch.tensor(val), (n, n)).coalesce()
+features: 14 gate types + 6 = 20
+[  1449s] seed 0 test RS232-T100     val 1.000/1.000 th 0.0025 | PR-AUC 0.062 TPR 0.263 TNR 0.144 P 0.030 flagged 165
+[  1449s] seed 0 test RS232-T200     val 1.000/1.000 th 0.0025 | PR-AUC 0.903 TPR 0.961 TNR 0.194 P 0.246 flagged 199
+[  1449s] seed 0 test RS232-T800     val 1.000/1.000 th 0.0025 | PR-AUC 0.037 TPR 0.333 TNR 0.193 P 0.026 flagged 155
+[  1449s] seed 0 test RS232-T500     val 1.000/1.000 th 0.0025 | PR-AUC 0.699 TPR 0.986 TNR 0.086 P 0.416 flagged 327
+[  1449s] seed 0 test RS232-T600     val 1.000/1.000 th 0.0025 | PR-AUC 0.690 TPR 0.879 TNR 0.082 P 0.132 flagged 220
+[  1449s] seed 0 test RS232-T901     val 1.000/1.000 th 0.0025 | PR-AUC 0.569 TPR 0.941 TNR 0.087 P 0.203 flagged 237
+[  3011s] seed 1 test RS232-T100     val 0.998/0.998 th 0.0025 | PR-AUC 0.065 TPR 1.000 TNR 0.000 P 0.092 flagged 206
+[  3011s] seed 1 test RS232-T200     val 0.998/0.998 th 0.0025 | PR-AUC 0.822 TPR 1.000 TNR 0.000 P 0.215 flagged 237
+[  3011s] seed 1 test RS232-T800     val 0.998/0.998 th 0.0025 | PR-AUC 0.042 TPR 1.000 TNR 0.000 P 0.060 flagged 199
+[  3011s] seed 1 test RS232-T500     val 0.998/0.998 th 0.0025 | PR-AUC 0.656 TPR 1.000 TNR 0.000 P 0.398 flagged 347
+[  3011s] seed 1 test RS232-T600     val 0.998/0.998 th 0.0025 | PR-AUC 0.448 TPR 1.000 TNR 0.000 P 0.137 flagged 241
+[  3011s] seed 1 test RS232-T901     val 0.998/0.998 th 0.0025 | PR-AUC 0.425 TPR 1.000 TNR 0.000 P 0.198 flagged 258
+[  4456s] seed 2 test RS232-T100     val 1.000/0.990 th 0.0010 | PR-AUC 0.086 TPR 1.000 TNR 0.016 P 0.094 flagged 203
+[  4456s] seed 2 test RS232-T200     val 1.000/0.990 th 0.0010 | PR-AUC 0.906 TPR 1.000 TNR 0.005 P 0.216 flagged 236
+[  4456s] seed 2 test RS232-T800     val 1.000/0.990 th 0.0010 | PR-AUC 0.043 TPR 1.000 TNR 0.005 P 0.061 flagged 198
+[  4456s] seed 2 test RS232-T500     val 1.000/0.990 th 0.0010 | PR-AUC 0.676 TPR 0.986 TNR 0.014 P 0.398 flagged 342
+[  4456s] seed 2 test RS232-T600     val 1.000/0.990 th 0.0010 | PR-AUC 0.609 TPR 0.939 TNR 0.014 P 0.131 flagged 236
+[  4456s] seed 2 test RS232-T901     val 1.000/0.990 th 0.0010 | PR-AUC 0.452 TPR 0.843 TNR 0.029 P 0.176 flagged 244
+
+selected run (best validation score) per held-out group:
+  held_out  seed  PR_AUC   TPR   TNR     P
+RS232-T100     0   0.062 0.263 0.144 0.030
+RS232-T200     0   0.903 0.961 0.194 0.246
+RS232-T800     0   0.037 0.333 0.193 0.026
+RS232-T500     0   0.699 0.986 0.086 0.416
+RS232-T600     0   0.690 0.879 0.082 0.132
+RS232-T901     0   0.569 0.941 0.087 0.203
+mean: PR-AUC 0.493 TPR 0.727 TNR 0.131 P 0.175

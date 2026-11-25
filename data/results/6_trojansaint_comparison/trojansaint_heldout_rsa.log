@@ -1,0 +1,25 @@
+/home/karthik/miniconda3/lib/python3.14/site-packages/torch/jit/_script.py:1485: FutureWarning: `torch.jit.script` is not supported in Python 3.14+ and may break. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/home/karthik/ht_multi_v3/scripts/trojansaint_baseline.py:108: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:848.)
+  return torch.sparse_coo_tensor(torch.tensor(np.stack([rows, cols])), torch.tensor(val), (n, n)).coalesce()
+features: 14 gate types + 6 = 20
+[  1483s] seed 0 test BasicRSA-T100  val 1.000/1.000 th 0.0775 | PR-AUC 0.155 TPR 1.000 TNR 0.616 P 0.033 flagged 1528
+[  1483s] seed 0 test BasicRSA-T200  val 1.000/1.000 th 0.0775 | PR-AUC 0.175 TPR 1.000 TNR 0.609 P 0.053 flagged 1590
+[  1483s] seed 0 test BasicRSA-T300  val 1.000/1.000 th 0.0775 | PR-AUC 0.157 TPR 1.000 TNR 0.635 P 0.114 flagged 1584
+[  1483s] seed 0 test BasicRSA-T400  val 1.000/1.000 th 0.0775 | PR-AUC 0.170 TPR 1.000 TNR 0.629 P 0.114 flagged 1610
+[  2983s] seed 1 test BasicRSA-T100  val 1.000/1.000 th 0.0465 | PR-AUC 0.328 TPR 1.000 TNR 0.619 P 0.034 flagged 1518
+[  2983s] seed 1 test BasicRSA-T200  val 1.000/1.000 th 0.0465 | PR-AUC 0.171 TPR 1.000 TNR 0.612 P 0.054 flagged 1579
+[  2983s] seed 1 test BasicRSA-T300  val 1.000/1.000 th 0.0465 | PR-AUC 0.161 TPR 0.994 TNR 0.629 P 0.111 flagged 1606
+[  2983s] seed 1 test BasicRSA-T400  val 1.000/1.000 th 0.0465 | PR-AUC 0.166 TPR 1.000 TNR 0.622 P 0.112 flagged 1638
+[  4618s] seed 2 test BasicRSA-T100  val 1.000/0.999 th 0.1025 | PR-AUC 0.056 TPR 1.000 TNR 0.560 P 0.029 flagged 1743
+[  4618s] seed 2 test BasicRSA-T200  val 1.000/0.999 th 0.1025 | PR-AUC 0.084 TPR 1.000 TNR 0.546 P 0.046 flagged 1831
+[  4618s] seed 2 test BasicRSA-T300  val 1.000/0.999 th 0.1025 | PR-AUC 0.101 TPR 1.000 TNR 0.572 P 0.099 flagged 1826
+[  4618s] seed 2 test BasicRSA-T400  val 1.000/0.999 th 0.1025 | PR-AUC 0.115 TPR 1.000 TNR 0.557 P 0.098 flagged 1887
+
+selected run (best validation score) per held-out group:
+     held_out  seed  PR_AUC  TPR   TNR     P
+BasicRSA-T100     2   0.056  1.0 0.560 0.029
+BasicRSA-T200     2   0.084  1.0 0.546 0.046
+BasicRSA-T300     2   0.101  1.0 0.572 0.099
+BasicRSA-T400     2   0.115  1.0 0.557 0.098
+mean: PR-AUC 0.089 TPR 1.000 TNR 0.559 P 0.068

@@ -1,0 +1,24 @@
+ok:   BasicRSA-T100 keyvar: KAT PASS (12 encryptions) SIM DONE mode 1, 11764 cycles 
+ok:   BasicRSA-T100 ptvar: KAT PASS (12 encryptions) SIM DONE mode 2, 6899 cycles 
+ok:   BasicRSA-T200 keyvar: KAT PASS (12 encryptions) SIM DONE mode 1, 11764 cycles 
+ok:   BasicRSA-T200 ptvar: KAT PASS (12 encryptions) SIM DONE mode 2, 6899 cycles 
+ok:   BasicRSA-T300 keyvar: KAT MISMATCH 11 of 12 SIM DONE mode 1, 11764 cycles 
+ok:   BasicRSA-T300 ptvar: KAT MISMATCH 11 of 12 SIM DONE mode 2, 6899 cycles 
+ok:   BasicRSA-T400 keyvar: KAT MISMATCH 11 of 12 SIM DONE mode 1, 9604 cycles 
+ok:   BasicRSA-T400 ptvar: KAT MISMATCH 11 of 12 SIM DONE mode 2, 9473 cycles 
+ok:   RS232-T100 keyvar: KAT PASS (40 bytes) SIM DONE mode 1, 8006 cycles 
+ok:   RS232-T100 ptvar: KAT PASS (40 bytes) SIM DONE mode 2, 8006 cycles 
+ok:   RS232-T200 keyvar: KAT PASS (40 bytes) SIM DONE mode 1, 8006 cycles 
+ok:   RS232-T200 ptvar: KAT PASS (40 bytes) SIM DONE mode 2, 8006 cycles 
+ok:   RS232-T800 keyvar: KAT PASS (40 bytes) SIM DONE mode 1, 8006 cycles 
+ok:   RS232-T800 ptvar: KAT PASS (40 bytes) SIM DONE mode 2, 8006 cycles 
+ok:   RS232-T500 keyvar: KAT PASS (40 bytes) SIM DONE mode 1, 8006 cycles 
+ok:   RS232-T500 ptvar: KAT PASS (40 bytes) SIM DONE mode 2, 8006 cycles 
+ok:   RS232-T600 keyvar: KAT PASS (40 bytes) SIM DONE mode 1, 8006 cycles 
+ok:   RS232-T600 ptvar: KAT PASS (40 bytes) SIM DONE mode 2, 8006 cycles 
+ok:   RS232-T901 keyvar: KAT PASS (40 bytes) SIM DONE mode 1, 8006 cycles 
+ok:   RS232-T901 ptvar: KAT PASS (40 bytes) SIM DONE mode 2, 8006 cycles 
+ok:   BasicRSA-free keyvar: KAT PASS (12 encryptions) SIM DONE mode 1, 11764 cycles 
+ok:   BasicRSA-free ptvar: KAT PASS (12 encryptions) SIM DONE mode 2, 6899 cycles 
+ok:   RS232-free keyvar: KAT PASS (40 bytes) SIM DONE mode 1, 8006 cycles 
+ok:   RS232-free ptvar: KAT PASS (40 bytes) SIM DONE mode 2, 8006 cycles 

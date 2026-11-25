@@ -1,0 +1,5 @@
+[2026-11-01 00:08:20] 1/4 RSA final test, fixed method
+[2026-11-01 00:24:59] 2/4 old method, UART
+[2026-11-01 00:42:15] 3/4 old method, RSA
+[2026-11-01 00:59:58] 4/4 AES families, fixed method (AES-only training pool, as in the main AES results)
+[2026-11-01 01:49:30] ALL DONE

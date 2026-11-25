@@ -1,0 +1,10 @@
+ONLY: running for AES-T100
+---- Yosys: AES-T100 (top top) ---- (a few minutes)
+ok:   /home/karthik/ht_multi_v3/y/netlists/AES-T100.v (252K)
+top module (auto-detected): top   total cells when flattened: 151325
+  module TSC: 17 direct instances, 69 cells flattened   <-- matches TROJAN_RE
+  instance 'Trojan' of module TSC inside top  -> labelled Trojan (69 cells)
+---- Yosys: AES-T100-free (top aes_128) ---- (a few minutes)
+ok:   /home/karthik/ht_multi_v3/y/netlists/AES-T100-free.v (244K)
+CHECK for each benchmark: the Trojan netlist must show 'module TSC ... <-- matches TROJAN_RE' and
+  'instance Trojan ... labelled Trojan'.

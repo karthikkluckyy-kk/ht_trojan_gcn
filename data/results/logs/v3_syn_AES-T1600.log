@@ -1,0 +1,15 @@
+ONLY: running for AES-T1600
+---- Yosys: AES-T1600 (top top) ---- (a few minutes)
+/home/karthik/ht_multi_v3/y/rtl/AES-T1600/tj/AM_Transmission.v:69: Warning: Identifier `\beep1' is implicitly declared.
+/home/karthik/ht_multi_v3/y/rtl/AES-T1600/tj/AM_Transmission.v:70: Warning: Identifier `\beep2' is implicitly declared.
+/home/karthik/ht_multi_v3/y/rtl/AES-T1600/tj/AM_Transmission.v:71: Warning: Identifier `\beeps' is implicitly declared.
+/home/karthik/ht_multi_v3/y/rtl/AES-T1600/tj/AM_Transmission.v:72: Warning: Identifier `\MUX_Sel' is implicitly declared.
+ok:   /home/karthik/ht_multi_v3/y/netlists/AES-T1600.v (336K)
+top module (auto-detected): top   total cells when flattened: 152173
+  module Trojan_Trigger: 183 direct instances, 183 cells flattened   <-- matches TROJAN_RE
+  instance 'TSC' of module AM_Transmission inside top  -> labelled Trojan (734 cells)
+  instance 'Tj_Trigger' of module Trojan_Trigger inside top  -> labelled Trojan (183 cells)
+---- Yosys: AES-T1600-free (top aes_128) ---- (a few minutes)
+ok:   /home/karthik/ht_multi_v3/y/netlists/AES-T1600-free.v (244K)
+CHECK for each benchmark: the Trojan netlist must show 'module TSC ... <-- matches TROJAN_RE' and
+  'instance Trojan ... labelled Trojan'.

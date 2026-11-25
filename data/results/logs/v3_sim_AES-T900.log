@@ -1,0 +1,20 @@
+ONLY: running for AES-T900
+---- Icarus: AES-T900 ----
+KAT PASS
+SIM DONE cycles=200 mode=0
+ok:   AES-T900: KAT PASS, VCD 178M
+---- Icarus: AES-T900-free ----
+KAT PASS
+SIM DONE cycles=200 mode=0
+ok:   AES-T900-free: KAT PASS, VCD 177M
+ONLY: running for AES-T900
+/home/karthik/ht_multi_v3/y/vcd/AES-T900.vcd: 31847378 lines, 27342798 value changes in scope 'tb_t300.dut.'
+808588 nets/bits written to /home/karthik/ht_multi_v3/y/power_toggle/AES-T900.csv, 805609 toggled at least once
+/home/karthik/ht_multi_v3/y/vcd/AES-T900-free.vcd: 31826662 lines, 27329290 value changes in scope 'tb_t300.dut.'
+804095 nets/bits written to /home/karthik/ht_multi_v3/y/power_toggle/AES-T900-free.csv, 803935 toggled at least once
+ONLY: running for AES-T900
+808588 nets/bits written to /home/karthik/ht_multi_v3/y/power_keyvar/AES-T900.csv, 805387 toggled at least once
+ok:   AES-T900 keyvar
+808588 nets/bits written to /home/karthik/ht_multi_v3/y/power_ptvar/AES-T900.csv, 736960 toggled at least once
+ok:   AES-T900 ptvar
+ok:   contrast simulations done

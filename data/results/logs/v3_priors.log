@@ -1,0 +1,120 @@
+/home/karthik/miniconda3/lib/python3.14/site-packages/torch/jit/_script.py:1485: FutureWarning: `torch.jit.script` is not supported in Python 3.14+ and may break. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+AES-T100-free: x_sym (151256, 7), x_flow (151256, 8), x_con missing (no keyvar/ptvar toggles)
+AES-T100: x_sym (151325, 7), x_flow (151325, 8), x_con (151325, 4)
+  label-free 1 symmetry mean                  PR-AUC 0.854 (chance 0.0005) | R@1% 1.000
+  label-free 1 symmetry k1 (diagnostic)       PR-AUC 0.624 (chance 0.0005) | R@1% 0.884
+  label-free 1 symmetry k2 (diagnostic)       PR-AUC 0.850 (chance 0.0005) | R@1% 1.000
+  label-free 1 symmetry k3 (diagnostic)       PR-AUC 0.170 (chance 0.0005) | R@1% 1.000
+  label-free 2 asset orphan                   PR-AUC 0.026 (chance 0.0005) | R@1% 0.232
+  label-free 3 key-vs-plaintext contrast      PR-AUC 0.001 (chance 0.0005) | R@1% 0.000
+  asset orphans: 144 gates, of which 16 Trojan (23.2% of the Trojan, 88.9% of orphans are clean)
+AES-T1100-free: x_sym (151256, 7), x_flow (151256, 8), x_con missing (no keyvar/ptvar toggles)
+AES-T1100: x_sym (151538, 7), x_flow (151538, 8), x_con (151538, 4)
+  label-free 1 symmetry mean                  PR-AUC 0.921 (chance 0.0019) | R@1% 0.979
+  label-free 1 symmetry k1 (diagnostic)       PR-AUC 0.815 (chance 0.0019) | R@1% 0.972
+  label-free 1 symmetry k2 (diagnostic)       PR-AUC 0.695 (chance 0.0019) | R@1% 0.858
+  label-free 1 symmetry k3 (diagnostic)       PR-AUC 0.440 (chance 0.0019) | R@1% 0.862
+  label-free 2 asset orphan                   PR-AUC 0.672 (chance 0.0019) | R@1% 0.982
+  label-free 3 key-vs-plaintext contrast      PR-AUC 0.002 (chance 0.0019) | R@1% 0.014
+  asset orphans: 405 gates, of which 277 Trojan (98.2% of the Trojan, 31.6% of orphans are clean)
+AES-T1200-free: x_sym (151256, 7), x_flow (151256, 8), x_con missing (no keyvar/ptvar toggles)
+AES-T1200: x_sym (153975, 7), x_flow (153975, 8), x_con (153975, 4)
+  label-free 1 symmetry mean                  PR-AUC 0.825 (chance 0.0046) | R@1% 0.841
+  label-free 1 symmetry k1 (diagnostic)       PR-AUC 0.696 (chance 0.0046) | R@1% 0.807
+  label-free 1 symmetry k2 (diagnostic)       PR-AUC 0.460 (chance 0.0046) | R@1% 0.499
+  label-free 1 symmetry k3 (diagnostic)       PR-AUC 0.463 (chance 0.0046) | R@1% 0.676
+  label-free 2 asset orphan                   PR-AUC 0.077 (chance 0.0046) | R@1% 0.158
+  label-free 3 key-vs-plaintext contrast      PR-AUC 0.008 (chance 0.0046) | R@1% 0.006
+  asset orphans: 239 gates, of which 111 Trojan (15.8% of the Trojan, 53.6% of orphans are clean)
+AES-T1600-free: x_sym (151256, 7), x_flow (151256, 8), x_con missing (no keyvar/ptvar toggles)
+AES-T1600: x_sym (152173, 7), x_flow (152173, 8), x_con (152173, 4)
+  label-free 1 symmetry mean                  PR-AUC 0.348 (chance 0.0060) | R@1% 0.345
+  label-free 1 symmetry k1 (diagnostic)       PR-AUC 0.523 (chance 0.0060) | R@1% 0.341
+  label-free 1 symmetry k2 (diagnostic)       PR-AUC 0.325 (chance 0.0060) | R@1% 0.318
+  label-free 1 symmetry k3 (diagnostic)       PR-AUC 0.210 (chance 0.0060) | R@1% 0.328
+  label-free 2 asset orphan                   PR-AUC 0.873 (chance 0.0060) | R@1% 0.996
+  label-free 3 key-vs-plaintext contrast      PR-AUC 0.028 (chance 0.0060) | R@1% 0.069
+  asset orphans: 1041 gates, of which 913 Trojan (99.6% of the Trojan, 12.3% of orphans are clean)
+AES-T1700-free: x_sym (151256, 7), x_flow (151256, 8), x_con missing (no keyvar/ptvar toggles)
+AES-T1700: x_sym (152579, 7), x_flow (152579, 8), x_con (152579, 4)
+  label-free 1 symmetry mean                  PR-AUC 0.473 (chance 0.0087) | R@1% 0.466
+  label-free 1 symmetry k1 (diagnostic)       PR-AUC 0.593 (chance 0.0087) | R@1% 0.447
+  label-free 1 symmetry k2 (diagnostic)       PR-AUC 0.311 (chance 0.0087) | R@1% 0.252
+  label-free 1 symmetry k3 (diagnostic)       PR-AUC 0.294 (chance 0.0087) | R@1% 0.393
+  label-free 2 asset orphan                   PR-AUC 0.401 (chance 0.0087) | R@1% 0.477
+  label-free 3 key-vs-plaintext contrast      PR-AUC 0.015 (chance 0.0087) | R@1% 0.000
+  asset orphans: 759 gates, of which 631 Trojan (47.7% of the Trojan, 16.9% of orphans are clean)
+AES-T1800-free: x_sym (151256, 7), x_flow (151256, 8), x_con missing (no keyvar/ptvar toggles)
+AES-T1800: x_sym (151718, 7), x_flow (151718, 8), x_con (151718, 4)
+  label-free 1 symmetry mean                  PR-AUC 0.129 (chance 0.0030) | R@1% 0.169
+  label-free 1 symmetry k1 (diagnostic)       PR-AUC 0.377 (chance 0.0030) | R@1% 1.000
+  label-free 1 symmetry k2 (diagnostic)       PR-AUC 0.055 (chance 0.0030) | R@1% 0.169
+  label-free 1 symmetry k3 (diagnostic)       PR-AUC 0.012 (chance 0.0030) | R@1% 0.039
+  label-free 2 asset orphan                   PR-AUC 0.521 (chance 0.0030) | R@1% 0.721
+  label-free 3 key-vs-plaintext contrast      PR-AUC 0.004 (chance 0.0030) | R@1% 0.000
+  asset orphans: 461 gates, of which 333 Trojan (72.1% of the Trojan, 27.8% of orphans are clean)
+AES-T1900-free: x_sym (151256, 7), x_flow (151256, 8), x_con missing (no keyvar/ptvar toggles)
+AES-T1900: x_sym (152376, 7), x_flow (152376, 8), x_con (152376, 4)
+  label-free 1 symmetry mean                  PR-AUC 0.486 (chance 0.0064) | R@1% 0.498
+  label-free 1 symmetry k1 (diagnostic)       PR-AUC 0.529 (chance 0.0064) | R@1% 0.682
+  label-free 1 symmetry k2 (diagnostic)       PR-AUC 0.255 (chance 0.0064) | R@1% 0.335
+  label-free 1 symmetry k3 (diagnostic)       PR-AUC 0.255 (chance 0.0064) | R@1% 0.398
+  label-free 2 asset orphan                   PR-AUC 0.006 (chance 0.0064) | R@1% 0.000
+  label-free 3 key-vs-plaintext contrast      PR-AUC 0.011 (chance 0.0064) | R@1% 0.000
+  asset orphans: 128 gates, of which 0 Trojan (0.0% of the Trojan, 100.0% of orphans are clean)
+AES-T300-free: x_sym (151256, 7), x_flow (151256, 8), x_con missing (no keyvar/ptvar toggles)
+AES-T300: x_sym (151609, 7), x_flow (151609, 8), x_con (151609, 4)
+  label-free 1 symmetry mean                  PR-AUC 0.252 (chance 0.0023) | R@1% 0.524
+  label-free 1 symmetry k1 (diagnostic)       PR-AUC 0.343 (chance 0.0023) | R@1% 1.000
+  label-free 1 symmetry k2 (diagnostic)       PR-AUC 0.029 (chance 0.0023) | R@1% 0.003
+  label-free 1 symmetry k3 (diagnostic)       PR-AUC 0.019 (chance 0.0023) | R@1% 0.003
+  label-free 2 asset orphan                   PR-AUC 0.731 (chance 0.0023) | R@1% 0.997
+  label-free 3 key-vs-plaintext contrast      PR-AUC 0.002 (chance 0.0023) | R@1% 0.000
+  asset orphans: 480 gates, of which 352 Trojan (99.7% of the Trojan, 26.7% of orphans are clean)
+AES-T500-free: x_sym (151256, 7), x_flow (151256, 8), x_con missing (no keyvar/ptvar toggles)
+AES-T500: x_sym (151820, 7), x_flow (151820, 8), x_con (151820, 4)
+  label-free 1 symmetry mean                  PR-AUC 0.322 (chance 0.0037) | R@1% 0.319
+  label-free 1 symmetry k1 (diagnostic)       PR-AUC 0.531 (chance 0.0037) | R@1% 1.000
+  label-free 1 symmetry k2 (diagnostic)       PR-AUC 0.282 (chance 0.0037) | R@1% 0.303
+  label-free 1 symmetry k3 (diagnostic)       PR-AUC 0.142 (chance 0.0037) | R@1% 0.298
+  label-free 2 asset orphan                   PR-AUC 0.592 (chance 0.0037) | R@1% 0.766
+  label-free 3 key-vs-plaintext contrast      PR-AUC 0.004 (chance 0.0037) | R@1% 0.000
+  asset orphans: 560 gates, of which 432 Trojan (76.6% of the Trojan, 22.9% of orphans are clean)
+AES-T600-free: x_sym (151256, 7), x_flow (151256, 8), x_con missing (no keyvar/ptvar toggles)
+AES-T600: x_sym (152373, 7), x_flow (152373, 8), x_con (152373, 4)
+  label-free 1 symmetry mean                  PR-AUC 0.481 (chance 0.0073) | R@1% 0.467
+  label-free 1 symmetry k1 (diagnostic)       PR-AUC 0.507 (chance 0.0073) | R@1% 0.432
+  label-free 1 symmetry k2 (diagnostic)       PR-AUC 0.391 (chance 0.0073) | R@1% 0.321
+  label-free 1 symmetry k3 (diagnostic)       PR-AUC 0.372 (chance 0.0073) | R@1% 0.479
+  label-free 2 asset orphan                   PR-AUC 0.302 (chance 0.0073) | R@1% 0.386
+  label-free 3 key-vs-plaintext contrast      PR-AUC 0.012 (chance 0.0073) | R@1% 0.000
+  asset orphans: 559 gates, of which 431 Trojan (38.6% of the Trojan, 22.9% of orphans are clean)
+AES-T700-free: x_sym (151256, 7), x_flow (151256, 8), x_con missing (no keyvar/ptvar toggles)
+AES-T700: x_sym (151437, 7), x_flow (151437, 8), x_con (151437, 4)
+  label-free 1 symmetry mean                  PR-AUC 0.908 (chance 0.0012) | R@1% 1.000
+  label-free 1 symmetry k1 (diagnostic)       PR-AUC 0.822 (chance 0.0012) | R@1% 1.000
+  label-free 1 symmetry k2 (diagnostic)       PR-AUC 0.613 (chance 0.0012) | R@1% 1.000
+  label-free 1 symmetry k3 (diagnostic)       PR-AUC 0.170 (chance 0.0012) | R@1% 0.624
+  label-free 2 asset orphan                   PR-AUC 0.577 (chance 0.0012) | R@1% 0.989
+  label-free 3 key-vs-plaintext contrast      PR-AUC 0.001 (chance 0.0012) | R@1% 0.011
+  asset orphans: 307 gates, of which 179 Trojan (98.9% of the Trojan, 41.7% of orphans are clean)
+AES-T800-free: x_sym (151256, 7), x_flow (151256, 8), x_con missing (no keyvar/ptvar toggles)
+AES-T800: x_sym (151526, 7), x_flow (151526, 8), x_con (151526, 4)
+  label-free 1 symmetry mean                  PR-AUC 0.969 (chance 0.0018) | R@1% 1.000
+  label-free 1 symmetry k1 (diagnostic)       PR-AUC 0.911 (chance 0.0018) | R@1% 1.000
+  label-free 1 symmetry k2 (diagnostic)       PR-AUC 0.831 (chance 0.0018) | R@1% 0.867
+  label-free 1 symmetry k3 (diagnostic)       PR-AUC 0.419 (chance 0.0018) | R@1% 0.867
+  label-free 2 asset orphan                   PR-AUC 0.662 (chance 0.0018) | R@1% 0.981
+  label-free 3 key-vs-plaintext contrast      PR-AUC 0.002 (chance 0.0018) | R@1% 0.007
+  asset orphans: 393 gates, of which 265 Trojan (98.1% of the Trojan, 32.6% of orphans are clean)
+AES-T900-free: x_sym (151256, 7), x_flow (151256, 8), x_con missing (no keyvar/ptvar toggles)
+AES-T900: x_sym (151948, 7), x_flow (151948, 8), x_con (151948, 4)
+  label-free 1 symmetry mean                  PR-AUC 0.832 (chance 0.0046) | R@1% 0.847
+  label-free 1 symmetry k1 (diagnostic)       PR-AUC 0.709 (chance 0.0046) | R@1% 0.815
+  label-free 1 symmetry k2 (diagnostic)       PR-AUC 0.496 (chance 0.0046) | R@1% 0.474
+  label-free 1 symmetry k3 (diagnostic)       PR-AUC 0.460 (chance 0.0046) | R@1% 0.694
+  label-free 2 asset orphan                   PR-AUC 0.010 (chance 0.0046) | R@1% 0.035
+  label-free 3 key-vs-plaintext contrast      PR-AUC 0.007 (chance 0.0046) | R@1% 0.003
+  asset orphans: 152 gates, of which 24 Trojan (3.5% of the Trojan, 84.2% of orphans are clean)
+saved /home/karthik/ht_multi_v3/y/graphs/graphs_v3.pt and /home/karthik/ht_multi_v3/y/results/v3_unsupervised.csv

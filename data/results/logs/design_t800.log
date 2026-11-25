@@ -1,0 +1,22 @@
+/home/karthik/miniconda3/lib/python3.14/site-packages/torch/jit/_script.py:1485: FutureWarning: `torch.jit.script` is not supported in Python 3.14+ and may break. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+protocol design: held out together: AES-T800
+/home/karthik/ht_multi_v3/scripts/train_loo.py:85: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:848.)
+  return torch.sparse_coo_tensor(torch.stack([row, col]), dis[row] * dis[col], (n, n)).coalesce().to_sparse_csr()
+/home/karthik/ht_multi_v3/scripts/train_loo.py:85: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  return torch.sparse_coo_tensor(torch.stack([row, col]), dis[row] * dis[col], (n, n)).coalesce().to_sparse_csr()
+[   869s] seed 0 | test=AES-T800  | A+all   | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 270 FP 0 FN 0
+
+=== per held-out design (mean / std over seeds) ===
+                     P        R       F1     PR_AUC     R_at_budget     F1_best    
+                  mean std mean std mean std   mean std        mean std    mean std
+features held_out                                                                  
+A+all    AES-T800  1.0 NaN  1.0 NaN  1.0 NaN    1.0 NaN         1.0 NaN     1.0 NaN
+
+=== leave-one-out average over held-out designs (mean = headline, std = spread across designs) ===
+            P        R       F1     PR_AUC     R_at_budget     F1_best    
+         mean std mean std mean std   mean std        mean std    mean std
+features                                                                  
+A+all     1.0 NaN  1.0 NaN  1.0 NaN    1.0 NaN         1.0 NaN     1.0 NaN
+
+saved /home/karthik/ht_multi_v3/y/results/fix/design_t800.csv, /home/karthik/ht_multi_v3/y/results/fix/design_t800_per_design.csv, /home/karthik/ht_multi_v3/y/results/fix/design_t800_average.csv

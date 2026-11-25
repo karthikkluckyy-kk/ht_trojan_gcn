@@ -1,0 +1,28 @@
+/home/karthik/miniconda3/lib/python3.14/site-packages/torch/jit/_script.py:1485: FutureWarning: `torch.jit.script` is not supported in Python 3.14+ and may break. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+protocol family: held out together: BasicRSA-T100, BasicRSA-T200, BasicRSA-T300, BasicRSA-T400
+/home/karthik/ht_multi_v3/scripts/train_loo.py:124: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:848.)
+  return torch.sparse_coo_tensor(torch.stack([row, col]), dis[row] * dis[col], (n, n)).coalesce().to_sparse_csr()
+/home/karthik/ht_multi_v3/scripts/train_loo.py:124: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  return torch.sparse_coo_tensor(torch.stack([row, col]), dis[row] * dis[col], (n, n)).coalesce().to_sparse_csr()
+[  1048s] seed 0 | test=BasicRSA-T100 | A+all   | P 0.040 R 0.980 F1 0.077 PR-AUC 0.243 R@1% 0.275 | TP 50 FP 1204 FN 1
+[  1048s] seed 0 | test=BasicRSA-T200 | A+all   | P 0.015 R 0.235 F1 0.029 PR-AUC 0.106 R@1% 0.129 | TP 20 FP 1274 FN 65
+[  1048s] seed 0 | test=BasicRSA-T300 | A+all   | P 0.131 R 0.994 F1 0.232 PR-AUC 0.839 R@1% 0.222 | TP 179 FP 1187 FN 1
+[  1048s] seed 0 | test=BasicRSA-T400 | A+all   | P 0.123 R 0.891 F1 0.217 PR-AUC 0.847 R@1% 0.217 | TP 164 FP 1166 FN 20
+
+=== per held-out design (mean / std over seeds) ===
+                            P          R         F1     PR_AUC     R_at_budget     F1_best    
+                         mean std   mean std   mean std   mean std        mean std    mean std
+features held_out                                                                             
+A+all    BasicRSA-T100  0.040 NaN  0.980 NaN  0.077 NaN  0.243 NaN       0.275 NaN   0.400 NaN
+         BasicRSA-T200  0.015 NaN  0.235 NaN  0.029 NaN  0.106 NaN       0.129 NaN   0.210 NaN
+         BasicRSA-T300  0.131 NaN  0.994 NaN  0.232 NaN  0.839 NaN       0.222 NaN   0.880 NaN
+         BasicRSA-T400  0.123 NaN  0.891 NaN  0.217 NaN  0.847 NaN       0.217 NaN   0.886 NaN
+
+=== leave-one-out average over held-out designs (mean = headline, std = spread across designs) ===
+              P             R            F1        PR_AUC       R_at_budget       F1_best       
+           mean    std   mean    std   mean    std   mean   std        mean   std    mean    std
+features                                                                                        
+A+all     0.077  0.058  0.775  0.363  0.138  0.101  0.509  0.39       0.211  0.06   0.594  0.343
+
+saved y/results/final/rsa_old.csv, y/results/final/rsa_old_per_design.csv, y/results/final/rsa_old_average.csv

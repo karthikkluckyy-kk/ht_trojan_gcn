@@ -1,0 +1,12 @@
+ONLY: running for AES-T800
+---- Yosys: AES-T800 (top top) ---- (a few minutes)
+ok:   /home/karthik/ht_multi_v3/y/netlists/AES-T800.v (272K)
+top module (auto-detected): top   total cells when flattened: 151526
+  module TSC: 25 direct instances, 103 cells flattened   <-- matches TROJAN_RE
+  module Trojan_Trigger: 167 direct instances, 167 cells flattened   <-- matches TROJAN_RE
+  instance 'Trigger' of module Trojan_Trigger inside top  -> labelled Trojan (167 cells)
+  instance 'Trojan' of module TSC inside top  -> labelled Trojan (103 cells)
+---- Yosys: AES-T800-free (top aes_128) ---- (a few minutes)
+ok:   /home/karthik/ht_multi_v3/y/netlists/AES-T800-free.v (244K)
+CHECK for each benchmark: the Trojan netlist must show 'module TSC ... <-- matches TROJAN_RE' and
+  'instance Trojan ... labelled Trojan'.

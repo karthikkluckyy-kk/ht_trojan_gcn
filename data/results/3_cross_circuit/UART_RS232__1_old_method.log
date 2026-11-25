@@ -1,0 +1,32 @@
+/home/karthik/miniconda3/lib/python3.14/site-packages/torch/jit/_script.py:1485: FutureWarning: `torch.jit.script` is not supported in Python 3.14+ and may break. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+protocol family: held out together: RS232-T100, RS232-T200, RS232-T800, RS232-T500, RS232-T600, RS232-T901
+/home/karthik/ht_multi_v3/scripts/train_loo.py:119: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:848.)
+  return torch.sparse_coo_tensor(torch.stack([row, col]), dis[row] * dis[col], (n, n)).coalesce().to_sparse_csr()
+/home/karthik/ht_multi_v3/scripts/train_loo.py:119: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  return torch.sparse_coo_tensor(torch.stack([row, col]), dis[row] * dis[col], (n, n)).coalesce().to_sparse_csr()
+[  1025s] seed 0 | test=RS232-T100 | A+all   | P 0.092 R 1.000 F1 0.169 PR-AUC 0.097 R@1% 0.000 | TP 19 FP 187 FN 0
+[  1025s] seed 0 | test=RS232-T200 | A+all   | P 0.215 R 1.000 F1 0.354 PR-AUC 0.985 R@1% 0.039 | TP 51 FP 186 FN 0
+[  1025s] seed 0 | test=RS232-T800 | A+all   | P 0.060 R 1.000 F1 0.114 PR-AUC 0.053 R@1% 0.000 | TP 12 FP 187 FN 0
+[  1025s] seed 0 | test=RS232-T500 | A+all   | P 0.398 R 1.000 F1 0.569 PR-AUC 0.803 R@1% 0.022 | TP 138 FP 209 FN 0
+[  1025s] seed 0 | test=RS232-T600 | A+all   | P 0.137 R 1.000 F1 0.241 PR-AUC 0.768 R@1% 0.030 | TP 33 FP 208 FN 0
+[  1025s] seed 0 | test=RS232-T901 | A+all   | P 0.198 R 1.000 F1 0.330 PR-AUC 0.734 R@1% 0.059 | TP 51 FP 207 FN 0
+
+=== per held-out design (mean / std over seeds) ===
+                         P        R         F1     PR_AUC     R_at_budget     F1_best    
+                      mean std mean std   mean std   mean std        mean std    mean std
+features held_out                                                                        
+A+all    RS232-T100  0.092 NaN  1.0 NaN  0.169 NaN  0.097 NaN       0.000 NaN   0.203 NaN
+         RS232-T200  0.215 NaN  1.0 NaN  0.354 NaN  0.985 NaN       0.039 NaN   0.950 NaN
+         RS232-T800  0.060 NaN  1.0 NaN  0.114 NaN  0.053 NaN       0.000 NaN   0.126 NaN
+         RS232-T500  0.398 NaN  1.0 NaN  0.569 NaN  0.803 NaN       0.022 NaN   0.721 NaN
+         RS232-T600  0.137 NaN  1.0 NaN  0.241 NaN  0.768 NaN       0.030 NaN   0.818 NaN
+         RS232-T901  0.198 NaN  1.0 NaN  0.330 NaN  0.734 NaN       0.059 NaN   0.729 NaN
+
+=== leave-one-out average over held-out designs (mean = headline, std = spread across designs) ===
+              P           R          F1        PR_AUC        R_at_budget        F1_best       
+           mean    std mean  std   mean    std   mean    std        mean    std    mean    std
+features                                                                                      
+A+all     0.183  0.121  1.0  0.0  0.296  0.162  0.573  0.396       0.025  0.023   0.591  0.342
+
+saved y/results/final/uart_old.csv, y/results/final/uart_old_per_design.csv, y/results/final/uart_old_average.csv

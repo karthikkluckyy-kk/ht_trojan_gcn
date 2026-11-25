@@ -1,0 +1,6 @@
+[2026-11-02 01:05:09] method 3, seeds 0-2: UART, RSA, AES in parallel
+[2026-11-02 01:58:00] RSA done
+[2026-11-02 01:58:17] UART done
+[2026-11-02 03:55:12] AES done
+python3: can't open file '/home/karthik/ht_multi_v3/scripts/experiments/10_design_level_table.py': [Errno 2] No such file or directory
+[2026-11-02 03:55:12] ALL DONE

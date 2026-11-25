@@ -1,0 +1,72 @@
+/home/karthik/miniconda3/lib/python3.14/site-packages/torch/jit/_script.py:1485: FutureWarning: `torch.jit.script` is not supported in Python 3.14+ and may break. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+protocol family: held out together: AES-T100, AES-T700, AES-T800, AES-T900, AES-T1100, AES-T1200 | held out together: AES-T600, AES-T1600, AES-T1700 | held out together: AES-T500, AES-T1800, AES-T1900 | held out together: AES-T300
+/home/karthik/ht_multi_v3/scripts/train_loo.py:140: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:848.)
+  return torch.sparse_coo_tensor(torch.stack([row, col]), dis[row] * dis[col], (n, n)).coalesce().to_sparse_csr()
+/home/karthik/ht_multi_v3/scripts/train_loo.py:140: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  return torch.sparse_coo_tensor(torch.stack([row, col]), dis[row] * dis[col], (n, n)).coalesce().to_sparse_csr()
+[   450s] seed 0 | test=AES-T100  | A+all+rare | P 0.280 R 1.000 F1 0.438 PR-AUC 1.000 R@1% 1.000 | TP 69 FP 177 FN 0
+[   454s] seed 0 | test=AES-T700  | A+all+rare | P 0.586 R 1.000 F1 0.739 PR-AUC 1.000 R@1% 1.000 | TP 181 FP 128 FN 0
+[   458s] seed 0 | test=AES-T800  | A+all+rare | P 0.678 R 1.000 F1 0.808 PR-AUC 1.000 R@1% 1.000 | TP 270 FP 128 FN 0
+[   462s] seed 0 | test=AES-T900  | A+all+rare | P 0.844 R 1.000 F1 0.915 PR-AUC 1.000 R@1% 1.000 | TP 692 FP 128 FN 0
+[   467s] seed 0 | test=AES-T1100 | A+all+rare | P 0.688 R 1.000 F1 0.815 PR-AUC 1.000 R@1% 1.000 | TP 282 FP 128 FN 0
+[   472s] seed 0 | test=AES-T1200 | A+all+rare | P 0.846 R 1.000 F1 0.917 PR-AUC 1.000 R@1% 1.000 | TP 703 FP 128 FN 0
+[  1231s] seed 0 | test=AES-T600  | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 1117 FP 0 FN 0
+[  1239s] seed 0 | test=AES-T1600 | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 917 FP 0 FN 0
+[  1247s] seed 0 | test=AES-T1700 | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 1323 FP 0 FN 0
+[  2146s] seed 0 | test=AES-T500  | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 564 FP 0 FN 0
+[  2154s] seed 0 | test=AES-T1800 | A+all+rare | P 0.983 R 1.000 F1 0.991 PR-AUC 1.000 R@1% 1.000 | TP 462 FP 8 FN 0
+[  2162s] seed 0 | test=AES-T1900 | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 976 FP 0 FN 0
+[  3233s] seed 0 | test=AES-T300  | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 353 FP 0 FN 0
+[  3855s] seed 1 | test=AES-T100  | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 69 FP 0 FN 0
+[  3861s] seed 1 | test=AES-T700  | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 181 FP 0 FN 0
+[  3867s] seed 1 | test=AES-T800  | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 270 FP 0 FN 0
+[  3874s] seed 1 | test=AES-T900  | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 692 FP 0 FN 0
+[  3880s] seed 1 | test=AES-T1100 | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 282 FP 0 FN 0
+[  3887s] seed 1 | test=AES-T1200 | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 703 FP 0 FN 0
+[  4764s] seed 1 | test=AES-T600  | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 1117 FP 0 FN 0
+[  4770s] seed 1 | test=AES-T1600 | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 917 FP 0 FN 0
+[  4777s] seed 1 | test=AES-T1700 | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 1323 FP 0 FN 0
+[  5663s] seed 1 | test=AES-T500  | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 564 FP 0 FN 0
+[  5669s] seed 1 | test=AES-T1800 | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 462 FP 0 FN 0
+[  5675s] seed 1 | test=AES-T1900 | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 976 FP 0 FN 0
+[  6736s] seed 1 | test=AES-T300  | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 353 FP 0 FN 0
+[  7355s] seed 2 | test=AES-T100  | A+all+rare | P 0.350 R 1.000 F1 0.519 PR-AUC 1.000 R@1% 1.000 | TP 69 FP 128 FN 0
+[  7361s] seed 2 | test=AES-T700  | A+all+rare | P 0.586 R 1.000 F1 0.739 PR-AUC 1.000 R@1% 1.000 | TP 181 FP 128 FN 0
+[  7368s] seed 2 | test=AES-T800  | A+all+rare | P 0.678 R 1.000 F1 0.808 PR-AUC 1.000 R@1% 1.000 | TP 270 FP 128 FN 0
+[  7374s] seed 2 | test=AES-T900  | A+all+rare | P 0.989 R 1.000 F1 0.994 PR-AUC 1.000 R@1% 1.000 | TP 692 FP 8 FN 0
+[  7380s] seed 2 | test=AES-T1100 | A+all+rare | P 0.688 R 1.000 F1 0.815 PR-AUC 1.000 R@1% 1.000 | TP 282 FP 128 FN 0
+[  7387s] seed 2 | test=AES-T1200 | A+all+rare | P 0.982 R 1.000 F1 0.991 PR-AUC 1.000 R@1% 1.000 | TP 703 FP 13 FN 0
+[  8261s] seed 2 | test=AES-T600  | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 1117 FP 0 FN 0
+[  8267s] seed 2 | test=AES-T1600 | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 917 FP 0 FN 0
+[  8274s] seed 2 | test=AES-T1700 | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 1323 FP 0 FN 0
+[  9147s] seed 2 | test=AES-T500  | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 564 FP 0 FN 0
+[  9154s] seed 2 | test=AES-T1800 | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 462 FP 0 FN 0
+[  9160s] seed 2 | test=AES-T1900 | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 976 FP 0 FN 0
+[ 10196s] seed 2 | test=AES-T300  | A+all+rare | P 1.000 R 1.000 F1 1.000 PR-AUC 1.000 R@1% 1.000 | TP 353 FP 0 FN 0
+
+=== per held-out design (mean / std over seeds) ===
+                          P           R          F1        PR_AUC      R_at_budget      F1_best     
+                       mean    std mean  std   mean    std   mean  std        mean  std    mean  std
+features   held_out                                                                                 
+A+all+rare AES-T100   0.544  0.397  1.0  0.0  0.652  0.304    1.0  0.0         1.0  0.0     1.0  0.0
+           AES-T700   0.724  0.239  1.0  0.0  0.826  0.151    1.0  0.0         1.0  0.0     1.0  0.0
+           AES-T800   0.786  0.186  1.0  0.0  0.872  0.111    1.0  0.0         1.0  0.0     1.0  0.0
+           AES-T900   0.944  0.087  1.0  0.0  0.970  0.047    1.0  0.0         1.0  0.0     1.0  0.0
+           AES-T1100  0.792  0.180  1.0  0.0  0.877  0.107    1.0  0.0         1.0  0.0     1.0  0.0
+           AES-T1200  0.943  0.084  1.0  0.0  0.969  0.046    1.0  0.0         1.0  0.0     1.0  0.0
+           AES-T600   1.000  0.000  1.0  0.0  1.000  0.000    1.0  0.0         1.0  0.0     1.0  0.0
+           AES-T1600  1.000  0.000  1.0  0.0  1.000  0.000    1.0  0.0         1.0  0.0     1.0  0.0
+           AES-T1700  1.000  0.000  1.0  0.0  1.000  0.000    1.0  0.0         1.0  0.0     1.0  0.0
+           AES-T500   1.000  0.000  1.0  0.0  1.000  0.000    1.0  0.0         1.0  0.0     1.0  0.0
+           AES-T1800  0.994  0.010  1.0  0.0  0.997  0.005    1.0  0.0         1.0  0.0     1.0  0.0
+           AES-T1900  1.000  0.000  1.0  0.0  1.000  0.000    1.0  0.0         1.0  0.0     1.0  0.0
+           AES-T300   1.000  0.000  1.0  0.0  1.000  0.000    1.0  0.0         1.0  0.0     1.0  0.0
+
+=== leave-one-out average over held-out designs (mean = headline, std = spread across designs) ===
+                P           R          F1        PR_AUC      R_at_budget      F1_best     
+             mean    std mean  std   mean    std   mean  std        mean  std    mean  std
+features                                                                                  
+A+all+rare  0.902  0.146  1.0  0.0  0.936  0.104    1.0  0.0         1.0  0.0     1.0  0.0
+
+saved data/results/3_cross_circuit/AES__3_proposed_seeds012.csv, data/results/3_cross_circuit/AES__3_proposed_seeds012_per_design.csv, data/results/3_cross_circuit/AES__3_proposed_seeds012_average.csv

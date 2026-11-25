@@ -1,0 +1,4 @@
+VCD info: dumpfile /home/karthik/ht_multi_v3/y/vcd/AES-T1800-free.vcd opened for output.
+KAT PASS
+SIM DONE cycles=200 mode=0
+tb/tb_t300.v:86: $finish called at 2360000 (1ps)

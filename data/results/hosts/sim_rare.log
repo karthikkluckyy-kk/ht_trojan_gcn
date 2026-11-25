@@ -1,0 +1,12 @@
+ok:   BasicRSA-T100 toggle: KAT PASS (12 encryptions) SIM DONE mode 0, 12415 cycles 
+ok:   BasicRSA-T200 toggle: KAT PASS (12 encryptions) SIM DONE mode 0, 12415 cycles 
+ok:   BasicRSA-T300 toggle: KAT MISMATCH 11 of 12 SIM DONE mode 0, 12415 cycles 
+ok:   BasicRSA-T400 toggle: KAT MISMATCH 11 of 12 SIM DONE mode 0, 9850 cycles 
+ok:   RS232-T100 toggle: KAT PASS (40 bytes) SIM DONE mode 0, 8006 cycles 
+ok:   RS232-T200 toggle: KAT PASS (40 bytes) SIM DONE mode 0, 8006 cycles 
+ok:   RS232-T800 toggle: KAT PASS (40 bytes) SIM DONE mode 0, 8006 cycles 
+ok:   RS232-T500 toggle: KAT PASS (40 bytes) SIM DONE mode 0, 8006 cycles 
+ok:   RS232-T600 toggle: KAT PASS (40 bytes) SIM DONE mode 0, 8006 cycles 
+ok:   RS232-T901 toggle: KAT PASS (40 bytes) SIM DONE mode 0, 8006 cycles 
+ok:   BasicRSA-free toggle: KAT PASS (12 encryptions) SIM DONE mode 0, 12415 cycles 
+ok:   RS232-free toggle: KAT PASS (40 bytes) SIM DONE mode 0, 8006 cycles 

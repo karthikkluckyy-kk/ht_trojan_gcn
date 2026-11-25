@@ -1,0 +1,5 @@
+VCD info: dumpfile /home/karthik/ht_multi_v3/y/vcd_hosts/RS232-T100_toggle.vcd opened for output.
+KAT PASS (40 bytes)
+NO X
+SIM DONE mode 0, 8006 cycles
+/home/karthik/ht_multi_v3/hosts/tb/tb_uart.v:46: $finish called at 80060000 (1ps)

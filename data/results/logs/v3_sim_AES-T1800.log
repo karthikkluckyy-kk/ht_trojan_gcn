@@ -1,0 +1,24 @@
+ONLY: running for AES-T1800
+---- Icarus: AES-T1800 ----
+tb/tb_t300.v:23: warning: Port 6 (trojan_obs) of top expects 129 bits, got 64.
+tb/tb_t300.v:23:        : Padding 65 high bits of the port.
+KAT PASS
+SIM DONE cycles=200 mode=0
+ok:   AES-T1800: KAT PASS, VCD 178M
+---- Icarus: AES-T1800-free ----
+KAT PASS
+SIM DONE cycles=200 mode=0
+ok:   AES-T1800-free: KAT PASS, VCD 177M
+ONLY: running for AES-T1800
+/home/karthik/ht_multi_v3/y/vcd/AES-T1800.vcd: 31851241 lines, 27348614 value changes in scope 'tb_t300.dut.'
+807413 nets/bits written to /home/karthik/ht_multi_v3/y/power_toggle/AES-T1800.csv, 805414 toggled at least once
+/home/karthik/ht_multi_v3/y/vcd/AES-T1800-free.vcd: 31826662 lines, 27329290 value changes in scope 'tb_t300.dut.'
+804095 nets/bits written to /home/karthik/ht_multi_v3/y/power_toggle/AES-T1800-free.csv, 803935 toggled at least once
+ONLY: running for AES-T1800
+tb/tb_t300.v:23: warning: Port 6 (trojan_obs) of top expects 129 bits, got 64.
+tb/tb_t300.v:23:        : Padding 65 high bits of the port.
+807413 nets/bits written to /home/karthik/ht_multi_v3/y/power_keyvar/AES-T1800.csv, 804903 toggled at least once
+ok:   AES-T1800 keyvar
+807413 nets/bits written to /home/karthik/ht_multi_v3/y/power_ptvar/AES-T1800.csv, 736892 toggled at least once
+ok:   AES-T1800 ptvar
+ok:   contrast simulations done

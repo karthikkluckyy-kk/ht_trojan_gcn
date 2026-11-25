@@ -1,0 +1,20 @@
+ONLY: running for AES-T1100
+---- Icarus: AES-T1100 ----
+KAT PASS
+SIM DONE cycles=200 mode=0
+ok:   AES-T1100: KAT PASS, VCD 178M
+---- Icarus: AES-T1100-free ----
+KAT PASS
+SIM DONE cycles=200 mode=0
+ok:   AES-T1100-free: KAT PASS, VCD 177M
+ONLY: running for AES-T1100
+/home/karthik/ht_multi_v3/y/vcd/AES-T1100.vcd: 31838715 lines, 27373827 value changes in scope 'tb_t300.dut.'
+806639 nets/bits written to /home/karthik/ht_multi_v3/y/power_toggle/AES-T1100.csv, 805885 toggled at least once
+/home/karthik/ht_multi_v3/y/vcd/AES-T1100-free.vcd: 31826662 lines, 27329290 value changes in scope 'tb_t300.dut.'
+804095 nets/bits written to /home/karthik/ht_multi_v3/y/power_toggle/AES-T1100-free.csv, 803935 toggled at least once
+ONLY: running for AES-T1100
+806639 nets/bits written to /home/karthik/ht_multi_v3/y/power_keyvar/AES-T1100.csv, 805121 toggled at least once
+ok:   AES-T1100 keyvar
+806639 nets/bits written to /home/karthik/ht_multi_v3/y/power_ptvar/AES-T1100.csv, 737162 toggled at least once
+ok:   AES-T1100 ptvar
+ok:   contrast simulations done
