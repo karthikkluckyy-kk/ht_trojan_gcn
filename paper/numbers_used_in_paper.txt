@@ -1,0 +1,24 @@
+AES family-out A: P 0.952 R 0.883 PR-AUC 0.937
+AES family-out A+sym: P 1.000 R 0.900 PR-AUC 0.942
+AES family-out A+flow: P 1.000 R 1.000 PR-AUC 1.000
+AES family-out A+con: P 1.000 R 0.882 PR-AUC 0.956
+AES family-out A+all: P 1.000 R 1.000 PR-AUC 1.000
+AES design-out A: R 0.941 PR-AUC 0.974 P 0.867
+AES design-out A+all: R 1.000 PR-AUC 1.000 P 1.000
+cross UART_RS232 m1: seeds 1 PR-AUC 0.573 R 1.000 P 0.183 flagged 248
+cross UART_RS232 m2: seeds 1 PR-AUC 0.642 R 0.424 P 0.651 flagged 24
+cross UART_RS232 m3: seeds 3 PR-AUC 0.654 R 0.482 P 0.654 flagged 32
+cross RSA_BasicRSA m1: seeds 1 PR-AUC 0.509 R 0.775 P 0.077 flagged 1311
+cross RSA_BasicRSA m2: seeds 1 PR-AUC 0.570 R 0.523 P 0.653 flagged 101
+cross RSA_BasicRSA m3: seeds 3 PR-AUC 0.582 R 0.556 P 0.510 flagged 136
+cross AES m1: seeds 3 PR-AUC 1.000 R 1.000 P 1.000 flagged 608
+cross AES m2: seeds 1 PR-AUC 1.000 R 1.000 P 0.950 flagged 618
+cross AES m3: seeds 3 PR-AUC 1.000 R 1.000 P 0.902 flagged 643
+design proposed AES: fix_inf 39/39 fix_clean 12/39 | cal_inf 39/39 cal_clean 39/39 | cal_inf_s 39/39 cal_clean_s 39/39
+design proposed RSA_BasicRSA: fix_inf 12/12 fix_clean 0/12 | cal_inf 12/12 cal_clean 0/12 | cal_inf_s 12/12 cal_clean_s 0/12
+design proposed UART_RS232: fix_inf 18/18 fix_clean 0/18 | cal_inf 1/18 cal_clean 18/18 | cal_inf_s 11/18 cal_clean_s 18/18
+design proposed All: fix_inf 69/69 fix_clean 12/69 | cal_inf 52/69 cal_clean 57/69 | cal_inf_s 62/69 cal_clean_s 57/69
+TrojanSAINT RS232: PR-AUC 0.493 TPR 0.727 TNR 0.131 P 0.175 | SAFE PR-AUC 0.654 TPR 0.482 TNR 0.983 P 0.654
+TrojanSAINT BasicRSA: PR-AUC 0.089 TPR 1.000 TNR 0.559 P 0.068 | SAFE PR-AUC 0.582 TPR 0.556 TNR 0.986 P 0.510
+TrojanSAINT AES: PR-AUC 0.990 TPR 0.979 TNR 1.000 P 0.997 | SAFE PR-AUC 1.000 TPR 1.000 TNR 1.000 P 0.902
+shuffled near chance (<0.1): 8/13; importance flow mean dPR 0.222 dR 0.252

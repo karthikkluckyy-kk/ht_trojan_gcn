@@ -1,0 +1,20 @@
+\begin{tabular}{llccc}
+\toprule
+Held-out circuit & Method & PR-AUC & Recall & Precision \\
+\midrule
+\multirow{3}{*}{\shortstack[l]{RS232 (validation)\\(chance 0.183)}}
+ & SAFE features, standard norm. & 0.573 & 1.000 & 0.183 \\
+ & + design-relative norm. + group dropout & 0.642 & 0.424 & 0.651 \\
+ & \textbf{+ signal probability (full SAFE)} & 0.654$\pm$0.018 & 0.482$\pm$0.013 & 0.654$\pm$0.010 \\
+\midrule
+\multirow{3}{*}{\shortstack[l]{BasicRSA (test)\\(chance 0.031)}}
+ & SAFE features, standard norm. & 0.509 & 0.775 & 0.077 \\
+ & + design-relative norm. + group dropout & 0.570 & 0.523 & 0.653 \\
+ & \textbf{+ signal probability (full SAFE)} & 0.582$\pm$0.013 & 0.556$\pm$0.001 & 0.510$\pm$0.011 \\
+\midrule
+\multirow{3}{*}{\shortstack[l]{AES\\(chance 0.004)}}
+ & SAFE features, standard norm. & 1.000$\pm$0.000 & 1.000$\pm$0.000 & 1.000$\pm$0.000 \\
+ & + design-relative norm. + group dropout & 1.000 & 1.000 & 0.950 \\
+ & \textbf{+ signal probability (full SAFE)} & 1.000$\pm$0.000 & 1.000$\pm$0.000 & 0.902$\pm$0.070 \\
+\bottomrule
+\end{tabular}

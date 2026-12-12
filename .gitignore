@@ -1,0 +1,11 @@
+# paper source and submissions are kept out of the repository;
+# only the generated figures, tables and the list of quoted numbers are included
+paper/*
+!paper/figs/
+!paper/tables/
+!paper/numbers_used_in_paper.txt
+paper_jhss/
+docs/
+presentation/
+__pycache__/
+data/graphs/

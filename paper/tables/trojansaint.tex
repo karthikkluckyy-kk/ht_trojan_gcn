@@ -1,0 +1,14 @@
+\begin{tabular}{llcccc}
+\toprule
+Held-out circuit & Method & PR-AUC & TPR (recall) & TNR & Precision \\
+\midrule
+\multirow{2}{*}{RS232} & TrojanSAINT~\cite{lashen2023} & 0.493 & 0.727 & 0.131 & 0.175 \\
+ & \textbf{SAFE} & 0.654$\pm$0.018 & 0.482$\pm$0.013 & 0.983$\pm$0.007 & 0.654$\pm$0.010 \\
+\midrule
+\multirow{2}{*}{BasicRSA} & TrojanSAINT~\cite{lashen2023} & 0.089 & 1.000 & 0.559 & 0.068 \\
+ & \textbf{SAFE} & 0.582$\pm$0.013 & 0.556$\pm$0.001 & 0.986$\pm$0.001 & 0.510$\pm$0.011 \\
+\midrule
+\multirow{2}{*}{AES} & TrojanSAINT~\cite{lashen2023} & 0.990 & 0.979 & 1.000 & 0.997 \\
+ & \textbf{SAFE} & 1.000$\pm$0.000 & 1.000$\pm$0.000 & 1.000$\pm$0.000 & 0.902$\pm$0.070 \\
+\bottomrule
+\end{tabular}

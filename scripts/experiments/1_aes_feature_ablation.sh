@@ -37,7 +37,7 @@ for i in $(seq 1 240); do
   [ -z "$missing" ] && break
   [ $i -eq 240 ] && fail "simulations not finished after 4 h, still missing:$missing"
   if ! sims_running; then
-    # the simulations were started from the Claude session; if that session was closed they may have been
+    # the simulations were started in a separate terminal session; if that session was closed they may have been
     # killed half-way. Re-run every benchmark that is still missing an output (idempotent: overwrites).
     stamp "no simulation running, (re)starting for:$missing"
     echo $missing | tr ' ' '\n' | xargs -P 5 -I{} sh -c 'ONLY={} bash scripts/run_aes_flow.sh sim > data/results/v3_sim_{}.log 2>&1 && ONLY={} bash scripts/run_aes_flow.sh toggles >> data/results/v3_sim_{}.log 2>&1 && ONLY={} bash scripts/run_aes_flow.sh contrast >> data/results/v3_sim_{}.log 2>&1'
